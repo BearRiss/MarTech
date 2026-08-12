@@ -21,6 +21,6 @@ raw/
 
 ## Cách đưa nguồn vào
 
-- **Bài web:** dùng **Obsidian Web Clipper** → chọn thư mục `raw/articles/`.
+- **Bài web:** dùng **Obsidian Web Clipper** (đặt **Base folder = `raw/articles`**) → bài clip lưu thẳng vào `raw/articles/`. (KHÔNG tạo thư mục `Clippings` riêng.)
 - **PDF/note/transcript:** kéo-thả hoặc lưu trực tiếp vào thư mục tương ứng.
 - Sau khi có nguồn, bảo Ana **ingest** nó (theo `.hermes.md` §4).

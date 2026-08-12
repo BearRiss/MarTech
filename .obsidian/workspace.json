@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "skills/index.md",
+                "file": "Clippings/Learning Resources – The MarTech Hub.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "Learning Resources – The MarTech Hub"
             }
           }
         ]
@@ -190,9 +190,13 @@
   },
   "active": "c92c08e87b5cc44f",
   "lastOpenFiles": [
+    "raw/Clippings/Graph Engineering với Claude 14 bước để biến một agent chạy hàng dọc thành cả một hệ thống biết phân nhánh.md",
+    "Clippings/Learning Resources – The MarTech Hub.md",
+    "Clippings",
+    "skills/index.md",
+    "raw/Clippings",
     "skills/README.md",
     "raw/security/skills-internet.md",
-    "skills/index.md",
     "index.md",
     "skills",
     "log.md",

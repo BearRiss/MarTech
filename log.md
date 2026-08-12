@@ -11,3 +11,5 @@
 ## [2026-08-12] ingest | git init + commit đầu (da94e43); xoá backup HermesVault cũ theo lệnh BOSS
 
 ## [2026-08-12] ingest | Cài 19 skill HyperFrames (HeyGen, audit PASS, Duyệt B) + CLI npx hyperframes; tái cấu trúc skills/ thành files-nhóm (key); grill-me -> .hermes.md §17 + memory
+
+## [2026-08-12] ingest | Gộp thư mục Clippings (root + raw) vào raw/articles/; xoá Clippings; thêm §18 Web Clipper -> raw/articles vào .hermes.md
