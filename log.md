@@ -9,3 +9,5 @@
 ## [2026-08-12] ingest | Hoàn thiện skills/index.md: đủ 91 skill độc nhất, bỏ trùng agent-reach, thêm grill-me
 
 ## [2026-08-12] ingest | git init + commit đầu (da94e43); xoá backup HermesVault cũ theo lệnh BOSS
+
+## [2026-08-12] ingest | Cài 19 skill HyperFrames (HeyGen, audit PASS, Duyệt B) + CLI npx hyperframes; tái cấu trúc skills/ thành files-nhóm (key); grill-me -> .hermes.md §17 + memory

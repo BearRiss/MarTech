@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "skills/index.md",
                 "mode": "source",
                 "source": false
               },
@@ -190,11 +190,12 @@
   },
   "active": "c92c08e87b5cc44f",
   "lastOpenFiles": [
-    "skills/index.md",
     "skills/README.md",
+    "raw/security/skills-internet.md",
+    "skills/index.md",
+    "index.md",
     "skills",
     "log.md",
-    "index.md",
     "raw/articles/vi-du-agentic-ai-2026.md",
     "raw/README.md"
   ]
