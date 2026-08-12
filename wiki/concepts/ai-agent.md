@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [ai, agent, agentic]
+tags: [ai, ai/agent, agent, agentic]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [wiki/sources/vi-du-agentic-ai-2026.md]

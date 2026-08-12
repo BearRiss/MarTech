@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [agent, workflow, topology, parallel, verifier]
+tags: [ai, ai/agent, ai/agent/workflow, agent, workflow, topology, parallel, verifier]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [wiki/sources/graph-engineering-claude-14-buoc.md]

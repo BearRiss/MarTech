@@ -1,6 +1,6 @@
 ---
 type: source
-tags: [agent, agentic, workflow, graph, optimization, claude]
+tags: [ai, ai/agent, ai/agent/workflow, agent, agentic, workflow, graph, optimization, claude]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [raw/articles/Graph Engineering với Claude 14 bước để biến một agent chạy hàng dọc thành cả một hệ thống biết phân nhánh.md]

@@ -1,6 +1,6 @@
 ---
 type: source
-tags: [ai, agent, agentic, demo]
+tags: [ai, ai/agent, agent, agentic, demo]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [raw/articles/vi-du-agentic-ai-2026.md]

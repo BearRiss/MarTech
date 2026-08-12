@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [agent, efficiency, cost, reasoning, verification]
+tags: [ai, ai/agent, ai/agent/workflow, agent, efficiency, cost, reasoning, verification]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [wiki/sources/graph-engineering-claude-14-buoc.md]
