@@ -1,0 +1,9 @@
+## [2026-08-12] ingest | Khởi tạo Bộ Não Thứ 2 (LLM Wiki) MarTech/AI/Agent — tạo cấu trúc raw + wiki + .hermes.md + index + log
+
+## [2026-08-12] ingest | Nguồn mẫu vi-du-agentic-ai-2026 (bài demo): tạo sources/vi-du-agentic-ai-2026, concepts/agentic-ai, concepts/ai-agent — cập nhật index
+
+## [2026-08-12] ingest | Di chuyển tài liệu từ HermesVault sang MarTech: security files -> raw/security/; daily notes -> raw/notes/; hợp nhất AGENTS+MEMORY vào .hermes.md
+
+## [2026-08-12] ingest | Tạo kho skills/: index.md (91 skills chia theo mục đích) + README.md + quy tắc cập nhật vào .hermes.md §16
+
+## [2026-08-12] ingest | Hoàn thiện skills/index.md: đủ 91 skill độc nhất, bỏ trùng agent-reach, thêm grill-me
