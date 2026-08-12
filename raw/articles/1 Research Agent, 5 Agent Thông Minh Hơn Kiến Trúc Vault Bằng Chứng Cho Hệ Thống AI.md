@@ -1,13 +1,15 @@
 ---
 title: "1 Research Agent, 5 Agent Thông Minh Hơn: Kiến Trúc Vault Bằng Chứng Cho Hệ Thống AI"
-source: "https://www.donniechu.com/posts/ai-research-agent-vault?back=%2Ftopics%2Farchitecture"
+source: https://www.donniechu.com/posts/ai-research-agent-vault?back=%2Ftopics%2Farchitecture
 author:
   - "[[Donnie Chu]]"
 published: 2026-05-05
 created: 2026-08-12
 description: "Trong 3 tháng, một research agent duy nhất ghi lại hơn 8.000 mảnh bằng chứng có cấu trúc trên 16 chủ đề, giúp toàn bộ 5 agent còn lại trong hệ thống bắt đầu mỗi ngày với nền tảng kiến thức tốt hơn. Điểm mấu chốt là scraping thô không phải research thật - nếu dữ liệu không có cấu trúc, các agent khác không dùng được. Research vault phân tách rõ ràng: raw input, finding, claim, verified knowledge và task là 4 thứ hoàn toàn khác nhau."
 tags:
-  - "clippings"
+  - clippings
+  - ai/agent
+  - deep-research
 ---
 ## TL;DR
 

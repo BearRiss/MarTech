@@ -1,6 +1,6 @@
 ---
 type: source
-tags: [ai, ai/agent, ai/agent/workflow, agent, research, evidence, vault]
+tags: [ai, ai/agent, ai/agent/deep-research, agent, research, evidence, vault]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [raw/articles/1 Research Agent, 5 Agent Thông Minh Hơn Kiến Trúc Vault Bằng Chứng Cho Hệ Thống AI.md]
@@ -23,4 +23,5 @@ Một **research agent chuyên biệt** đóng vai trò "kho bằng chứng có 
 5. **Thứ tự build đúng:** vault+identity (SOUL.md) → source plan & knowledge ledgers → verification queue → health checks → để agent khác tiêu thụ.
 
 ## Liên quan
+- [[deep-research]] — concept chuyên sâu về Deep Research
 - [[multi-agent-systems-tong-hop]] · [[agent-orchestration-patterns]] · [[agentic-ai-architecture]]

@@ -1,6 +1,6 @@
 ---
 type: source
-tags: [ai, ai/agent, ai/agent/workflow, agent, react, deep-research, anthropic]
+tags: [ai, ai/agent, ai/agent/deep-research, agent, react, deep-research, anthropic]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [raw/articles/Giải mã Multi-Agent AI Từ ReAct Loop đến Deep Research Enterprise.md]
@@ -23,4 +23,5 @@ Giải mã multi-agent từ khái niệm cơ bản (ReAct loop) tới Deep Resea
 5. **Deep Research blueprint:** LeadResearcher + 3-5 Sub-Agents (song song, interleaved thinking, clean kết quả trước khi trả về) + CitationAgent (map claim về nguồn).
 
 ## Liên quan
+- [[deep-research]] — concept chuyên sâu về Deep Research (multi-agent)
 - [[multi-agent-systems-tong-hop]] · [[agent-orchestration-patterns]] · [[agentic-ai-architecture]]

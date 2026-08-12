@@ -21,3 +21,5 @@
 ## [2026-08-12] ingest | Ingest 2 bài còn lại: Làm YouTube bằng AI (source+playbook 5 bước) + Learning Resources MarTech Hub (source); cập nhật index
 
 ## [2026-08-12] ingest | Ingest 8 bài multi-agent: 8 source + 2 concept (orchestration-patterns, agentic-ai-architecture) + 1 synthesis (multi-agent-systems-tong-hop); cập nhật index
+
+## [2026-08-12] ingest | Tạo concept riêng deep-research (tách từ synthesis); quy ước §19: bài Deep-Research bắt buộc gắn tag ai/agent/deep-research (màu cam) + link [[deep-research]]; cập nhật graph.json

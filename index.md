@@ -11,6 +11,7 @@
 - [Reasoning Plumbing Verification](wiki/concepts/reasoning-plumbing-verification.md) — tách 3 loại công việc; agent chỉ dành cho reasoning (cập nhật 2026-08-12)
 - [Agent Orchestration Patterns](wiki/concepts/agent-orchestration-patterns.md) — 4 pattern multi-agent + hub-and-spoke + failure modes (cập nhật 2026-08-12)
 - [Agentic AI Architecture](wiki/concepts/agentic-ai-architecture.md) — mental model 8 tầng; token chiếm 80% variance (cập nhật 2026-08-12)
+- [Deep Research](wiki/concepts/deep-research.md) — multi-agent research sâu; LeadResearcher + Sub-Agents + CitationAgent (cập nhật 2026-08-12)
 
 ## Entities
 
