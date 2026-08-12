@@ -23,3 +23,7 @@
 ## [2026-08-12] ingest | Ingest 8 bài multi-agent: 8 source + 2 concept (orchestration-patterns, agentic-ai-architecture) + 1 synthesis (multi-agent-systems-tong-hop); cập nhật index
 
 ## [2026-08-12] ingest | Tạo concept riêng deep-research (tách từ synthesis); quy ước §19: bài Deep-Research bắt buộc gắn tag ai/agent/deep-research (màu cam) + link [[deep-research]]; cập nhật graph.json
+
+## [2026-08-12] schema | Nâng cấp Bộ Não 2 thành research vault: .hermes.md §20-§30 (chuỗi 5 cổng, evidence operator) — BOSS duyệt plan
+## [2026-08-12] ingest | Seed lớp bằng chứng: 12 nguồn + 8 findings + 3 claims (CLM-0001/2/3, đều proposed) + queue + run-2026-08-12-01; verified/ rỗng
+## [2026-08-12] ingest | Nối cầu: source research-agent-vault-evidence thêm links claim + index mục Evidence

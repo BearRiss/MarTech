@@ -55,3 +55,13 @@
 
 - [Kho kỹ năng](skills/index.md) — toàn bộ 91 skills chia theo mục đích sử dụng
 - [README](skills/README.md) — cách dùng & quy ước thêm skill mới
+
+## Evidence (knowledge/) — lớp bằng chứng
+
+> Lớp bằng chứng có cấu trúc (chuỗi raw→finding→claim→verified→task). Chỉ BOSS mới duyệt lên `verified/`.
+
+- [sources.jsonl](knowledge/sources.jsonl) — 12 nguồn đã đăng ký (tier, derived_from)
+- [findings.jsonl](knowledge/findings.jsonl) — 8 quan sát nguyên tử (quote + locator)
+- Claims: [CLM-0001](knowledge/claims/clm-0001-phan-tach-cung-research-trung-thuc.md) · [CLM-0002](knowledge/claims/clm-0002-multi-agent-vuot-single-90pt2.md) · [CLM-0003](knowledge/claims/clm-0003-research-vault-8000-bang-chung.md)
+- [Queue rà soát](queue/verification-review.md) — claim chờ BOSS duyệt
+- [Run 2026-08-12-01](runs/run-2026-08-12-01.md) — receipt ingest seed

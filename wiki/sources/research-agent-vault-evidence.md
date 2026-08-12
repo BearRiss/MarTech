@@ -1,10 +1,13 @@
 ---
 type: source
-tags: [ai, ai/agent, ai/agent/deep-research, agent, research, evidence, vault]
+tags: [ai, ai/agent, ai/agent/deep-research, evidence, vault]
 created: 2026-08-12
 updated: 2026-08-12
 sources: [raw/articles/1 Research Agent, 5 Agent Thông Minh Hơn Kiến Trúc Vault Bằng Chứng Cho Hệ Thống AI.md]
 verified:
+links:
+  - "[[clm-0001-phan-tach-cung-research-trung-thuc]]"
+  - "[[research-agent-vault-evidence]]"
 ---
 
 # Source: 1 Research Agent, 5 Agent Thông Minh Hơn (Research Vault)
