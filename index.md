@@ -9,6 +9,8 @@
 - [Graph Engineering](wiki/concepts/graph-engineering.md) — nhìn workflow agent như đồ thị; 14 bước tối ưu (cập nhật 2026-08-12)
 - [Agent Workflow Topology](wiki/concepts/agent-workflow-topology.md) — node/edge/parallel/barrier/verifier/model-tiering (cập nhật 2026-08-12)
 - [Reasoning Plumbing Verification](wiki/concepts/reasoning-plumbing-verification.md) — tách 3 loại công việc; agent chỉ dành cho reasoning (cập nhật 2026-08-12)
+- [Agent Orchestration Patterns](wiki/concepts/agent-orchestration-patterns.md) — 4 pattern multi-agent + hub-and-spoke + failure modes (cập nhật 2026-08-12)
+- [Agentic AI Architecture](wiki/concepts/agentic-ai-architecture.md) — mental model 8 tầng; token chiếm 80% variance (cập nhật 2026-08-12)
 
 ## Entities
 
@@ -24,10 +26,18 @@
 - [Graph Engineering với Claude](wiki/sources/graph-engineering-claude-14-buoc.md) — Donnie Chu, 14 bước tối ưu workflow agent (cập nhật 2026-08-12)
 - [Full Quy Trình Làm YouTube Bằng AI](wiki/sources/lam-youtube-bang-ai-2026-full-quy-trinh.md) — Thanh Hai, video 4h làm YouTube AI từ A–Z (cập nhật 2026-08-12)
 - [Learning Resources – The MarTech Hub](wiki/sources/learning-resources-martech-hub.md) — 4 trụ cột MarTech: strategy/CRM/data/AI (cập nhật 2026-08-12)
+- [Research Agent Vault](wiki/sources/research-agent-vault-evidence.md) — evidence-based research agent, 8K bằng chứng (cập nhật 2026-08-12)
+- [Bốn kiến trúc multi-agent](wiki/sources/bon-kien-truc-multi-agent-production.md) — benchmark 10K docs SEC; khi nào dùng pattern nào (cập nhật 2026-08-12)
+- [Giải mã Multi-Agent AI](wiki/sources/giai-ma-multi-agent-ai-react-deep-research.md) — ReAct → Deep Research; context isolation + parallel (cập nhật 2026-08-12)
+- [Kiến trúc Agentic AI Mental Model](wiki/sources/kien-truc-agentic-ai-mental-model.md) — 8 tầng kiến trúc, 5 pattern orchestration (cập nhật 2026-08-12)
+- [Multi-Agent Orchestration](wiki/sources/multi-agent-orchestration-khi-ai-khong-du.md) — hub-and-spoke, quy tắc context trắng, 3 failure mode (cập nhật 2026-08-12)
+- [CLAUDE.md 106K stars](wiki/sources/claude-md-21-quy-tac-github-trending.md) — 4 nguyên tắc + 21 quy tắc context file (cập nhật 2026-08-12)
+- [Codex/Claude Code/Hermes Kanban](wiki/sources/codex-claude-code-hermes-kanban.md) — /goal + Kanban orchestration (cập nhật 2026-08-12)
+- [Xây PKB với AI 45 phút](wiki/sources/xay-personal-knowledge-base-llm-wiki.md) — LLM Wiki Karpathy, nền tảng của Bộ Não Thứ 2 (cập nhật 2026-08-12)
 
 ## Syntheses
 
-<!-- - [Tên tổng hợp](wiki/syntheses/ten-tong-hop.md) — 1 dòng tóm tắt (cập nhật YYYY-MM-DD) -->
+- [Multi-Agent Systems tổng hợp](wiki/syntheses/multi-agent-systems-tong-hop.md) — synthesis từ 8 nguồn: context engineering, kiến trúc>model, khung quyết định (cập nhật 2026-08-12)
 
 ## Security (raw/security)
 
