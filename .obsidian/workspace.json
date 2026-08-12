@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/Learning Resources – The MarTech Hub.md",
+                "file": "Clippings/Full Quy Trình Làm YouTube Bằng AI 2026 Từ A–Z - Á  (4 Giờ ).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Learning Resources – The MarTech Hub"
+              "title": "Full Quy Trình Làm YouTube Bằng AI 2026 Từ A–Z - Á  (4 Giờ )"
             }
           }
         ]
@@ -188,11 +188,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "c92c08e87b5cc44f",
+  "active": "7cbd7ddca3a5aa09",
   "lastOpenFiles": [
+    "wiki/concepts/reasoning-plumbing-verification.md",
+    "wiki/concepts/agent-workflow-topology.md",
+    "wiki/concepts/graph-engineering.md",
+    "wiki/sources/graph-engineering-claude-14-buoc.md",
+    "Clippings/Full Quy Trình Làm YouTube Bằng AI 2026 Từ A–Z - Á  (4 Giờ ).md",
+    "Clippings",
     "raw/Clippings/Graph Engineering với Claude 14 bước để biến một agent chạy hàng dọc thành cả một hệ thống biết phân nhánh.md",
     "Clippings/Learning Resources – The MarTech Hub.md",
-    "Clippings",
     "skills/index.md",
     "raw/Clippings",
     "skills/README.md",

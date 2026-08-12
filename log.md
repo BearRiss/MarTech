@@ -13,3 +13,5 @@
 ## [2026-08-12] ingest | Cài 19 skill HyperFrames (HeyGen, audit PASS, Duyệt B) + CLI npx hyperframes; tái cấu trúc skills/ thành files-nhóm (key); grill-me -> .hermes.md §17 + memory
 
 ## [2026-08-12] ingest | Gộp thư mục Clippings (root + raw) vào raw/articles/; xoá Clippings; thêm §18 Web Clipper -> raw/articles vào .hermes.md
+
+## [2026-08-12] ingest | Graph Engineering với Claude (Donnie Chu): tạo sources/graph-engineering-claude-14-buoc + concepts/graph-engineering + agent-workflow-topology + reasoning-plumbing-verification; cập nhật index

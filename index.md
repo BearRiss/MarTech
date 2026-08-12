@@ -6,6 +6,9 @@
 
 - [Agentic AI](wiki/concepts/agentic-ai.md) — AI chủ động hành động nhiều bước; model+tools+memory+loop (cập nhật 2026-08-12)
 - [AI Agent](wiki/concepts/ai-agent.md) — thực thể agent; phân biệt agent vs agentic (cập nhật 2026-08-12)
+- [Graph Engineering](wiki/concepts/graph-engineering.md) — nhìn workflow agent như đồ thị; 14 bước tối ưu (cập nhật 2026-08-12)
+- [Agent Workflow Topology](wiki/concepts/agent-workflow-topology.md) — node/edge/parallel/barrier/verifier/model-tiering (cập nhật 2026-08-12)
+- [Reasoning Plumbing Verification](wiki/concepts/reasoning-plumbing-verification.md) — tách 3 loại công việc; agent chỉ dành cho reasoning (cập nhật 2026-08-12)
 
 ## Entities
 
@@ -14,6 +17,7 @@
 ## Sources
 
 - [Agentic AI là gì (demo)](wiki/sources/vi-du-agentic-ai-2026.md) — bài demo khởi tạo về Agentic AI (cập nhật 2026-08-12)
+- [Graph Engineering với Claude](wiki/sources/graph-engineering-claude-14-buoc.md) — Donnie Chu, 14 bước tối ưu workflow agent (cập nhật 2026-08-12)
 
 ## Syntheses
 
