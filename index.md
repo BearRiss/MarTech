@@ -14,10 +14,16 @@
 
 <!-- - [Tên thực thể](wiki/entities/ten-thuc-the.md) — 1 dòng tóm tắt (cập nhật YYYY-MM-DD) -->
 
+## Playbooks
+
+- [Làm YouTube bằng AI 2026](wiki/playbooks/lam-youtube-bang-ai-quy-trinh.md) — 5 bước: tìm key → setup kênh → viết content AI → voice/ảnh → edit/SEO (draft)
+
 ## Sources
 
 - [Agentic AI là gì (demo)](wiki/sources/vi-du-agentic-ai-2026.md) — bài demo khởi tạo về Agentic AI (cập nhật 2026-08-12)
 - [Graph Engineering với Claude](wiki/sources/graph-engineering-claude-14-buoc.md) — Donnie Chu, 14 bước tối ưu workflow agent (cập nhật 2026-08-12)
+- [Full Quy Trình Làm YouTube Bằng AI](wiki/sources/lam-youtube-bang-ai-2026-full-quy-trinh.md) — Thanh Hai, video 4h làm YouTube AI từ A–Z (cập nhật 2026-08-12)
+- [Learning Resources – The MarTech Hub](wiki/sources/learning-resources-martech-hub.md) — 4 trụ cột MarTech: strategy/CRM/data/AI (cập nhật 2026-08-12)
 
 ## Syntheses
 

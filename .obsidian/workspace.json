@@ -11,10 +11,14 @@
             "id": "c92c08e87b5cc44f",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Multi-Agent Orchestration Khi một AI không còn đủ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Multi-Agent Orchestration Khi một AI không còn đủ"
             }
           }
         ]
@@ -186,6 +190,15 @@
   },
   "active": "c92c08e87b5cc44f",
   "lastOpenFiles": [
+    "Clippings/1 Research Agent, 5 Agent Thông Minh Hơn Kiến Trúc Vault Bằng Chứng Cho Hệ Thống AI.md",
+    "Clippings/Multi-Agent Orchestration Khi một AI không còn đủ.md",
+    "Clippings/CLAUDE.md File 65 dòng lên 1 GitHub Trending với 106.000 stars - và 21 quy tắc bạn nên biết.md",
+    "Clippings/Kiến trúc Agentic AI Mental Model để thiết kế hệ thống đa tác tử.md",
+    "Clippings/Xây personal knowledge base với AI trong 45 phút - và nó tự lớn mãi.md",
+    "Clippings/Bốn kiến trúc multi-agent khi nào dùng gì và sự thật về production.md",
+    "Clippings/Codex xây dựng. Claude Code review. Hermes điều phối. Tất cả trên một Kanban board.md",
+    "Clippings/Giải mã Multi-Agent AI Từ ReAct Loop đến Deep Research Enterprise.md",
+    "Clippings",
     "wiki/concepts/reasoning-plumbing-verification.md",
     "wiki/concepts/graph-engineering.md",
     "wiki/concepts/ai-agent.md",
@@ -193,7 +206,6 @@
     "wiki/concepts/agent-workflow-topology.md",
     "Clippings/Full Quy Trình Làm YouTube Bằng AI 2026 Từ A–Z - Á  (4 Giờ ).md",
     "wiki/sources/graph-engineering-claude-14-buoc.md",
-    "Clippings",
     "raw/Clippings/Graph Engineering với Claude 14 bước để biến một agent chạy hàng dọc thành cả một hệ thống biết phân nhánh.md",
     "Clippings/Learning Resources – The MarTech Hub.md",
     "skills/index.md",

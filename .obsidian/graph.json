@@ -7,13 +7,55 @@
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
-    { "query": "tag:#ai/agent/workflow", "color": { "a": 1, "rgb": 16697943 } },
-    { "query": "tag:#ai/agent", "color": { "a": 1, "rgb": 16697943 } },
-    { "query": "tag:#ai/automation", "color": { "a": 1, "rgb": 4774907 } },
-    { "query": "tag:#ai", "color": { "a": 1, "rgb": 16739179 } },
-    { "query": "tag:#data-analyst", "color": { "a": 1, "rgb": 6236109 } },
-    { "query": "tag:#martech", "color": { "a": 1, "rgb": 1954209 } },
-    { "query": "tag:#security", "color": { "a": 1, "rgb": 15952096 } }
+    {
+      "query": "tag:#ai/agent/workflow",
+      "color": {
+        "a": 1,
+        "rgb": 16697943
+      }
+    },
+    {
+      "query": "tag:#ai/agent",
+      "color": {
+        "a": 1,
+        "rgb": 16697943
+      }
+    },
+    {
+      "query": "tag:#ai/automation",
+      "color": {
+        "a": 1,
+        "rgb": 4774907
+      }
+    },
+    {
+      "query": "tag:#ai",
+      "color": {
+        "a": 1,
+        "rgb": 16739179
+      }
+    },
+    {
+      "query": "tag:#data-analyst",
+      "color": {
+        "a": 1,
+        "rgb": 6236109
+      }
+    },
+    {
+      "query": "tag:#martech",
+      "color": {
+        "a": 1,
+        "rgb": 1954209
+      }
+    },
+    {
+      "query": "tag:#security",
+      "color": {
+        "a": 1,
+        "rgb": 15952096
+      }
+    }
   ],
   "collapse-display": true,
   "showArrow": false,
@@ -25,6 +67,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1,
+  "scale": 0.7132754626224418,
   "close": false
 }

@@ -17,3 +17,5 @@
 ## [2026-08-12] ingest | Graph Engineering với Claude (Donnie Chu): tạo sources/graph-engineering-claude-14-buoc + concepts/graph-engineering + agent-workflow-topology + reasoning-plumbing-verification; cập nhật index
 
 ## [2026-08-12] ingest | Phương án A (BOSS duyệt): cấu hình colorGroups màu theo tag trong graph.json + quy ước §19 + gán nested tag cho 7 note wiki
+
+## [2026-08-12] ingest | Ingest 2 bài còn lại: Làm YouTube bằng AI (source+playbook 5 bước) + Learning Resources MarTech Hub (source); cập nhật index
