@@ -7,3 +7,5 @@
 ## [2026-08-12] ingest | Tạo kho skills/: index.md (91 skills chia theo mục đích) + README.md + quy tắc cập nhật vào .hermes.md §16
 
 ## [2026-08-12] ingest | Hoàn thiện skills/index.md: đủ 91 skill độc nhất, bỏ trùng agent-reach, thêm grill-me
+
+## [2026-08-12] ingest | git init + commit đầu (da94e43); xoá backup HermesVault cũ theo lệnh BOSS
