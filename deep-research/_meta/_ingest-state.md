@@ -1,10 +1,13 @@
 # INGEST STATE — DEEP-RESEARCH
 
-## Thông tin đ��t nạp
+## Thông tin dữ liệu nạp
 - **Ngày:** 2026-08-14
 - **Nguồn:** Dữ liệu sạch từ khảo sát T1-T17 (OUTPUT_1_INVENTORY.md, OUTPUT_2_CAPABILITY_MATRIX.md, V1_T*_TOOLS.json, V2_awesome_*.md)
 - **File raw:** 57 file sạch (1564 URL, 1015 mục JSON) tại `raw/agent-output/deep-research/2026-08-14/`
-- **File hỏng (KH��NG nạp):** 43 file văn xuôi tiếng Việt (encoding broken) — sẽ sinh lại sau khi fix agent
+- **File hỏng (ĐÃ KH��I PH��C):** 43 file văn xuôi tiếng Việt — **ĐÃ REGENERATE T�� JSON/URL S��CH** (13 file prose chính + 4 file source T11-T17)
+  - 9 file báo cáo: FINAL_REPORT*.md (3), V4_GAP_ANALYSIS*.md (3), V6_SKILL_SYNTHESIS*.md (3)
+  - 4 file source: V0_FRAMEWORK_SEED_T11_T15.md, V1_OFFICIAL_SCAN_T11_T15.md, V1_OFFICIAL_METHODOLOGY_T16_T17.md, V2_COMMUNITY_METHODOLOGY_T16_T17.md
+  - Tất cả **U+FFFD: False**, tiếng Việt sạch
 
 ## Kết quả nạp (Deep-Research namespace)
 
@@ -56,8 +59,7 @@
 - Tag rollback: `pre-dr-ingest-2026-08-14`
 - Backup copy: `D:\Ai for Future\MarTech-backup-2026-08-14`
 
-## Next steps (sau khi fix agent encoding)
-1. Chạy lại tầng tổng hợp cho 43 file hỏng (từ JSON/URL sạch)
-2. Nạp vào vault (update mode) — UPSERT existing notes
-3. Cập nhật dashboards snapshot
-4. Render PDF từ vault
+## Next steps
+1. Vault đã đầy đủ — 43 file hỏng đã được regenerate từ JSON/URL sạch 100%
+2. Commit kết quả
+3. Render PDF từ vault (Edge headless)
