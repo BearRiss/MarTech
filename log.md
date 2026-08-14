@@ -32,3 +32,4 @@
 ## [2026-08-14] ingest | Chuyển 12 file Clippings/ → raw/articles/ (SRC-0013..0024 sai path): nguồn resolve được 12/24 → 24/24. Còn 4 bản clip trùng chưa xoá
 ## [2026-08-14] schema | Nâng 13 finding cũ lên char-offset: 4 gắn offset, 5 heal tự động (mất **bold**), 3 heal thủ công (FND-0005/0006/0012), FND-0004 tách thành FND-0017+FND-0018 (superseded). Audit: 14/14 truy vết đúng ký tự (100%)
 ## [2026-08-14] tool | ingest/resolve.py — resolver click-to-source (USP): id → span ký tự + line:col + obsidian:// URI; --check-all làm cổng chất lượng, chỉ exit 0 khi phủ 100%
+## [2026-08-14] ingest | Xoá 4 bản clip trùng + bỏ thư mục Clippings/ (thân bài khớp 100% với raw/articles, chỉ khác frontmatter created:; URL sạch của SRC-0004 đã có sẵn trong sources.jsonl) — DEC-0007

@@ -67,5 +67,18 @@
   → chỉ 12/24 nguồn dùng được. §18 vốn đã quy định Web Clipper đổ về `raw/articles/`.
 - **Quyết định:** chuyển 12 file về `raw/articles/`. Không đè file nào; không có
   link nội bộ nào trỏ `Clippings/`. Kết quả 24/24 nguồn resolve được.
-- **Còn treo:** 4 file trong `Clippings/` là bản clip trùng (thân bài giống hệt,
-  khác mỗi frontmatter `created:`) — **chưa xoá, chờ BOSS quyết**.
+## DEC-0007 — Xoá 4 bản clip trùng, bỏ hẳn thư mục Clippings/
+
+- **Ngày:** 2026-08-14 · **Bởi:** BOSS ("nếu trùng thì xoá")
+- **Bằng chứng:** so từng ký tự sau khi canonical-hoá — **thân bài của cả 4 file
+  trùng khớp tuyệt đối** với bản trong `raw/articles/` (9306 / 5969 / 6713 / 9549
+  ký tự, khớp 100%). Khác biệt duy nhất nằm ở frontmatter: `created: 2026-08-13`
+  (bản re-clip) so với `2026-08-12`, và SRC-0004 có URL sạch hơn ở bản Clippings.
+- **Kiểm trước khi xoá:** URL sạch đó **đã có sẵn** trong `sources.jsonl`
+  (`SRC-0004.url`), nên xoá không làm mất thông tin nào.
+- **Quyết định:** xoá 4 file (1 file đã tracked → `git rm`, 3 untracked → xoá thẳng)
+  và xoá luôn thư mục `Clippings/` đã rỗng.
+- **Hệ quả cần theo dõi:** §18 quy định Web Clipper đổ về `raw/articles/`. Nếu
+  `Clippings/` tự mọc lại thì đó là dấu hiệu **cấu hình clipper vẫn trỏ sai chỗ**
+  — sửa cấu hình clipper chứ đừng gộp thư mục thủ công lần nữa.
+- **Sau khi xoá:** `doctor` SẠCH · `--check-all` 14/14 (100%) · 63/63 test OK.
