@@ -27,3 +27,8 @@
 ## [2026-08-12] schema | Nâng cấp Bộ Não 2 thành research vault: .hermes.md §20-§30 (chuỗi 5 cổng, evidence operator) — BOSS duyệt plan
 ## [2026-08-12] ingest | Seed lớp bằng chứng: 12 nguồn + 8 findings + 3 claims (CLM-0001/2/3, đều proposed) + queue + run-2026-08-12-01; verified/ rỗng
 ## [2026-08-12] ingest | Nối cầu: source research-agent-vault-evidence thêm links claim + index mục Evidence
+## [2026-08-14] schema | Pipeline ingest LLM-extract → code-verify → staging: 6 module ingest/ + 63 test; .hermes.md §31 (bất biến canonical, ngưỡng 0.97/0.80, guard số liệu+phủ định, cấm quote nối '...')
+## [2026-08-14] fix | Lỗi chí tử bản đầu: fuzzy so CẢ FILE với quote → ratio ~0.02 → mọi quote lệch 1 dấu cách bị gán 'bịa'. Đo thật SRC-0002: cũ 0.0384 vs mới 0.9975 cùng input. Đã đổi sang so trên cửa sổ; test_corpus.py canh vĩnh viễn
+## [2026-08-14] ingest | Chuyển 12 file Clippings/ → raw/articles/ (SRC-0013..0024 sai path): nguồn resolve được 12/24 → 24/24. Còn 4 bản clip trùng chưa xoá
+## [2026-08-14] schema | Nâng 13 finding cũ lên char-offset: 4 gắn offset, 5 heal tự động (mất **bold**), 3 heal thủ công (FND-0005/0006/0012), FND-0004 tách thành FND-0017+FND-0018 (superseded). Audit: 14/14 truy vết đúng ký tự (100%)
+## [2026-08-14] tool | ingest/resolve.py — resolver click-to-source (USP): id → span ký tự + line:col + obsidian:// URI; --check-all làm cổng chất lượng, chỉ exit 0 khi phủ 100%

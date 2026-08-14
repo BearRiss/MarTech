@@ -25,7 +25,10 @@ def load_sources():
                         pass
     return sources
 
-def load_findings():
+def load_findings(include_superseded=False):
+    """Mặc định BỎ QUA record status=superseded — chúng được giữ trong
+    findings.jsonl chỉ để làm vết audit, không còn là bằng chứng đang dùng
+    (xem .hermes.md §31.5)."""
     findings = []
     p = VAULT_DIR / "knowledge" / "findings.jsonl"
     if p.exists():
@@ -33,9 +36,12 @@ def load_findings():
             for line in f:
                 if line.strip():
                     try:
-                        findings.append(json.loads(line))
+                        rec = json.loads(line)
                     except Exception:
-                        pass
+                        continue
+                    if not include_superseded and rec.get("status") == "superseded":
+                        continue
+                    findings.append(rec)
     return findings
 
 def parse_claim_file(path):

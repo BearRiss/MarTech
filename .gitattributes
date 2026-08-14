@@ -1,0 +1,20 @@
+# Khoá line-ending về LF cho toàn vault.
+#
+# VÌ SAO BẮT BUỘC: char-offset trong findings.jsonl được tính trên text canonical
+# (UTF-8, no BOM, LF — xem .hermes.md §31.1). Máy này có core.autocrlf=true, nên
+# nếu không khoá thì lần checkout/clone tới git sẽ ghi file raw thành CRLF, mỗi
+# dòng dài thêm 1 byte và offset lệch dần khi cắt thẳng trên byte đĩa.
+#
+# load_canonical() vẫn chuẩn hoá nên pipeline không sai, NHƯNG người mua pack cắt
+# thẳng byte sẽ ra sai chỗ. Khoá LF để offset khớp cả text canonical lẫn byte đĩa.
+
+* text=auto eol=lf
+
+*.md    text eol=lf
+*.jsonl text eol=lf
+*.py    text eol=lf
+*.json  text eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary

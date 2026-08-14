@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# File tạm của pipeline ingest — KHÔNG phải dữ liệu thật
+knowledge/*.selftest.jsonl
+knowledge/*.bak
+knowledge/*.bak-*
+tests/fixtures/
+
+# OS
+Thumbs.db
+desktop.ini

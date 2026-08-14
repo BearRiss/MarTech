@@ -1,0 +1,71 @@
+# Decision ledger
+
+> Ghi lại quyết định nào được đưa ra, bởi ai, dựa trên bằng chứng gì.
+> Research không có decision ledger sẽ quên lý do tại sao nó đổi hướng.
+> Quy ước ID: `DEC-` + 4 chữ số, không tái sử dụng (§25).
+
+---
+
+## DEC-0001 — Bất biến canonical là cột sống độ tin cậy
+
+- **Ngày:** 2026-08-14 · **Bởi:** BOSS duyệt kiến trúc, Ana thực thi
+- **Quyết định:** mọi finding phải thoả `load_canonical(source_id)[start:end] == source_text`,
+  offset tính trên text đã canonical-hoá (UTF-8, strip BOM, CRLF→LF), không phải byte thô.
+- **Vì sao:** đây vừa là điều kiện để hệ thống bằng chứng trung thực, vừa là USP
+  của knowledge pack — click ra đúng ký tự nguồn, tất định.
+- **Hệ quả:** `.hermes.md` §31. Mọi consumer (kể cả UI sản phẩm) phải canonical-hoá
+  y hệt trước khi cắt chuỗi, nếu không offset lệch trên mọi máy Windows.
+
+## DEC-0002 — LLM đề xuất, CODE phán quyết
+
+- **Ngày:** 2026-08-14 · **Bởi:** BOSS
+- **Quyết định:** LLM chỉ được trả `{quote, observation}`; **tuyệt đối không** được
+  trả locator/offset/số dòng. Code tự tính và tự phán quyết.
+- **Vì sao:** để LLM tự khai vị trí là mở đường cho nó bịa cả bằng chứng lẫn địa chỉ
+  của bằng chứng — đầu độc chính hệ thống dựng ra để đảm bảo chính xác.
+- **Đánh đổi:** trích chậm hơn, tỉ lệ loại cao hơn. Chấp nhận: vault lấy độ tin,
+  không lấy kích thước.
+
+## DEC-0003 — `fuzzy_ratio` không được dùng làm bảo chứng ngữ nghĩa
+
+- **Ngày:** 2026-08-14 · **Bởi:** Ana đề xuất, ghi vào §31.3
+- **Bằng chứng:** đo thật — sửa 1 chữ trong quote 190 ký tự vẫn cho ratio `0.9886`,
+  tức lọt vào nhóm "chỉ lệch whitespace". Đổi `90%`→`80%` hay nuốt chữ `không`
+  đảo ngược hoàn toàn nghĩa mà ratio không phản ánh.
+- **Quyết định:** thêm guard trực giao — lệch **số liệu** hoặc lệch **từ phủ định**
+  ép review bắt buộc bất kể ratio. Và **chỉ `verified` mới auto-promote**.
+- **Hệ quả:** `altered`/`ambiguous` luôn qua mắt người, ratio cao đến đâu cũng vậy.
+
+## DEC-0004 — Quote phải là một đoạn liền mạch; FND-0004 bị tách
+
+- **Ngày:** 2026-08-14 · **Bởi:** BOSS uỷ quyền trực tiếp trong chat
+- **Bằng chứng:** FND-0004 nối hai mảnh cách nhau ~750 ký tự bằng `" ... "`.
+  Cả hai mảnh đều có thật trong nguồn (@1613, @2368) — không phải bịa — nhưng
+  quote nối không bao giờ có char-offset liền mạch, tức không truy vết được.
+- **Quyết định:** cấm quote nối bằng `...` (§31.5). FND-0004 → `status: superseded`,
+  thay bằng **FND-0017** và **FND-0018**, mỗi cái một đoạn liền mạch.
+- **Không xoá** FND-0004 (§25: id không tái sử dụng) — giữ làm vết audit.
+  `query_vault.py` và `resolve.py --check-all` đều bỏ qua record superseded.
+
+## DEC-0005 — Chữa lành quote khi duyệt, thay vì nới lỏng bất biến
+
+- **Ngày:** 2026-08-14 · **Bởi:** BOSS uỷ quyền
+- **Bằng chứng:** 8/13 finding cũ lệch nguồn, nguyên nhân áp đảo là quote bị lược
+  mất dấu `**bold**` của markdown.
+- **Phương án bị loại:** cho engine bỏ qua `**` khi so khớp. → **Từ chối**: nới lỏng
+  chuẩn so khớp là phá chính USP byte-exact.
+- **Quyết định:** giữ bất biến nghiêm ngặt, khi duyệt thì `quote := source_text`,
+  lưu `original_quote` để audit. Sau bước này mọi record thoả bất biến ở cấp quote.
+- **Ngoại lệ phải soi tay:** FND-0005 (quote nuốt mất 2 mục trong danh sách 6 mục),
+  FND-0006 (quote vốn là tóm tắt của người, không phải trích dẫn), FND-0012
+  (span sót `**` mở đầu). Ba ca này chữa tay, không để máy tự heal.
+
+## DEC-0006 — Gộp Clippings/ về raw/articles/
+
+- **Ngày:** 2026-08-14 · **Bởi:** BOSS chọn phương án "di chuyển file"
+- **Bằng chứng:** 12/24 nguồn khai path `raw/articles/` nhưng file nằm ở `Clippings/`
+  → chỉ 12/24 nguồn dùng được. §18 vốn đã quy định Web Clipper đổ về `raw/articles/`.
+- **Quyết định:** chuyển 12 file về `raw/articles/`. Không đè file nào; không có
+  link nội bộ nào trỏ `Clippings/`. Kết quả 24/24 nguồn resolve được.
+- **Còn treo:** 4 file trong `Clippings/` là bản clip trùng (thân bài giống hệt,
+  khác mỗi frontmatter `created:`) — **chưa xoá, chờ BOSS quyết**.
