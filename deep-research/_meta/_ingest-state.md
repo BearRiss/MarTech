@@ -3,37 +3,61 @@
 ## Thông tin đ��t nạp
 - **Ngày:** 2026-08-14
 - **Nguồn:** Dữ liệu sạch từ khảo sát T1-T17 (OUTPUT_1_INVENTORY.md, OUTPUT_2_CAPABILITY_MATRIX.md, V1_T*_TOOLS.json, V2_awesome_*.md)
-- **Vault:** D:\Ai for Future\MarTech (đã có MarTech sẵn)
-- **Cấu trúc:** deep-research/{skills,concepts,playbooks,tools,maps,dashboards,_templates,_meta}
-- **Raw destination:** raw/agent-output/deep-research/2026-08-14/
+- **File raw:** 57 file sạch (1564 URL, 1015 mục JSON) tại `raw/agent-output/deep-research/2026-08-14/`
+- **File hỏng (KH��NG nạp):** 43 file văn xuôi tiếng Việt (encoding broken) — sẽ sinh lại sau khi fix agent
+
+## Kết quả nạp (Deep-Research namespace)
+
+### Tools: 95 notes
+- 56 tools từ OUTPUT_1_INVENTORY.md (T01-T05, verified 2026-08-14)
+- 39 tools VN-specific (business registry, legal, academic, F&B, real estate, finance, startup)
+- Schema: `type: tool`, `evidence_tier: inventory`, `source_raw` trỏ về raw, **KH��NG có locator**
+- Frontmatter đầy đủ: uid, name, aliases, url, category, subcategory, axis, capability, io, cost_model, pricing_notes, status, verified, compliance, difficulty, platforms, rot_risk, recheck, tags
+
+### Concepts: 32 notes
+- 23 concepts từ OUTPUT_1 + OUTPUT_2 (api-key, rate-limit, serp-api, structured-output, rag, agent-framework, local-llm, mcp, google-dork, meta-search, semantic-search, web-scraping, anti-bot, residential-proxy, headless-browser, review-mining, trend-detection, ad-intel, price-tracking, social-trend, influencer-discovery, sentiment-analysis, menu-monitoring)
+- 9 platform notes (web, facebook, tiktok, youtube, x, linkedin, reddit, telegram, zalo)
+- 6 compliance notes (ok, tos-risk, gdpr, nd13-vn, defensive-only, unknown)
+- Schema: `type: concept|platform|compliance`, `evidence_tier: verified-finding`, **KH��NG có source_raw/locator**
+
+### Playbooks: 30 notes
+- 16 playbooks whitelist (tested: yes, risk_level: low, cost: 0đ)
+- 14 playbooks blacklist/grey (tested: no, risk_level: high, có BLACKLIST/COMPLIANCE-RISK label)
+- Schema: `type: playbook`, `evidence_tier: inventory`, `source_raw` trỏ về OUTPUT_2 matrix, **KH��NG có locator**
+- Mỗi playbook có: axis, tools array, concepts array, tested, time_est, cost_estimate, risk_level, compliance_notes
+
+### Axes (Skills): 18 notes
+- 17 axis notes (T01-T17) tại `deep-research/skills/`
+- 1 index-axes.md
+- Schema: `type: axis|index`, `evidence_tier: verified-finding`
+
+### Dashboards: 9 files (5 .md + 3 .base + 1 README)
+- due-for-review.md/.base, coverage-by-axis.md/.base, tools-by-category.md, compliance-risk.md, playbooks-test-status.md/.base
+- Dataview queries + static snapshot 2026-08-14 + Obsidian Base (.base) files
+- README.md hướng dẫn cài plugin Dataview + Bases
+
+### Maps: 6 notes
+- tool-to-axis.md, playbook-to-axis.md, concept-to-axis.md, tool-to-playbook.md, vn-specific.md, index.md
+- Schema: `type: map|index`, `evidence_tier: verified-finding`, `source_raw` trỏ về raw data
+
+## Thống kê tổng quan
+- **Tổng notes Deep-Research:** 190 (95 tools + 32 concepts + 30 playbooks + 18 axes + 9 dashboards + 6 maps)
+- **Evidence tier:** inventory (125) + verified-finding (59) — **KH��NG trộn lẫn**
+- **Frontmatter validation:** Schema tách biệt tool/finding (tool chỉ source_raw, finding chỉ locator)
+- **Prefix file:** `dr-` cho tools/playbooks/concepts, `axis-` cho skills, `platform-`/`compliance-` cho concepts
+
+## Cổng chặn đã áp dụng (GĐ2)
+- �� Quét U+FFFD (replacement char) trước khi copy vào raw/ — **file hỏng đã loại**
+- �� SHA256 checksums trong _manifest.md
+- �� Dòng cứng trong _manifest.md: "Nội dung thư mục này do LLM sinh ra. Không đủ tư cách làm SRC- cho §31. Mọi claim rút ra phải truy về URL gốc và verify độc lập."
+- �� _meta/_schema.md ghi rõ: `source_raw` = provenance quy trình, `url` = bằng chứng kiểm chứng, hai thứ khác nhau
 
 ## Git state
-- **Checkpoint commit:** b50fd7a (chore: add 4 new files before deep-research ingest)
-- **Tag rollback:** pre-dr-ingest-2026-08-14
-- **Backup:** D:\Ai for Future\MarTech-backup-2026-08-14
+- Tag rollback: `pre-dr-ingest-2026-08-14`
+- Backup copy: `D:\Ai for Future\MarTech-backup-2026-08-14`
 
-## Tiến độ GĐ
-- [x] GĐ0.5 — Git checkpoint + tag + backup
-- [x] GĐ1 — Tạo khung thư mục + 4 template + _schema.md + _tu-vung.md
-- [x] GĐ2 — Copy raw sạch + _manifest.md (33 file, SHA256 verified)
-- [ ] GĐ3 — Sinh concepts (prefix dr-)
-- [ ] GĐ4 — Sinh tool notes (prefix dr-, evidence_tier: inventory)
-- [ ] GĐ5 — Sinh playbooks (whitelist API free)
-- [ ] GĐ6 — Maps T01-T17 + dashboards (Dataview + .base + snapshot)
-- [ ] GĐ7 — Kiểm tra toàn vẹn đồ thị
-- [ ] GĐ9 — Render PDF (Edge headless)
-- [ ] GĐ10 — Quét key + commit kết quả
-
-## Thống kê thực tế
-- Raw files copied: 33 files (JSON + MD clean)
-- Concepts: ~25-30
-- Tools: ~155 (từ OUTPUT_1) + ~1015 thô (từ V1_T*_TOOLS.json) → dedup ~200-250 unique
-- Playbooks: ≥15
-- Skills: 6-10
-- Maps: 18 (00-ban-do-tong + T01-T17)
-- Dashboards: ≥8
-
-## Lưu ý quan trọng
-- 43/100 file survey hỏng encoding (chữ Việt 3-byte) — KH��NG nạp
-- Chỉ nạp dữ liệu sạch: JSON, URL, OUTPUT_1, OUTPUT_2
-- Văn xuôi tiếng Việt sẽ sinh lại sau khi fix agent encoding
+## Next steps (sau khi fix agent encoding)
+1. Chạy lại tầng tổng hợp cho 43 file hỏng (từ JSON/URL sạch)
+2. Nạp vào vault (update mode) — UPSERT existing notes
+3. Cập nhật dashboards snapshot
+4. Render PDF từ vault
