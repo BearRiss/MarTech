@@ -10,6 +10,7 @@
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -47,6 +48,31 @@ for _stream in (sys.stdout, sys.stderr):
         _stream.reconfigure(encoding="utf-8")  # console Windows mặc định cp1252
     except AttributeError:
         pass
+
+
+def find_stray_clips() -> list:
+    """Tìm file clip lạc chỗ — clip có frontmatter `source:` mà nằm ngoài raw/.
+
+    Bối cảnh: Obsidian Web Clipper mặc định ghi vào `Clippings/`, trong khi §18
+    quy định đích là `raw/articles/`. Lần trước 12 file dồn im lặng suốt 2 ngày
+    mới bị phát hiện. Cổng này để lộ ngay từ lần doctor kế tiếp.
+    """
+    strays = []
+    skip = {".git", ".obsidian", "__pycache__", "node_modules", "raw"}
+    for path in VAULT_ROOT.rglob("*.md"):
+        rel = path.relative_to(VAULT_ROOT)
+        if rel.parts and rel.parts[0] in skip:
+            continue
+        try:
+            head = path.read_text(encoding="utf-8", errors="replace")[:400]
+        except OSError:
+            continue
+        if not head.lstrip("﻿").startswith("---"):
+            continue
+        # frontmatter kiểu Web Clipper: có source: <url>
+        if re.search(r"^source:\s*\"?https?://", head, re.MULTILINE):
+            strays.append(rel)
+    return sorted(strays)
 
 
 def cmd_doctor(args) -> int:
@@ -95,6 +121,24 @@ def cmd_doctor(args) -> int:
         )
 
     problems += len(broken)
+
+    # Cổng chặn clip lạc chỗ (§18 + DEC-0007)
+    strays = find_stray_clips()
+    if strays:
+        problems += len(strays)
+        print(f"\n⚠ {len(strays)} file clip nằm NGOÀI raw/ — Web Clipper đang trỏ sai chỗ:")
+        for rel in strays[:15]:
+            print(f"  ✗ {rel}")
+        if len(strays) > 15:
+            print(f"  … và {len(strays) - 15} file nữa")
+        print("  → Sửa Note location của template trong Obsidian Web Clipper thành"
+              " `raw/articles`,\n    rồi chuyển các file trên vào raw/articles/ và bổ sung sources.jsonl.")
+    else:
+        # CHỈ khẳng định điều thật sự kiểm được: hiện không có file lạc chỗ.
+        # Không suy ra "clipper đã cấu hình đúng" — cấu hình đó nằm trong
+        # storage của extension trên trình duyệt, script này không đọc.
+        print("\nClip lạc chỗ: không phát hiện file nào ngoài raw/")
+
     print("\nKẾT LUẬN:", "SẠCH" if problems == 0 else f"{problems} vấn đề cần xử lý")
     return 0 if problems == 0 else 1
 
