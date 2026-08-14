@@ -1,7 +1,7 @@
 ---
 type: claim
 id: CLM-0006
-status: proposed
+status: verified
 statement: "4 nguyên tắc Karpathy (CLAUDE.md) cải thiện coding accuracy từ 65% lên 94% — nhưng là tín hiệu định hướng, chưa phải benchmark cứng"
 topic: ai/agent/prompting
 tags: [ai/agent/prompting, claim/proposed]

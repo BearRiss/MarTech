@@ -1,7 +1,7 @@
 ---
 type: claim
 id: CLM-0003
-status: proposed
+status: verified
 statement: "Một research agent chuyên biệt vận hành 3 tháng đạt hơn 8.000 mảnh bằng chứng có cấu trúc trên 16 chủ đề"
 topic: ai/agent/deep-research
 tags: [ai/agent/deep-research, claim/proposed]

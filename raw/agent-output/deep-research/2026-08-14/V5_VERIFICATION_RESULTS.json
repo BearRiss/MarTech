@@ -1,0 +1,740 @@
+[
+  {
+    "url": "https://kagi.com/api",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 404,
+    "final_url": "https://kagi.com/api",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:24:53.515060"
+  },
+  {
+    "url": "https://brave.com/search/api/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://brave.com/search/api/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:53.532202"
+  },
+  {
+    "url": "https://serpapi.com/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://serpapi.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:53.579578"
+  },
+  {
+    "url": "https://www.scrapingbee.com/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.scrapingbee.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:53.665550"
+  },
+  {
+    "url": "https://www.scrapingbee.com/documentation/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.scrapingbee.com/documentation/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:53.709844"
+  },
+  {
+    "url": "https://serpapi.com/search-api",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://serpapi.com/search-api",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:53.775313"
+  },
+  {
+    "url": "https://github.com/stract/stract",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 404,
+    "final_url": "https://github.com/stract/stract",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:24:53.932521"
+  },
+  {
+    "url": "https://www.mojeek.com/services/api",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 404,
+    "final_url": "https://www.mojeek.com/services/api",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:24:53.993329"
+  },
+  {
+    "url": "https://jina.ai/reader/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://jina.ai/reader/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.026945"
+  },
+  {
+    "url": "https://github.com/searxng/searxng",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/searxng/searxng",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.044102"
+  },
+  {
+    "url": "https://github.com/benbusby/whoogle-search",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/benbusby/whoogle-search",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.125797"
+  },
+  {
+    "url": "https://docs.tavily.com/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://docs.tavily.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.178639"
+  },
+  {
+    "url": "https://exa.ai/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://exa.ai/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.190801"
+  },
+  {
+    "url": "https://searx.be/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://searx.be/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.223346"
+  },
+  {
+    "url": "https://firecrawl.dev/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.firecrawl.dev/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.271585"
+  },
+  {
+    "url": "https://tavily.com/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.tavily.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.368104"
+  },
+  {
+    "url": "https://search.marginalia.nu/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md, V2_COMMUNITY_SCAN.md",
+    "status": 405,
+    "final_url": "https://marginalia-search.com/",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:24:54.685990"
+  },
+  {
+    "url": "https://github.com/mendableai/firecrawl",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/firecrawl/firecrawl",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:24:54.855085"
+  },
+  {
+    "url": "https://stract.net/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='stract.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='stract.net', port=443) at 0x2180ba0a5d0>, 'Connection to stract.net timed out. (connect timeout=10)'))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:03.371993"
+  },
+  {
+    "url": "https://r.jina.ai/http://<URL>",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=10)",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:04.106633"
+  },
+  {
+    "url": "https://www.perplexity.ai/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 403,
+    "final_url": "https://www.perplexity.ai/",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:05.253217"
+  },
+  {
+    "url": "https://docs.perplexity.ai/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://docs.perplexity.ai/docs/getting-started/overview",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.474237"
+  },
+  {
+    "url": "https://browserbase.com/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.browserbase.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.506104"
+  },
+  {
+    "url": "https://consensus.app/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://consensus.app/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.591241"
+  },
+  {
+    "url": "https://github.com/ScrapeGraphAI/ScrapeGraphAI",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 404,
+    "final_url": "https://github.com/ScrapeGraphAI/ScrapeGraphAI",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:05.656572"
+  },
+  {
+    "url": "https://elicit.org/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://elicit.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.692805"
+  },
+  {
+    "url": "https://github.com/langchain-ai/deep-researcher",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 404,
+    "final_url": "https://github.com/langchain-ai/deep-researcher",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:05.850846"
+  },
+  {
+    "url": "https://github.com/unclecode/crawl4ai",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/unclecode/crawl4ai",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.867721"
+  },
+  {
+    "url": "https://github.com/assafelovic/gpt-researcher",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/assafelovic/gpt-researcher",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.918398"
+  },
+  {
+    "url": "https://docs.exa.ai/",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://exa.ai/docs/reference/search-api-guide",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.934915"
+  },
+  {
+    "url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:05.971472"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langgraph",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.247595"
+  },
+  {
+    "url": "https://github.com/yoheinakajima/babyagi",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/yoheinakajima/babyagi",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.349579"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.432520"
+  },
+  {
+    "url": "https://github.com/microsoft/autogen",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/microsoft/autogen",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.462427"
+  },
+  {
+    "url": "https://github.com/joaomdmoura/crewAI",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.730779"
+  },
+  {
+    "url": "https://github.com/sergiotapia/magnetissimo",
+    "name": "Show HN: Magnetissimo – Self-hosted torrent search",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/sergiotapia/magnetissimo",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.737857"
+  },
+  {
+    "url": "https://github.com/sacridini/awesome-geospatial",
+    "name": "**awesome-geospatial**",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/sacridini/awesome-geospatial",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.805504"
+  },
+  {
+    "url": "https://github.com/jxnl/instructor",
+    "name": "",
+    "source": "V1_OFFICIAL_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/567-labs/instructor",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:06.905288"
+  },
+  {
+    "url": "https://blog.meilisearch.com/v1-enterprise-ready-stable/",
+    "name": "Meilisearch 1.0 – Open-source search engine",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.meilisearch.com/blog/v1-enterprise-ready-stable",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:07.277277"
+  },
+  {
+    "url": "https://typesense.org/",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://typesense.org/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:08.408975"
+  },
+  {
+    "url": "### Search Operators cho nhà báo VN:\n```\nsite:vnexpress.net \"keyword\" after:2024-01-01 before:2024-12-31\nsite:tapchi.gov.vn \"nghị định\" \"số\" \"năm 2024\"\nsite:chinhphu.vn \"quyết định\" \"thủ tướng\"\nintitle:\"bản tin\" \"keyword\" site:gov.vn\n```\n\n---\n\n## 2. LU��T S�� / PHÁP L�� / COMPLIANCE (Legal)\n\n### Workflow đặc thù:\n- Tra cứu văn bản pháp luật (hiệu lực, sửa đổi, hướng dẫn)\n- Tra án lệ, tư pháp án (precedent)\n- Due diligence doanh nghiệp (MST, cấp phép, xử phạt)\n- Tra cứu quy hoạch, đất đai, BĐS\n- So sánh văn bản (version control pháp luật)\n- Theo dõi thay đổi pháp luật (alert)\n\n### Công cụ chuyên ngành:",
+    "name": "**VN Only**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "No connection adapters were found for '### Search Operators cho nhà báo VN:\\n```\\nsite:vnexpress.net \"keyword\" after:2024-01-01 before:2024-12-31\\nsite:tapchi.gov.vn \"nghị định\" \"số\" \"năm 2024\"\\nsite:chinhphu.vn \"quyết định\" \"thủ tướng\"\\nintitle:\"bản tin\" \"keyword\" site:gov.vn\\n```\\n\\n---\\n\\n## 2. LU��T S�� / PHÁP L�� / COMPLIANCE (Legal)\\n\\n### Workflow đặc thù:\\n- Tra cứu văn bản pháp luật (hiệu lực, sửa đổi, hướng dẫn)\\n- Tra án lệ, tư pháp án (precedent)\\n- Due diligence doanh nghiệp (MST, cấp phép, xử phạt)\\n- Tra cứu quy hoạch, đất đai, BĐS\\n- So sánh văn bản (version control pháp luật)\\n- Theo dõi thay đổi pháp luật (alert)\\n\\n### Công cụ chuyên ngành:'",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.410970"
+  },
+  {
+    "url": "https://thuvienphapluat.vn - Văn bản, biểu mẫu, hỏi đáp, tra doanh nghiệp",
+    "name": "**Thư viện Pháp luật**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://thuvienphapluat.vn - Văn bản, biểu mẫu, hỏi đáp, tra doanh nghiệp",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.420857"
+  },
+  {
+    "url": "https://conghoan.vn - Văn bản đăng công báo (hiệu lực pháp lý)",
+    "name": "**Công báo điện tử**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://conghoan.vn - Văn bản đăng công báo (hiệu lực pháp lý)",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.421850"
+  },
+  {
+    "url": "https://tracuunnt.gdt.gov.vn - MST, tên, địa chỉ, trạng thái, ngành",
+    "name": "**Tra cứu MST (GDT)**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://tracuunnt.gdt.gov.vn - MST, tên, địa chỉ, trạng thái, ngành",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.421850"
+  },
+  {
+    "url": "https://congkhai.taichinh.gov.vn - Báo cáo tài chính nhà nước",
+    "name": "**Công khai tài chính**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://congkhai.taichinh.gov.vn - Báo cáo tài chính nhà nước",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.421850"
+  },
+  {
+    "url": "https://noip.gov.vn - Thương hiệu, bằng sáng chế, thiết kế",
+    "name": "**Bản quyền / Sở hữu trí tuệ (NOIP)**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://noip.gov.vn - Thương hiệu, bằng sáng chế, thiết kế",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.422848"
+  },
+  {
+    "url": "https://cafef.vn - Báo cáo tài chính VN, tỷ suất, tin tức",
+    "name": "**Cafef.vn**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://cafef.vn - Báo cáo tài chính VN, tỷ suất, tin tức",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.422848"
+  },
+  {
+    "url": "https://congkhai.taichinh.gov.vn - Dự án công, giải phóng mặt bằng",
+    "name": "**Ngân sách đầu tư công**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://congkhai.taichinh.gov.vn - Dự án công, giải phóng mặt bằng",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.422848"
+  },
+  {
+    "url": "https://www.meilisearch.com/",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://www.meilisearch.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:08.443097"
+  },
+  {
+    "url": "https://www.facebook.com/ads/library - Active ads, spend, demographic",
+    "name": "**Facebook Ads Library**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 403,
+    "final_url": "https://www.facebook.com/ads/library%20-%20Active%20ads,%20spend,%20demographic",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.545388"
+  },
+  {
+    "url": "https://www.linkedin.com/ad-library/ - B2B ads",
+    "name": "**LinkedIn Ad Library**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 404,
+    "final_url": "https://www.linkedin.com/ad-library/%20-%20B2B%20ads",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:08.867664"
+  },
+  {
+    "url": "https://brave.com/search-and-web-discovery/",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://brave.com/blog/search-and-web-discovery/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:08.968385"
+  },
+  {
+    "url": "https://github.com/jivoi/awesome-osint",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/jivoi/awesome-osint",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.155190"
+  },
+  {
+    "url": "https://github.com/Cugu/awesome-forensics",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/Cugu/awesome-forensics",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.171358"
+  },
+  {
+    "url": "https://github.com/hslatman/awesome-threat-intelligence",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/hslatman/awesome-threat-intelligence",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.179534"
+  },
+  {
+    "url": "https://github.com/enaqx/awesome-pentest",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/enaqx/awesome-pentest",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.187036"
+  },
+  {
+    "url": "https://github.com/valeriansaliou/sonic",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/valeriansaliou/sonic",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.216166"
+  },
+  {
+    "url": "https://github.com/mwmbl/mwmbl",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://github.com/mwmbl/mwmbl",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.220455"
+  },
+  {
+    "url": "https://stract.com/",
+    "name": "",
+    "source": "V2_COMMUNITY_SCAN.md",
+    "status": 200,
+    "final_url": "https://stract.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:09.420867"
+  },
+  {
+    "url": "https://vjol.vn - Tạp chí khoa học VN peer-reviewed",
+    "name": "**VJOL (Vietnam Journals Online)**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: https://vjol.vn - Tạp chí khoa học VN peer-reviewed",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.423979"
+  },
+  {
+    "url": "`trends.google.com.vn` - Xu hướng tìm kiếm VN",
+    "name": "**Google Trends VN**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Failed to parse: `trends.google.com.vn` - Xu hướng tìm kiếm VN",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.424512"
+  },
+  {
+    "url": "`scholar.google.com.vn` - Filter affiliation VN",
+    "name": "**Google Scholar VN**",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "Invalid URL '`scholar.google.com.vn` - Filter affiliation VN': No scheme supplied. Perhaps you meant https://`scholar.google.com.vn` - Filter affiliation VN?",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.424512"
+  },
+  {
+    "url": "https://noip.gov.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='noip.gov.vn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='noip.gov.vn', port=443): Failed to resolve 'noip.gov.vn' ([Errno 11001] getaddrinfo failed)\"))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.461476"
+  },
+  {
+    "url": "https://tracuunnt.gdt.gov.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='tracuunnt.gdt.gov.vn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)')))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.470294"
+  },
+  {
+    "url": "https://conghoan.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='conghoan.vn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='conghoan.vn', port=443): Failed to resolve 'conghoan.vn' ([Errno 11001] getaddrinfo failed)\"))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.480345"
+  },
+  {
+    "url": "https://congkhai.taichinh.gov.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='congkhai.taichinh.gov.vn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='congkhai.taichinh.gov.vn', port=443): Failed to resolve 'congkhai.taichinh.gov.vn' ([Errno 11001] getaddrinfo failed)\"))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.489023"
+  },
+  {
+    "url": "https://landinfo.gov.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='landinfo.gov.vn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='landinfo.gov.vn', port=443): Failed to resolve 'landinfo.gov.vn' ([Errno 11001] getaddrinfo failed)\"))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.501845"
+  },
+  {
+    "url": "https://dangkykinhdoanh.gdt.gov.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='dangkykinhdoanh.gdt.gov.vn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='dangkykinhdoanh.gdt.gov.vn', port=443): Failed to resolve 'dangkykinhdoanh.gdt.gov.vn' ([Errno 11001] getaddrinfo failed)\"))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.506463"
+  },
+  {
+    "url": "https://cafef.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://cafef.vn/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.542105"
+  },
+  {
+    "url": "https://vbpl.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://vbpl.vn/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.556718"
+  },
+  {
+    "url": "https://luatvietnam.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://luatvietnam.vn/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.560715"
+  },
+  {
+    "url": "https://www.facebook.com/ads/library",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 403,
+    "final_url": "https://www.facebook.com/ads/library",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.578804"
+  },
+  {
+    "url": "https://thuvienphapluat.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://thuvienphapluat.vn/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.674031"
+  },
+  {
+    "url": "https://vietstock.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://vietstock.vn/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.676612"
+  },
+  {
+    "url": "https://adstransparency.google.com/",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://adstransparency.google.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.759755"
+  },
+  {
+    "url": "https://inteltechniques.com/tools/",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://inteltechniques.com/tools/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.812976"
+  },
+  {
+    "url": "https://toaan.gov.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='toaan.gov.vn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)')))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:10.888840"
+  },
+  {
+    "url": "https://www.linkedin.com/ad-library/",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://www.linkedin.com/ad-library/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:10.927560"
+  },
+  {
+    "url": "https://ads.tiktok.com/business/creative-center",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://ads.tiktok.com/business/vi?tt4b_lang_redirect=1",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:11.663857"
+  },
+  {
+    "url": "https://vjol.vn",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": "ERROR",
+    "error": "HTTPSConnectionPool(host='vjol.vn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='vjol.vn', port=443): Failed to resolve 'vjol.vn' ([Errno 11001] getaddrinfo failed)\"))",
+    "accessible": false,
+    "verified_at": "2026-08-14T07:25:12.696662"
+  },
+  {
+    "url": "https://osintframework.com/",
+    "name": "",
+    "source": "V3_NICHE_PROFESSIONS.md",
+    "status": 200,
+    "final_url": "https://osintframework.com/",
+    "accessible": true,
+    "verified_at": "2026-08-14T07:25:12.908844"
+  }
+]

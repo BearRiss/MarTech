@@ -1,0 +1,944 @@
+[
+  {
+    "name": "General Search",
+    "url": "#-general-search",
+    "description": "[Google Dorks](#-google-dorks-tools)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Main National Search Engines",
+    "url": "#-main-national-search-engines",
+    "description": "[Meta Search](#-meta-search)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Privacy Focused Search Engines",
+    "url": "#-privacy-focused-search-engines",
+    "description": "[Data Breach Search Engines](#-databreach-search-engines)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Specialty Search Engines",
+    "url": "#-specialty-search-engines",
+    "description": "[Dark Web Search Engines](#-dark-web-search-engines)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Visual Search and Clustering Search Engines",
+    "url": "#-visual-search-and-clustering-search-engines",
+    "description": "[Similar Sites Search](#-similar-sites-search)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Document and Slides Search",
+    "url": "#-document-and-slides-search",
+    "description": "[Threat Actor Search](#-threat-actor-search)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Live Cyber Threat Maps",
+    "url": "#-live-cyber-threat-maps",
+    "description": "[File Search](#-file-search)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Pastebins",
+    "url": "#-pastebins",
+    "description": "[Code Search](#-code-search)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Major Social Networks",
+    "url": "#-major-social-networks",
+    "description": "[Real-Time Search, Social Media Search, and General Social Media Tools](#-real-time-search-social-media-search-and-general-social-media-tools)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Social Media Tools",
+    "url": "#social-media-tools",
+    "description": "[Twitter](#-twitter)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Facebook",
+    "url": "#-facebook",
+    "description": "[Instagram](#-instagram)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "TikTok",
+    "url": "#-tiktok",
+    "description": "[Pinterest](#-pinterest)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Reddit",
+    "url": "#-reddit",
+    "description": "[VKontakte](#-vkontakte)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Tumblr",
+    "url": "#-tumblr",
+    "description": "[LinkedIn](#-linkedin)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Telegram",
+    "url": "#-telegram",
+    "description": "[Steam](#-steam)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "GitHub",
+    "url": "#-github",
+    "description": "[Blog Search](#-blog-search)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Forums and Discussion Boards Search",
+    "url": "#-forums-and-discussion-boards-search",
+    "description": "[Username Check](#-username-check)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "People Investigations",
+    "url": "#-people-investigations",
+    "description": "[Email Search / Email Check](#-email-search--email-check)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Phone Number Research",
+    "url": "#-phone-number-research",
+    "description": "[Vehicle / Automobile Research](#-vehicle--automobile-research)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Expert Search",
+    "url": "#-expert-search",
+    "description": "[Company Research](#-company-research)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Job Search Resources",
+    "url": "#-job-search-resources",
+    "description": "[Q&A Sites](#-qa-sites)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Domain and IP Research",
+    "url": "#-domain-and-ip-research",
+    "description": "[Keywords Discovery and Research](#-keywords-discovery-and-research)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Image Search",
+    "url": "#-image-search",
+    "description": "[Image Analysis](#-image-analysis)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Video Search and Other Video Tools",
+    "url": "#-video-search-and-other-video-tools",
+    "description": "[Academic Resources and Grey Literature](#-academic-resources-and-grey-literature)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Geospatial Research and Mapping Tools",
+    "url": "#-geospatial-research-and-mapping-tools",
+    "description": "[News](#-news)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "News Digest and Discovery Tools",
+    "url": "#-news-digest-and-discovery-tools",
+    "description": "[Fact Checking](#-fact-checking)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Social Network Analysis",
+    "url": "#-social-network-analysis",
+    "description": "[Privacy and Encryption Tools](#-privacy-and-encryption-tools)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "DNS",
+    "url": "#-dns",
+    "description": "[Maritime](#-maritime)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Other Tools",
+    "url": "#-other-tools",
+    "description": "[Threat Intelligence](#-threat-intelligence)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "OSINT Videos",
+    "url": "#-osint-videos",
+    "description": "[OSINT Blogs](#-osint-blogs)",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Threat Actor Usernames",
+    "url": "https://threatactorusernames.com/",
+    "description": "search through 3M+ threat actor username records and discover where they operate online and post.",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Meta Search",
+    "url": "#-meta-search",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Data Breach Search Engines",
+    "url": "#-databreach-search-engines",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Dark Web Search Engines",
+    "url": "#-dark-web-search-engines",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Similar Sites Search",
+    "url": "#-similar-sites-search",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Threat Actor Search",
+    "url": "#-threat-actor-search",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "File Search",
+    "url": "#-file-search",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Code Search",
+    "url": "#-code-search",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Real-Time Search, Social Media Search, and General Social Media Tools",
+    "url": "#-real-time-search-social-media-search-and-general-social-media-tools",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Twitter",
+    "url": "#-twitter",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Instagram",
+    "url": "#-instagram",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "LinkedIn",
+    "url": "#-linkedin",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Blog Search",
+    "url": "#-blog-search",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Username Check",
+    "url": "#-username-check",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Email Search / Email Check",
+    "url": "#-email-search--email-check",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Vehicle / Automobile Research",
+    "url": "#-vehicle--automobile-research",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Company Research",
+    "url": "#-company-research",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Keywords Discovery and Research",
+    "url": "#-keywords-discovery-and-research",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Academic Resources and Grey Literature",
+    "url": "#-academic-resources-and-grey-literature",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Fact Checking",
+    "url": "#-fact-checking",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Threat Intelligence",
+    "url": "#-threat-intelligence",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "OSINT Blogs",
+    "url": "#-osint-blogs",
+    "description": "",
+    "source": "V2_awesome_osint.md"
+  },
+  {
+    "name": "Awesome Geospatial",
+    "url": "#awesome-geospatial---",
+    "description": "[Database](#database)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Image Classification \\& DIP Software",
+    "url": "#image-classification--dip-software",
+    "description": "[Geographic Information System](#geographic-information-system)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Web Map Development",
+    "url": "#web-map-development",
+    "description": "[Web Map Server](#web-map-server)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Google Earth Engine",
+    "url": "#google-earth-engine",
+    "description": "[Deep Learning](#deep-learning)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "JavaScript",
+    "url": "#javascript",
+    "description": "[Julia](#julia)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Geospatial Big Data",
+    "url": "#geospatial-big-data",
+    "description": "[Visualization](#visualization)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Podcasts",
+    "url": "#podcasts",
+    "description": "[References and other awesome lists](#references-and-other-awesome-lists)",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Web Map Server",
+    "url": "#web-map-server",
+    "description": "",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "References and other awesome lists",
+    "url": "#references-and-other-awesome-lists",
+    "description": "",
+    "source": "V2_awesome_geospatial.md"
+  },
+  {
+    "name": "Live Forensics",
+    "url": "#live-forensics",
+    "description": "[IOC Scanner](#ioc-scanner)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Carving",
+    "url": "#carving",
+    "description": "[Memory Forensics](#memory-forensics)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Network Forensics",
+    "url": "#network-forensics",
+    "description": "[Windows Artifacts](#windows-artifacts)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "NTFS/MFT Processing",
+    "url": "#ntfsmft-processing",
+    "description": "[OS X Forensics](#os-x-forensics)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Mobile Forensics",
+    "url": "#mobile-forensics",
+    "description": "[Docker Forensics](#docker-forensics)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Internet Artifacts",
+    "url": "#internet-artifacts",
+    "description": "[Timeline Analysis](#timeline-analysis)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Metadata Forensics",
+    "url": "#metadata-forensics",
+    "description": "[Steganography](#steganography)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Learn Forensics",
+    "url": "#learn-forensics",
+    "description": "[CTFs and Challenges](#ctfs-and-challenges)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "AboutDFIR – The Definitive Compendium Project",
+    "url": "https://aboutdfir.com",
+    "description": "Collection of forensic resources for learning and research. Offers lists of certifications, books, blogs, challenges and more",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Forensics tools on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_digital_forensics_tools",
+    "description": "[Eric Zimmerman's Tools](https://ericzimmerman.github.io/#!index.md)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "bitscout",
+    "url": "https://github.com/vitaly-kamluk/bitscout",
+    "description": "LiveCD/LiveUSB for remote forensic acquisition and analysis",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Tsurugi Linux",
+    "url": "https://tsurugi-linux.org/",
+    "description": "Linux distribution for forensic analysis",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "WinFE",
+    "url": "https://www.winfe.net/home",
+    "description": "Windows Forensics environment",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "AIFT",
+    "url": "https://github.com/FlipForensics/AIFT",
+    "description": "AIFT (AI Forensic Triage) parses evidence using dissect and generates AI-assisted forensic reports.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Dissect",
+    "url": "https://github.com/fox-it/dissect",
+    "description": "Dissect is a digital forensics & incident response framework and toolset that allows you to quickly access and analyse forensic artefacts from various disk and file formats, developed by Fox-IT (part of NCC Group).",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "IntelMQ",
+    "url": "https://github.com/certtools/intelmq",
+    "description": "IntelMQ collects and processes security feeds",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Kuiper",
+    "url": "https://github.com/DFIRKuiper/Kuiper",
+    "description": "Digital Investigation Platform",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "OpenRelik",
+    "url": "https://openrelik.org/",
+    "description": "Forensic platform to store file artifacts and run workflows",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "turbinia",
+    "url": "https://github.com/google/turbinia",
+    "description": "Turbinia is an open-source framework for deploying, managing, and running forensic workloads on cloud platforms",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "IPED - Indexador e Processador de Evidências Digitais",
+    "url": "https://github.com/sepinf-inc/IPED",
+    "description": "Brazilian Federal Police Tool for Forensic Investigations",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Wombat Forensics",
+    "url": "https://github.com/pjrinaldi/wombatforensics",
+    "description": "Forensic GUI tool",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "grr",
+    "url": "https://github.com/google/grr",
+    "description": "GRR Rapid Response: remote live forensics for incident response",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "InnerWarden",
+    "url": "https://github.com/InnerWarden/innerwarden",
+    "description": "Security agent with built-in forensic capture (process state, network connections, memory maps, hidden process detection via direct /proc reads)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "UAC",
+    "url": "https://github.com/tclahr/uac",
+    "description": "UAC (Unix-like Artifacts Collector) is a Live Response collection script for Incident Response that makes use of native binaries and tools to automate the collection of AIX, Android, ESXi, FreeBSD, Linux, macOS, NetBSD, NetScaler, OpenBSD and Solaris systems artifacts.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Fastfinder",
+    "url": "https://github.com/codeyourweb/fastfinder",
+    "description": "Fast customisable cross-platform suspicious file finder. Supports md5/sha1/sha256 hashes, literal/wildcard strings, regular expressions and YARA rules",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Acquire",
+    "url": "https://github.com/fox-it/acquire",
+    "description": "Acquire is a tool to quickly gather forensic artifacts from disk images or a live system into a lightweight container",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "artifactcollector",
+    "url": "https://github.com/forensicanalysis/artifactcollector",
+    "description": "A customizable agent to collect forensic artifacts on any Windows, macOS or Linux system",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "DFIR ORC",
+    "url": "https://dfir-orc.github.io/",
+    "description": "Forensics artefact collection tool for systems running Microsoft Windows",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "FireEye Memoryze",
+    "url": "https://fireeye.market/apps/211368",
+    "description": "A free memory forensic software",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "FIT",
+    "url": "https://github.com/fit-project/fit",
+    "description": "Forensic acquisition of web pages, emails, social media, etc.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "ForensicMiner",
+    "url": "https://github.com/securityjoes/ForensicMiner",
+    "description": "A PowerShell-based DFIR automation tool, for artifact and evidence collection on Windows machines.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Fuji",
+    "url": "https://github.com/Lazza/Fuji/",
+    "description": "MacOS forensic acquisition made simple. It creates full file system copies or targeted collection of Mac computers.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Magnet RAM Capture / DumpIt",
+    "url": "https://www.magnetforensics.com/resources/magnet-dumpit-for-windows/",
+    "description": "A free imaging tool designed to capture the physical memory",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "SPECTR3",
+    "url": "https://github.com/alpine-sec/SPECTR3",
+    "description": "Acquire, triage and investigate remote evidence via portable iSCSI readonly access",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "unix_collector",
+    "url": "https://github.com/op7ic/unix_collector",
+    "description": "A live forensic collection script for UNIX-like systems as a single script.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "WinTriage",
+    "url": "https://www.securizame.com/wintriage-the-triage-tool-for-windows-dfirers/",
+    "description": "Wintriage is a live response tool that extracts Windows artifacts. It must be executed with local or domain administrator privileges and recommended to be done from an external drive.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "FTK Imager",
+    "url": "https://www.exterro.com/digital-forensics-software/ftk-imager",
+    "description": "Free imaging tool for windows",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "bulk_extractor",
+    "url": "https://github.com/simsong/bulk_extractor",
+    "description": "Extracts information such as email addresses, creditcard numbers and histrograms from disk images",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "floss",
+    "url": "https://github.com/mandiant/flare-floss",
+    "description": "Static analysis tool to automatically deobfuscate strings from malware binaries",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "NetworkMiner",
+    "url": "https://www.netresec.com/?page=Networkminer",
+    "description": "Network Forensic Analysis Tool",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "FRED",
+    "url": "https://www.pinguin.lu/fred",
+    "description": "Cross-platform microsoft registry hive editor",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Hayabusa",
+    "url": "https://github.com/Yamato-Security/hayabusa",
+    "description": "A sigma-based threat hunting and fast forensics timeline generator for Windows event logs.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "LogonTracer",
+    "url": "https://github.com/JPCERTCC/LogonTracer",
+    "description": "Investigate malicious Windows logon by visualizing and analyzing Windows event log",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "RegRipper3.0",
+    "url": "https://github.com/keydet89/RegRipper3.0",
+    "description": "RegRipper is an open source Perl tool for parsing the Registry and presenting it for analysis",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "RegRippy",
+    "url": "https://github.com/airbus-cert/regrippy",
+    "description": "A framework for reading and extracting useful forensics data from Windows registry hives",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "MFTExtractor",
+    "url": "https://github.com/aarsakian/FileSystemForensics",
+    "description": "MFT-Parser",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "NTFS journal parser",
+    "url": "http://strozfriedberg.github.io/ntfs-linker/",
+    "description": "[NTFSTool](https://github.com/thewhiteninja/ntfstool) - Complete NTFS forensics tool",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "RecuperaBit",
+    "url": "https://github.com/Lazza/RecuperaBit",
+    "description": "Reconstruct and recover NTFS data",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "mac_apt (macOS Artifact Parsing Tool)",
+    "url": "https://github.com/ydkhatri/mac_apt",
+    "description": "Extracts forensic artifacts from disk images or live machines",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "ArtEx",
+    "url": "https://www.doubleblak.com/index.php",
+    "description": "Artifact Examiner for iOS Full File System extractions",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "MobSF",
+    "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+    "description": "An automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "hindsight",
+    "url": "https://github.com/RyanDFIR/hindsight",
+    "description": "Internet history forensics for Google Chrome/Chromium",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "WinSearchDBAnalyzer",
+    "url": "https://github.com/moaistory/WinSearchDBAnalyzer",
+    "description": "This tool can parse normal records and recover deleted records in Windows.edb.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "DFTimewolf",
+    "url": "https://github.com/log2timeline/dftimewolf",
+    "description": "Framework for orchestrating forensic collection, processing and data export using GRR and Rekall",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "timesketch",
+    "url": "https://github.com/google/timesketch",
+    "description": "Collaborative forensic timeline analysis",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Disk Arbitrator",
+    "url": "https://github.com/aburgh/Disk-Arbitrator",
+    "description": "A Mac OS X forensic utility designed to help the user ensure correct forensic procedures are followed during imaging of a disk device",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "hashcat",
+    "url": "https://hashcat.net/hashcat/",
+    "description": "Fast password cracker with GPU support",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "John the Ripper",
+    "url": "https://www.openwall.com/john/",
+    "description": "Password cracker",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "dfirtrack",
+    "url": "https://github.com/dfirtrack/dfirtrack",
+    "description": "Digital Forensics and Incident Response Tracking application, track systems",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "sherloq",
+    "url": "https://github.com/GuidoBartoli/sherloq",
+    "description": "An open-source digital photographic image forensic toolset",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "EXIF Editor",
+    "url": "https://exifeditor.io/",
+    "description": "In-browser, privacy first EXIF Viewer/Editor/Analysis tool (Zero Sign Up). Home to the The EXIF Guide, and The EXIF Quiz.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "mat2",
+    "url": "https://github.com/jvoisin/mat2",
+    "description": "Metadata removal tool, supporting a wide range of commonly used file formats",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "oletools",
+    "url": "https://github.com/decalage2/oletools",
+    "description": "Tools to analyze Microsoft OLE2 files and MS Office documents for malware analysis and forensics",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "pdf-parser",
+    "url": "https://blog.didierstevens.com/programs/pdf-tools/",
+    "description": "Parse and analyze PDF files to extract metadata and identify malicious content",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Sonicvisualizer",
+    "url": "https://www.sonicvisualiser.org",
+    "description": ":zzz: [Steghide](https://github.com/StegHigh/steghide) - is a steganography program that hides data in various kinds of image and audio files",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Zsteg",
+    "url": "https://github.com/zed-0xff/zsteg",
+    "description": "Detect steganography hidden in PNG and BMP files",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Forensic challenges",
+    "url": "https://www.amanhardikar.com/mindmaps/ForensicChallenges.html",
+    "description": "Mindmap of forensic challenges",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "CyberDefenders",
+    "url": "https://cyberdefenders.org/blueteam-ctf-challenges/?type=ctf",
+    "description": "[DefCon CTFs](https://archive.ooo) - archive of DEF CON CTF challenges.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Forensics CTFs",
+    "url": "https://github.com/apsdehal/awesome-ctf/blob/master/README.md#forensics",
+    "description": "[MagnetForensics CTF Challenge](https://www.magnetforensics.com/blog/magnet-weekly-ctf-challenge/)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "MalwareTech Labs",
+    "url": "https://malwaretech.com/labs/",
+    "description": ":zzz: [MemLabs](https://github.com/stuxnet999/MemLabs)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "ForensicsFocus",
+    "url": "https://www.forensicfocus.com/",
+    "description": "[SANS Digital Forensics](https://www.sans.org/cybersecurity-focus-areas/digital-forensics-incident-response)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Netresec",
+    "url": "https://www.netresec.com/index.ashx?page=Blog",
+    "description": "[SANS Forensics Blog](https://www.sans.org/blog?focus-area=digital-forensics)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "This Week In 4n6",
+    "url": "https://thisweekin4n6.com/",
+    "description": "Weekly updates for forensics",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Network Forensics: Tracking Hackers through Cyberspace",
+    "url": "https://www.pearson.com/en-us/subject-catalog/p/Davidoff-Network-Forensics-Tracking-Hackers-through-Cyberspace/P200000009228",
+    "description": "Learn to recognize hackers’ tracks and uncover network-based evidence",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "The Art of Memory Forensics",
+    "url": "https://memoryanalysis.net/amf/",
+    "description": "Detecting Malware and Threats in Windows, Linux, and Mac Memory",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Digital Forensic Challenge Images",
+    "url": "https://www.ashemery.com/dfir.html",
+    "description": "Two DFIR challenges with images",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "/r/computerforensics/",
+    "url": "https://www.reddit.com/r/computerforensics/",
+    "description": "Subreddit for computer forensics",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "CybersecurityGuide – Digital Forensics Careers",
+    "url": "https://cybersecurityguide.org/careers/digital-forensics/",
+    "description": "Guide on skills, certs, and career paths in cyber forensics.",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "ForensicPosters",
+    "url": "https://github.com/Invoke-IR/ForensicPosters",
+    "description": "Posters of file system structures",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Infosec",
+    "url": "https://github.com/onlurking/awesome-infosec",
+    "description": "[Malware Analysis](https://github.com/rshipp/awesome-malware-analysis)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Social Engineering",
+    "url": "https://github.com/giuliacassara/awesome-social-engineering",
+    "description": "[YARA](https://github.com/InQuest/awesome-yara)",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Memory Forensics",
+    "url": "#memory-forensics",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Windows Artifacts",
+    "url": "#windows-artifacts",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "OS X Forensics",
+    "url": "#os-x-forensics",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Docker Forensics",
+    "url": "#docker-forensics",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Steganography",
+    "url": "#steganography",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "ExifTool",
+    "url": "https://exiftool.org/",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "DefCon CTFs",
+    "url": "https://archive.ooo",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "MagnetForensics CTF Challenge",
+    "url": "https://www.magnetforensics.com/blog/magnet-weekly-ctf-challenge/",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "SANS Digital Forensics",
+    "url": "https://www.sans.org/cybersecurity-focus-areas/digital-forensics-incident-response",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Forensics StartMe by Stark 4N6",
+    "url": "https://startme.stark4n6.com",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "SANS Forensics Blog",
+    "url": "https://www.sans.org/blog?focus-area=digital-forensics",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Zena Forensics",
+    "url": "https://blog.digital-forensics.it/",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Digital Forensics Tool Testing Images",
+    "url": "https://sourceforge.net/projects/dftt/",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Malware Analysis",
+    "url": "https://github.com/rshipp/awesome-malware-analysis",
+    "description": "",
+    "source": "V2_awesome_forensics.md"
+  },
+  {
+    "name": "Research, Standards & Books",
+    "url": "#research",
+    "description": "",
+    "source": "V2_awesome_threat_intel.md"
+  }
+]

@@ -1,7 +1,7 @@
 ---
 type: claim
 id: CLM-0004
-status: proposed
+status: verified
 statement: "Kiến trúc Hierarchical Supervisor cung cấp tỷ lệ cost-accuracy tối ưu nhất cho đa số ứng dụng multi-agent sản xuất"
 topic: ai/agent/architecture
 tags: [ai/agent/architecture, claim/proposed]

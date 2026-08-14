@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Internet Archive",
+    "url": "https://archive.org/",
+    "description": "* [Islegitsite](https://www.islegitsite.com/) - Checks if a website is trustworthy by analyzing its reputation, domain, and security based on public sources.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Offshore Leak Database",
+    "url": "https://offshoreleaks.icij.org",
+    "description": "* [RECAP Archive](https://www.courtlistener.com/recap/) - Public archive of PACER court documents.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "REDARCS",
+    "url": "https://the-eye.eu/redarcs/",
+    "description": "Reddit archives 2005-2023.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Reddit Archive",
+    "url": "https://www.redditarchive.com",
+    "description": "Historical archives of reddit posts.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telepahty",
+    "url": "https://github.com/proseltd/Telepathy-Community",
+    "description": "Telepathy is a tool that archives Telegram chats and analyzes communication patterns within the app. By providing insights into user interactions, message frequency, and content trends, Telepathy help",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "CCV",
+    "url": "https://github.com/liuliu/ccv",
+    "description": "C-based/Cached/Core Computer Vision Library, A Modern Computer Vision Library.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "sofia-ml",
+    "url": "https://code.google.com/archive/p/sofia-ml",
+    "description": "Suite of fast incremental algorithms.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iCl2-D-FS5mk0jFF6cYSJs_?sort=titleSorter",
+    "description": "[Lecture Notes](http://www-inst.eecs.berkeley.edu/~cs61c/sp15/#Calendar)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBDyz-ba4yDskqMDY6A1w_c",
+    "description": "Spring 2015 lectures",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBVK2QzAV-R7NMA1ZkaiR2y",
+    "description": "[Lecture Notes](https://sites.google.com/site/cs186fall2013/section-notes)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL3A16CFC42CA6EF4F",
+    "description": "[Code for Assignments](https://bitbucket.org/cs164_overlord/)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "honeypots",
+    "url": "https://github.com/qeeqbox/honeypots",
+    "description": "25 different honeypots in a single pypi package! (dns, ftp, httpproxy, http, https, imap, mysql, pop3, postgres, redis, smb, smtp, socks5, ssh, telnet, vnc, mssql, elastic, ldap, ntp, memcache, snmp, ",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "dnsMole",
+    "url": "https://code.google.com/archive/p/dns-mole/",
+    "description": "Analyses DNS traffic and potentionaly detect botnet command and control server activity, along with infected hosts.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Tracexploit",
+    "url": "https://code.google.com/archive/p/tracexploit/",
+    "description": "Replay network packets.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "LogAnon",
+    "url": "http://code.google.com/archive/p/loganon/",
+    "description": "Log anonymization library that helps having anonymous logs consistent between logs and network captures.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Honeymole",
+    "url": "https://web.archive.org/web/20100326040550/http://www.honeynet.org.pt:80/index.php/HoneyMole",
+    "description": "Deploy multiple sensors that redirect traffic to a centralized collection of honeypots.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "HoneyWeb",
+    "url": "https://code.google.com/archive/p/gsoc-honeyweb/",
+    "description": "Web interface created to manage and remotely share Honeyclients resources.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Droidbox",
+    "url": "https://code.google.com/archive/p/droidbox/",
+    "description": "Dockerized Low Interaction packaging",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Origami PDF",
+    "url": "https://code.google.com/archive/p/origami-pdf",
+    "description": "A tool for",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "SFlock",
+    "url": "https://github.com/jbremer/sflock",
+    "description": "Nested archive",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Malware Museum",
+    "url": "https://archive.org/details/malwaremuseum",
+    "description": "Collection of",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "AppCompatProcessor",
+    "url": "https://github.com/mbevilacqua/appcompatprocessor",
+    "description": "AppCompatProcessor has been designed to extract additional value from enterprise-wide AppCompat / AmCache data beyond the classic stacking and grepping techniques.",
+    "source": "awesome_incident_response"
+  }
+]

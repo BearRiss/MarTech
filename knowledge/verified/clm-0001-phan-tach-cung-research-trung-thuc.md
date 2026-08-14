@@ -1,11 +1,11 @@
 ---
 type: claim
 id: CLM-0001
-status: proposed
+status: verified
 statement: "Chuỗi phân tách cứng raw ≠ finding ≠ claim ≠ verified-knowledge ≠ task giữ cho hệ thống research agent trung thực"
 topic: ai/agent/deep-research
 tags: [ai/agent/deep-research, claim/proposed]
-findings: [FND-0001, FND-0003]
+findings: [FND-0001, FND-0003, FND-0017, FND-0018]
 sources: [SRC-0001]
 independent_sources: 1
 confidence: medium

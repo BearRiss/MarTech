@@ -1,0 +1,1592 @@
+[
+  {
+    "name": "",
+    "url": "https://programmablesearchengine.google.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://developers.google.com/custom-search/v1/overview",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.microsoft.com/en-us/bing/apis/bing-web-search-api",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://learn.microsoft.com/en-us/bing/search-apis/bing-web-search/overview",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://brave.com/search/api/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://api-dashboard.search.brave.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://duckduckgo.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://html.duckduckgo.com/html/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://kagi.com/api",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.mojeek.com/services/api",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://search.marginalia.nu/",
+    "source_file": "V1_OFFICIAL_SCAN.md, V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://stract.net/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/stract/stract",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/searxng/searxng",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://searx.be/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/benbusby/whoogle-search",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://serpapi.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://serpapi.com/search-api",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.scrapingbee.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.scrapingbee.com/documentation/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://brightdata.com/products/web-unlocker",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://firecrawl.dev/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/mendableai/firecrawl",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://jina.ai/reader/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://r.jina.ai/http://<URL>",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://tavily.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://docs.tavily.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://exa.ai/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://docs.exa.ai/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://browserbase.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/ScrapeGraphAI/ScrapeGraphAI",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/unclecode/crawl4ai",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.perplexity.ai/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://docs.perplexity.ai/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://you.com/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://elicit.org/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://consensus.app/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://openai.com/index/deep-research/",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://gemini.google.com/advanced",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/assafelovic/gpt-researcher",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/langchain-ai/deep-researcher",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/yoheinakajima/babyagi",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/joaomdmoura/crewAI",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/microsoft/autogen",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/pydantic/pydantic-ai",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/jxnl/instructor",
+    "source_file": "V1_OFFICIAL_SCAN.md"
+  },
+  {
+    "name": "List",
+    "url": "URL",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "73",
+    "url": "�� Active",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "https://github.com/enaqx/awesome-pentest",
+    "url": "0 (format khác)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**awesome-geospatial**",
+    "url": "https://github.com/sacridini/awesome-geospatial",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "https://www.skytorrents.in/",
+    "url": "SkyTorrents",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "738",
+    "url": "Brave Search replaces Google in Brave",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "https://marginalia-search.com/",
+    "url": "Marginalia again",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Show HN: New search engine UX",
+    "url": "https://swurl.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "571",
+    "url": "Search engines alternatives (2024)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "https://0x65.dev/blog/...",
+    "url": "Tutorial series",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Meilisearch 1.0 – Open-source search engine",
+    "url": "https://blog.meilisearch.com/v1-enterprise-ready-stable/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "442",
+    "url": "Show HN: Hndex.org – full-text search of HN",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "https://stract.com/",
+    "url": "Stract",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Show HN: Magnetissimo – Self-hosted torrent search",
+    "url": "https://github.com/sergiotapia/magnetissimo",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "398",
+    "url": "Ask HN: Why no search engine comparable to 2005 Google?",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "### OSINT & Research:",
+    "url": "Points",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "560",
+    "url": "Dorking: using search engines to find specific data",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "https://mksg.lu/blog/context-mode",
+    "url": "**MCP optimization**",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Community Sentiment",
+    "url": "Pros",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Open-source, non-profit, customizable",
+    "url": "Early stage",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "��� Very Positive",
+    "url": "Fast, typo-tolerant, easy deploy, Rust",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**Typesense**",
+    "url": "��� Positive",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Good quality, privacy, API",
+    "url": "Not fully open, API limits",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "��� Positive (paid users)",
+    "url": "Best quality, customizable, no ads",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**DuckDuckGo**",
+    "url": "��� Mixed",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Certificate focus, good API",
+    "url": "Smaller than Shodan",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "��� Positive",
+    "url": "Automated OSINT, modular",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**Maltego**",
+    "url": "��� Mixed (paid)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Some paid",
+    "url": "---\n\n## 5. CHANGELOG & TOOL STATUS UPDATES (T�� COMMUNITY)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Date",
+    "url": "Source",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**CrowdTangle**",
+    "url": "**SHUTDOWN** (Aug 14, 2024)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "2024",
+    "url": "X Developer Platform",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**CLOSED** (existing only)",
+    "url": "2024",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**Meilisearch**",
+    "url": "**v1.0 RELEASED** (production ready)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "2023+",
+    "url": "GitHub",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**Sherlock**",
+    "url": "**Active** (300+ sites)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Nguồn",
+    "url": "Tools/Items",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "157",
+    "url": "~50",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "200",
+    "url": "200",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "Reddit",
+    "url": "0 (403)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**~70 mới**",
+    "url": "---\n\n## 8. C��P NH��T V0 FRAMEWORK - ĐI��M M�� ĐÃ GI��M",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "MCP server academic search",
+    "url": "�� ĐÃ CÓ (arXiv, PubMed, Semantic Scholar, PapersWithCode)",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**VN Academic API**",
+    "url": "��� V��N CH��A CÓ",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**Geolocation từ video TikTok/Reels**",
+    "url": "��� CH��A TEST",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/jivoi/awesome-osint",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/enaqx/awesome-pentest",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/Cugu/awesome-forensics",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/hslatman/awesome-threat-intelligence",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://stract.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.meilisearch.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://typesense.org/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/valeriansaliou/sonic",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://zlib.zu1k.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "http://millionshort.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://blogsurf.io/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://hndex.org/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://threatactorusernames.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.alec.fyi/dorking-how-to-find-anything-on-the-internet.html",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.skytorrents.in/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.0x65.dev/blog/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://brave.com/search-and-web-discovery/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://blog.wilsonl.in/search-engine/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://marginalia-search.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://techcrunch.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://0x65.dev/blog/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://github.com/mwmbl/mwmbl",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.dutchosintguy.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "http://money.cnn.com/",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "",
+    "url": "https://mksg.lu/blog/context-mode",
+    "source_file": "V2_COMMUNITY_SCAN.md"
+  },
+  {
+    "name": "**LexisNexis / Nexis Uni**",
+    "url": "News archive 40k+ sources, 40+ năm, legal + company + biographical",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Enterprise",
+    "url": "$$$$",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Bloomberg Terminal**",
+    "url": "Financial news, data, analytics, company intel",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Muck Rack**",
+    "url": "Journalist database, media monitoring, pitch tracking",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**NewsWhip**",
+    "url": "Predictive social engagement, viral content tracking",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Meta Content Library**",
+    "url": "Thay thế CrowdTangle, cần academic approval",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Web",
+    "url": "Free",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Newseum / Today's Front Pages**",
+    "url": "Trang nhất báo toàn cầu hôm nay",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "App/Web",
+    "url": "Freemium",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Wayback Machine News**",
+    "url": "`web.archive.org/web/*/news.*` - Bài đã xóa",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Full Fact AI**",
+    "url": "Automated fact-checking (UK)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**InVID-WeVerify**",
+    "url": "Video verification, keyframe, reverse search",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**SunCalc**",
+    "url": "Shadow/sun verification",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**ExifTool**",
+    "url": "Metadata extraction CLI",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Bellingcat Toolkit**",
+    "url": "OSINT investigation guide + tools",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VnExpress / Tuổi Trẻ / Dân Trí / VOV / Thanh Niên**",
+    "url": "Báo lớn VN, search site:domain.com",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Cổng thông tin chính phủ (chinhphu.vn)**",
+    "url": "Văn bản, chỉ đạo, báo cáo chính phủ",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Zalo OA chính thức**",
+    "url": "Thông báo chính thức từ cơ quan nhà nước",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VN Only**",
+    "url": "### Search Operators cho nhà báo VN:\n```\nsite:vnexpress.net \"keyword\" after:2024-01-01 before:2024-12-31\nsite:tapchi.gov.vn \"nghị định\" \"số\" \"năm 2024\"\nsite:chinhphu.vn \"quyết định\" \"thủ tướng\"\nintitle:\"bản tin\" \"keyword\" site:gov.vn\n```\n\n---\n\n## 2. LU��T S�� / PHÁP L�� / COMPLIANCE (Legal)\n\n### Workflow đặc thù:\n- Tra cứu văn bản pháp luật (hiệu lực, sửa đổi, hướng dẫn)\n- Tra án lệ, tư pháp án (precedent)\n- Due diligence doanh nghiệp (MST, cấp phép, xử phạt)\n- Tra cứu quy hoạch, đất đai, BĐS\n- So sánh văn bản (version control pháp luật)\n- Theo dõi thay đổi pháp luật (alert)\n\n### Công cụ chuyên ngành:",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Thư viện Pháp luật**",
+    "url": "https://thuvienphapluat.vn - Văn bản, biểu mẫu, hỏi đáp, tra doanh nghiệp",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Công báo điện tử**",
+    "url": "https://conghoan.vn - Văn bản đăng công báo (hiệu lực pháp lý)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Dân trí Pháp luật / VOV Pháp luật**",
+    "url": "Tin tức pháp luật, giải thích",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**CourtListener / RECAP**",
+    "url": "Free US court opinions, PACER integration",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Justia / FindLaw / Casetext**",
+    "url": "Free case law, statutes, forms",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Tra cứu MST (GDT)**",
+    "url": "https://tracuunnt.gdt.gov.vn - MST, tên, địa chỉ, trạng thái, ngành",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Công khai tài chính**",
+    "url": "https://congkhai.taichinh.gov.vn - Báo cáo tài chính nhà nước",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Web/API",
+    "url": "Paid",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Quy hoạch (Sở Xây dựng)**",
+    "url": "Quy hoạch 1/500, 1/2000, GPXD - Manual tra tại Sở",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Bản quyền / Sở hữu trí tuệ (NOIP)**",
+    "url": "https://noip.gov.vn - Thương hiệu, bằng sáng chế, thiết kế",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**LinkedIn Recruiter**",
+    "url": "Full profile access, advanced search, InMail, pipeline",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "SaaS",
+    "url": "$$$",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**LinkedIn X-Ray (Google)**",
+    "url": "`site:linkedin.com/in/ \"keyword\" \"company\" \"location\"`",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Stack Overflow Talent**",
+    "url": "Developer profiles, reputation",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Behance / Dribbble**",
+    "url": "Designer portfolio search",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Hunter.io / VoilaNorbert / Snov.io**",
+    "url": "Email finder từ LinkedIn/domain",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Hiretual / HireEZ**",
+    "url": "AI sourcing, contact find, market intel",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**AmazingHiring**",
+    "url": "Tech talent aggregator (GitHub, StackOverflow, etc.)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**TopCV / VietnamWorks / ITViec**",
+    "url": "Job board VN, CV database (employer paid)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Facebook Groups HR**",
+    "url": "\"Tuyển dụng IT\", \"HR Community VN\", \"Headhunter VN\"",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "PDF/Report",
+    "url": "Free/Paid",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Glassdoor VN / Indeed VN**",
+    "url": "Company review, salary estimate",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Bloomberg Terminal**",
+    "url": "Real-time everything, Excel add-in, chat",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**FactSet**",
+    "url": "Portfolio analytics, fundamentals, estimates",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**PitchBook**",
+    "url": "VC/PE/Deal data, valuations, fund performance",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "SaaS",
+    "url": "$$",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Tracxn**",
+    "url": "Emerging themes, startup tracking, sectors",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**YCharts / Koyfin / TIKR**",
+    "url": "Retail-friendly fundamental/charting",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Yahoo Finance / Google Finance**",
+    "url": "Basic quotes, news, financials",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**SEDAR (Canada) / Companies House (UK)**",
+    "url": "Intl filings",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Cafef.vn**",
+    "url": "https://cafef.vn - Báo cáo tài chính VN, tỷ suất, tin tức",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**FiinGroup / FiinPro**",
+    "url": "Dữ liệu tài chính chuẩn hóa, rating, research",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**HNX / HOSE / UPCOM**",
+    "url": "Sổ lệnh, công bố thông tin, báo cáo định kỳ",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VN Index / VN30 / HNX30**",
+    "url": "Chỉ số, thành phần, weight",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**App store ranking (AppAnnie/SensorTower)**",
+    "url": "App download/revenue estimate",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Credit card / POS data**",
+    "url": "Consumer spending (VN: vietdata, private)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "SaaS",
+    "url": "$$/$$$$",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Shipping (MarineTraffic / VesselFinder)**",
+    "url": "Container, bulk, tanker tracking",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Sở Tài nguyên Môi trường (tỉnh)**",
+    "url": "Tra sổ đất, quy hoạch chi tiết, GP - Manual/Online từng tỉnh",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Batdongsan.com.vn / Mogi.vn /alonhadat.com.vn**",
+    "url": "Listing, agent, project info",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Google Earth / Earth Engine**",
+    "url": "Historical imagery, timelapse, measurement, elevation",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Web/API",
+    "url": "Free tier",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**QGIS + Plugins**",
+    "url": "Desktop GIS, overlay quy hoạch, buffer analysis",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Ngân sách đầu tư công**",
+    "url": "https://congkhai.taichinh.gov.vn - Dự án công, giải phóng mặt bằng",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Ahrefs / Semrush / Moz**",
+    "url": "Keyword, backlink, site audit, competitor, content gap",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Sensor Tower / data.ai (App Annie)**",
+    "url": "App store intelligence, download, revenue",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Exploding Topics**",
+    "url": "Rising topics before mainstream, weekly newsletter",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**AnswerThePublic / AlsoAsked**",
+    "url": "Question-based keyword, people also ask",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**BuzzSumo**",
+    "url": "Most shared content, influencer, content alert",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Facebook Ads Library**",
+    "url": "https://www.facebook.com/ads/library - Active ads, spend, demographic",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**LinkedIn Ad Library**",
+    "url": "https://www.linkedin.com/ad-library/ - B2B ads",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Brand24 / Meltwater / Talkwalker / Sprout Social**",
+    "url": "Social listening, sentiment, crisis alert",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Voz / Tinhte Marketing**",
+    "url": "Thread thảo luận case study, tool, algorithm",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Seller Portal",
+    "url": "Free (seller)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**TikTok Vietnam Trends**",
+    "url": "Creative Center VN, hashtag VN trending",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Google Trends VN**",
+    "url": "`trends.google.com.vn` - Xu hướng tìm kiếm VN",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VN Trend**",
+    "url": "### Marketing Research Workflow (Free Stack):\n```\n1. Google Trends VN → Exploding Topics → TikTok Creative Center (Trend detection)\n2. AnswerThePublic + AlsoAsked + Google \"People Also Ask\" (Question research)\n3. Facebook Ads Library + TikTok Creative Center + LinkedIn Ad Library (Competitor creative)\n4. Ahrefs/Semrush free tools (Backlink checker, Keyword generator) OR Ubersuggest free\n5. SparkToro free (Audience) OR Manual: Reddit/Forum/FB Group analysis\n6. Shopee/Lazada keyword tool (E-com keyword) - cần seller account\n```\n\n---\n\n## 7. AN NINH M��NG / THREAT INTEL / RED TEAM (Cybersecurity)\n\n### Workflow đặc thù:\n- Reconnaissance (passive/active) - subdomain, IP, tech stack, employee\n- Vulnerability management (CVE, exploit, patch status)\n- Threat intelligence (IOC, actor, campaign, malware)\n- Incident response (forensics, timeline, attribution)\n- Attack surface management (continuous discovery)\n- Red teaming / Penetration testing (tooling, framework)\n\n### Công cụ chuyên ngành:",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Subfinder / Amass / Assetfinder / Findomain**",
+    "url": "Subdomain enumeration (passive)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Nuclei / Templates**",
+    "url": "Vulnerability scanning, templated checks",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**OWASP ZAP**",
+    "url": "Free web app scanner",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Framework",
+    "url": "Free/$$$$",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**BloodHound / SharpHound**",
+    "url": "AD attack path analysis",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**AlienVault OTX / Abuse.ch / URLhaus / MalwareBazaar**",
+    "url": "IOC feeds, malware samples",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**YARA / YARA-X**",
+    "url": "Pattern matching, malware classification",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**MITRE ATT&CK / ATT&CK Navigator**",
+    "url": "Adversary behavior framework",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**SpiderFoot / OSINT Framework / Recon-ng / theHarvester**",
+    "url": "Automated OSINT",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Bộ Công An - Cục An ninh mạng**",
+    "url": "Thông tin l��a đảo, mã độc, cảnh báo",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VN Security Community**",
+    "url": "Facebook groups: \"An ninh mạng VN\", \"Bug Bounty VN\", \"Red Team VN\"",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VN Hidden Gem**",
+    "url": "---\n\n## 8. H��C THU��T / NGHI��N C��U KHOA H��C (Academic Research)\n\n### Workflow đặc thù:\n- Literature review (systematic, scoping, narrative)\n- Citation chaining (forward/backward)\n- Research gap identification\n- Data discovery (dataset, code, reagent)\n- Collaboration finding (expert, lab, co-author)\n- Grant/funding search\n- Preprint monitoring\n- Reproducibility (code, data, environment)\n\n### Công cụ chuyên ngành:",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Semantic Scholar**",
+    "url": "AI-powered, paper embeddings, TLDR, citations",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Connected Papers / ResearchRabbit / Litmaps / Inciteful**",
+    "url": "Visual citation graph, discovery, alerts",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**arXiv / bioRxiv / medRxiv / SSRN / OSF Preprints**",
+    "url": "Preprint servers",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Google Scholar**",
+    "url": "Broad coverage, citation count, alerts",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Zotero / Mendeley / Paperpile**",
+    "url": "Reference manager, PDF organize",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Protocols.io / Code Ocean / ReproZip**",
+    "url": "Reproducible methods, code, environment",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**ORCID / ResearcherID / Google Scholar Profile**",
+    "url": "Researcher identity, profile",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VJOL (Vietnam Journals Online)**",
+    "url": "https://vjol.vn - Tạp chí khoa học VN peer-reviewed",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Google Scholar VN**",
+    "url": "`scholar.google.com.vn` - Filter affiliation VN",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Helium 10 / Jungle Scout / Viral Launch**",
+    "url": "Amazon product/keyword/competitor/research",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**AMZScout / SellerApp / DataHawk**",
+    "url": "Amazon analytics, PPC, inventory",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**SimilarWeb / Semrush (E-com features)**",
+    "url": "Competitor traffic, keyword, ads",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**TikTok Shop / TikTok Creative Center**",
+    "url": "Shop analytics, trending product, creator",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Shopee Seller Center**",
+    "url": "Keyword tool, competitor, trend, ads, live stream",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Tiki Seller Center / Sendo Seller**",
+    "url": "Analytics, keyword, promotion",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Zalo Groups Seller**",
+    "url": "Nhóm seller, share kinh nghiệm, cung ứng",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Chợ đầu mối VN (Chợ Bách Hòa, Chợ Lớn, Hội chợ)**",
+    "url": "Nguồn hàng nội địa, mẫu mã, giá sỉ",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Custom",
+    "url": "Dev",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Maltego**",
+    "url": "Graph link analysis, transforms, entity resolution",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "CLI/Web",
+    "url": "Free/$$",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**theHarvester**",
+    "url": "Email, subdomain, host, employee, document",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Social-Analyzer / Sherlock / Maigret / WhatsMyName**",
+    "url": "Username enumeration (300-4000 sites)",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Bellingcat Toolkit / Guide**",
+    "url": "Investigation methodology + tools",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**SunCalc / ShadowFinder**",
+    "url": "Shadow analysis, time verification",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Chronolocation / GeoSpy / Picarta**",
+    "url": "AI geolocation from image",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Gephi / Cytoscape / NetworkX (Python)**",
+    "url": "Graph visualization, analysis",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**CrowdTangle (DEAD) / Meta Content Library**",
+    "url": "Engagement tracking",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Voz / Tinhte / Otofun / Webtretho / Spiderum**",
+    "url": "Forum deep dive, user history, thread analysis",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Zalo Groups / OA**",
+    "url": "Closed community, manual access",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Platform",
+    "url": "Manual/API",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Báo chí VN + Fact-check**",
+    "url": "Cross-reference, narrative tracking",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**VN Media OSINT**",
+    "url": "---\n\n## 11. T��NG H��P V3 - TH��NG K�� THEO NGH��",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "15+",
+    "url": "8",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Luật sư/Pháp lý**",
+    "url": "15+",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "**Tài chính/Đầu tư**",
+    "url": "20+",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "15+",
+    "url": "5",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "10+",
+    "url": "10",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://vbpl.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://thuvienphapluat.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://luatvietnam.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://conghoan.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://toaan.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://tracuunnt.gdt.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://dangkykinhdoanh.gdt.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://congkhai.taichinh.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://noip.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://cafef.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://vietstock.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://ssc.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://landinfo.gov.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.facebook.com/ads/library",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://ads.tiktok.com/business/creative-center",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://www.linkedin.com/ad-library/",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://adstransparency.google.com/",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://inteltechniques.com/tools/",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://vncert.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://vjol.vn",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "",
+    "url": "https://osintframework.com/",
+    "source_file": "V3_NICHE_PROFESSIONS.md"
+  },
+  {
+    "name": "Gap ID",
+    "url": "Mô tả Gap",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Cơ hội Build",
+    "url": "��u tiên",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Hard",
+    "url": "��� Critical",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Critical",
+    "url": "**MCP Server \"vn-forums\"** - Search, thread detail, user history, keyword alert",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T6-G3**",
+    "url": "**MCP Server cho VN E-com (Shopee, Lazada, Tiki, Sendo) - Review & Product Analysis**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**MCP Server \"vn-ecom\"** - Review scrape, sentiment, feature extraction, price tracking",
+    "url": "**P1**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**MCP Server cho VN Social Listening (FB Groups, Zalo OA, TikTok VN, YouTube VN)**",
+    "url": "Hard",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Hard",
+    "url": "��� High",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "**MCP Server \"zalo\"** - Cần research reverse engineering / official OA API",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T6-G7**",
+    "url": "**MCP Server Reverse Image Search (Yandex, Google Lens, TinEye, Bing Visual)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Hard",
+    "url": "��� Medium",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "**MCP Server \"factcheck\"** - Claim extraction, source search, credibility score, report gen",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T6-G11**",
+    "url": "**MCP Server Academic VN (VJOL, Repository ĐH, Google Scholar VN filter)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**MCP Server \"vn-academic\"** - Search paper VN, citation chaining tiếng Việt",
+    "url": "**P2**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "Wrapper cho CDX API, Wayback, Archive.today, Common Crawl",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T6-G15**",
+    "url": "**MCP Server Citation Chaining tiếng Việt (OpenAlex/Semantic Scholar coverage VN yếu)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Cần fine-tune embedding cho tiếng Việt, map journal VN ↔ ISSN/DOI",
+    "url": "**P3**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Mô tả Gap",
+    "url": "Loại",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Critical",
+    "url": "Build mapping: Journal VN (VJOL) ↔ ISSN/DOI → OpenAlex/Crossref",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T7-G2**",
+    "url": "**Literature review automation tiếng Việt (Elicit/Consensus chỉ tốt cho EN)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Low",
+    "url": "ORCID integration + local profile (Google Scholar VN, VJOL author)",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Critical",
+    "url": "**Tool \"social-undelete\"** - Monitor target, capture before delete, archive.today API, Wayback API",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T8-G3**",
+    "url": "**Cross-platform Identity Resolution VN (Zalo ID ↔ FB ↔ Voz ↔ TikTok ↔ YouTube)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "**Tool \"zalo-osint\"** - Manual collection workflow + structure + search",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T8-G7**",
+    "url": "**Shopee/Lazada/Tiki Review Analysis Auto (Sentiment, feature request, defect detection, fake review)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "**Tool \"vn-disinformation\"** - Graph analysis (NetworkX/Gephi) + bot detection (Botometer-like VN)",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High",
+    "url": "**Tool \"vn-email-finder\"** - Pattern generation (first.last@domain.vn) + verify (SMTP/EmailRep) + source cite",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T9-G3**",
+    "url": "**Phone Lookup VN Thật Sự (Truecaller web scrape + Zalo/Telegram contact sync + CUK public)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "Wrapper NOIP search + alert khi có opposing/similar mark",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T9-G7**",
+    "url": "**Địa Chính/Sổ Đỏ VN (Tra chủ sử dụng, quy hoạch, giấy chứng nhận, tranh chấp)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P2**",
+    "url": "### T10 - XÁC MINH ��NH/VIDEO/Đ��A ĐI��M",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Loại",
+    "url": "Mức độ đau",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T10-G1**",
+    "url": "**Reverse Image cho ��nh VN (Facebook/Zalo compression, screenshot low quality, watermark)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**Pipeline \"vn-reverse-image\"** - Preprocess (denoise, upscale, watermark removal) → Multi-engine (Yandex, Google Lens, TinEye, Bing) → Dedup → Rank",
+    "url": "**P0**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High",
+    "url": "**Tool \"vn-deepfake-detect\"** - Ensemble: Hive AI + custom VN face dataset + audio-visual sync check + blink/breathing analysis",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T10-G5**",
+    "url": "**Satellite Imagery Free cho VN (Sentinel Hub coverage VN, Cloudless mosaic VN, Timelapse VN)**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "**Tool \"batch-geo\"** - Parallel processing, progress tracking, result export (CSV/GeoJSON/KML), resume capability",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**T10-G9**",
+    "url": "**Video Keyframe Extraction + Reverse Search Per Frame (Auto) - InVID làm được nhưng manual**",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**Metadata Preservation Khi Upload/Download Qua Platform (FB, Zalo, TikTok strip EXIF - Research)**",
+    "url": "Knowledge",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P3**",
+    "url": "---\n\n## 2. GAP THEO CH�� Đ�� (CROSS-AXIS)\n\n### GAP 1: VI��T NAM PUBLIC DATA INFRASTRUCTURE (Đau nhất - P0)\n**Vấn đề:** Toàn bộ public records VN (MST, VBPL, Tòa án, NOIP, Sổ đất, CIC, Xử phạt, Quy hoạch) **KH��NG CÓ PUBLIC API**.\n**Tác động:** Mọi nghề (Luật, BĐS, Tài chính, HR, Báo chí, OSINT) đều phải manual scrape hoặc trả tiền cho vendor đóng gói.\n**Cơ hội:** Xây **\"VN Public Data Gateway\"** - Unified API layer cho tất cả public records VN.\n- Scraper module cho từng nguồn (handle CAPTCHA, session, rate limit)\n- Cache layer (Redis) + Incremental update\n- REST + GraphQL API\n- Schema chuẩn hóa (Company, Person, LegalDoc, Land, IP, CourtCase, Violation)\n- Auth/Rate limit/Quota management\n- **Monetization:** Free tier cho researcher, Paid tier cho enterprise (due diligence, compliance)\n\n### GAP 2: VI��T NAM SOCIAL LISTENING SELF-HOST (P0)\n**Vấn đề:** Brand24/Meltwater/Talkwalker = $3000-10000/tháng. Không có open-source self-host alternative cho VN.\n**Tác động:** SME, freelancer, researcher VN không thể afford social listening.\n**Cơ hội:** Xây **\"VN-Social-Listener\"** (Open Source)\n- Collector: FB Group (cookie-based), Zalo OA (official API), TikTok VN (Creative Center + scrape), YouTube VN (Data API), Forum VN (Voz/Tinhte/Otofun/Webtretho/Spiderum - HTML scrape)\n- Processor: Vietnamese NLP (underthesea, vncorenlp, PhoenixNLP) - sentiment, topic, entity extraction\n- Storage: Elasticsearch/OpenSearch + PostgreSQL\n- Alert: Keyword, sentiment spike, new topic, competitor mention\n- Dashboard: Grafana/Kibana preset hoặc custom React dashboard\n- **Monetization:** Open source core, hosted SaaS version (freemium)\n\n### GAP 3: VI��T NAM FORUM INTELLIGENCE (P0)\n**Vấn đề:** Voz, Tinhte, Otofun, Webtretho, Spiderum = kho tri thức khổng lồ VN (10M+ users) nhưng **KH��NG CÓ TOOL** search/analyze tự động.\n**Tác động:** Market research, product feedback, trend detection, OSINT đều bỏ l�� nguồn này.\n**Cơ hội:** Xây **\"VN-Forum-Intel\"** (MCP Server + CLI + Dashboard)\n- Scraper: Generic forum scraper (xenForo, vBulletin, custom) → Plugin per forum\n- Features: Thread search, user profile, keyword alert, sentiment, topic modeling, network analysis (user-reply graph)\n- Export: CSV, JSON, Neo4j/GraphDB\n- **Monetization:** Open source scraper, hosted API freemium\n\n### GAP 4: CROSS-PLATFORM IDENTITY RESOLUTION VN (P1)\n**Vấn đề:** Username/Phone/Email/Real name mapping across FB, Zalo, TikTok, YouTube, Voz, Tinhte, LinkedIn VN.\n**Tác động:** Due diligence, fraud detection, background check, OSINT investigation.\n**Cơ hội:** Xây **\"VN-Identity-Graph\"**\n- Collectors per platform (username enum, phone lookup, email pattern)\n- Entity resolution (fuzzy match, graph-based)\n- Confidence scoring\n- Privacy-by-design (local-first, no central DB of PII)\n- **Monetization:** Enterprise license cho compliance/fraud team\n\n### GAP 5: VIETNAMESE NLP FOR OSINT/RESEARCH (P1)\n**Vấn đề:** Các tool NLP tiếng Việt (underthesea, vncorenlp, PhoenixNLP) chưa được integrate vào workflow OSINT/Research.\n**Tác động:** Sentiment analysis, entity extraction, topic modeling, summarization cho tiếng Việt kém hiệu quả.\n**Cơ hội:** Xây **\"VN-NLP-OSINT-Pipeline\"**\n- Preprocessing: VN text normalization (teencode, emoji, unicode, spelling correction)\n- Tasks: NER (Person, Org, Location, Product, Law, Policy), Sentiment (aspect-based), Topic (BERTopic VN), Summarization (PhoBERT/Vietnamese-T5)\n- Integration: MCP Server, CLI, Python lib\n- **Monetization:** Open source core, API SaaS\n\n### GAP 6: SHORT VIDEO UNDERSTANDING (TikTok/Reels/Shorts) (P1)\n**Vấn đề:** Video dọc, nén mạnh, không EXIF, text overlay, music, caption, hashtag, visual effects - tool hiện tại không handle tốt.\n**Tác động:** Trend detection, creator analysis, disinformation tracking, geolocation.\n**Cơ hội:** Xây **\"Short-Video-Pipeline\"**\n- yt-dlp / gallery-dl download\n- Whisper/Vietnamese-ASR → transcript\n- CLIP/Vietnamese-CLIP → visual embedding\n- OCR (PaddleOCR/VietOCR) → text overlay\n- Audio analysis → music ID, ambient sound\n- Scene detection → keyframe\n- GeoSpy/Picarta + SunCalc per keyframe\n- Output: Structured JSON per video\n\n### GAP 7: FACT-CHECK AUTOMATION VN (P1)\n**Vấn đề:** Fact-check thủ công, chậm, không scale. ClaimReview schema có nhưng ít tổ chức VN dùng.\n**Tác động:** Misinformation spread nhanh hơn fact-check.\n**Cơ hội:** Xây **\"VN-FactCheck-Pipeline\"**\n- Claim extraction từ bài viết/social post (NLP)\n- Evidence retrieval: Báo chí (VnExpress, TuoiTre, VOV...), VBPL, Tòa án, Data.gov.vn, WHO/UN data\n- Verification: Rule-based + LLM (RAG) → Support/Refute/Insufficient\n- Output: ClaimReview schema + Human-readable report\n- Integration: Browser extension, API, MCP Server\n\n### GAP 8: REVERSE IMAGE FOR VIETNAMESE COMPRESSED IMAGES (P0)\n**Vấn đề:** ��nh từ FB/Zalo/TikTok VN bị nén, downscale, watermark, crop - Yandex/Google Lens/TinEye fail rate cao.\n**Tác động:** Geolocation, source verification, copyright, OSINT.\n**Cơ hội:** Xây **\"VN-Reverse-Image-Pipeline\"**\n- Preprocessing: Real-ESRGAN/GFPGAN upscale, watermark removal (LaMa), denoise, deblocking\n- Multi-engine search: Yandex (best for face/location) + Google Lens (OCR/object) + TinEye (origin) + Bing Visual (product) + SauceNAO (anime/art)\n- Result fusion: Dedup, cluster, rank by similarity + date + source credibility\n- Fingerprinting: pHash/dHash để detect edited versions\n\n---\n\n## 3. GAP PRIORITY MATRIX (MA TR��N ��U TI��N)",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Impact",
+    "url": "Feasibility",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Priority",
+    "url": "Build as",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "Medium",
+    "url": "��� Very High",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High (HTML)",
+    "url": "Medium",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P0**",
+    "url": "Open Source Project",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� Medium",
+    "url": "High",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High",
+    "url": "��� High (API/scrape)",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P1**",
+    "url": "MCP Server",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High (API)",
+    "url": "Low",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High",
+    "url": "��� High (API)",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P1**",
+    "url": "Data Pipeline",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "��� High",
+    "url": "��� High (scrape)",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P1**",
+    "url": "Tool + MCP",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P1**",
+    "url": "Tool",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  },
+  {
+    "name": "**P1**",
+    "url": "Pipeline",
+    "source_file": "V4_GAP_ANALYSIS.md"
+  }
+]

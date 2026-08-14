@@ -1,0 +1,344 @@
+[
+  {
+    "name": "Instya",
+    "url": "https://www.instya.com",
+    "description": "You can searching shopping sites, dictionaries, answer sites, news, images, videos and much more.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Lycos",
+    "url": "https://www.lycos.com",
+    "description": "A search engine for pictures, videos, news and products.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SaveYoutubeBot",
+    "url": "https://t.me/SaveYoutubeBot",
+    "description": "Finds and downloads YouTube videos.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Kaldi",
+    "url": "https://github.com/kaldi-asr/kaldi",
+    "description": "Kaldi is a toolkit for speech recognition written in C++ and licensed under the Apache License v2.0. Kaldi is intended for use by speech recognition researchers.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "IRIS",
+    "url": "https://github.com/cortical-io/Iris",
+    "description": "[Cortical.io's](https://cortical.io) FREE NLP, Retina API Analysis Tool (written in JavaFX!) - [See the Tutorial Video](https://www.youtube.com/watch?v=CsF4pd7fGF0).",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "NeMo Framework",
+    "url": "https://github.com/NVIDIA/NeMo",
+    "description": "Generative AI framework built for researchers and PyTorch developers working on Large Language Models (LLMs), Multimodal Models (MMs), Automatic Speech Recognition (ASR), Text to Speech (TTS), and Com",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "CS 61C",
+    "url": "http://www-inst.eecs.berkeley.edu/~cs61c/sp15/",
+    "description": "**Great Ideas in Computer Architecture (Machine Structures)** *UC Berkeley* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" ti",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iCl2-D-FS5mk0jFF6cYSJs_?sort=titleSorter",
+    "description": "[Lecture Notes](http://www-inst.eecs.berkeley.edu/~cs61c/sp15/#Calendar)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Resources",
+    "url": "http://www-inst.eecs.berkeley.edu/~cs61c/sp15/#Resources",
+    "description": "[Old Exams](https://hkn.eecs.berkeley.edu/exams/course/CS/61C)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 107",
+    "url": "https://courseware.stanford.edu/pg/courses/lectures/371747",
+    "description": "**Computer Organization & Systems** *Stanford University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"Lecture Video",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://www.youtube.com/playlist?list=PL08D9FA018A965057&spfreload=10",
+    "description": "[Assignments](http://web.stanford.edu/class/cs107/assignments.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Youtube Playlist",
+    "url": "https://www.youtube.com/watch?v=9DWlqtsNGV0&index=1&list=PLmP5iIyVnKPQ-cO_EENdUgEdlRf0u5LYa",
+    "description": "[Lecture Notes](http://computationstructures.org/notes/tradeoffs/notes.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBDyz-ba4yDskqMDY6A1w_c",
+    "description": "Spring 2015 lectures",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 179",
+    "url": "http://courses.cms.caltech.edu/cs179/",
+    "description": "**GPU Programming** *Caltech*  <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png\" width=\"20\" height=\"20\" alt=\"Assignments\" title=\"Assignments\" /> <img src=\"https://assets-cd",
+    "source": "awesome_courses, awesome_courses"
+  },
+  {
+    "name": "CS 186",
+    "url": "https://sites.google.com/site/cs186spring2015/",
+    "description": "**Introduction to Database Systems** *UC Berkeley* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"Lecture Videos\" /> <",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBVK2QzAV-R7NMA1ZkaiR2y",
+    "description": "[Lecture Notes](https://sites.google.com/site/cs186fall2013/section-notes)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Projects",
+    "url": "https://sites.google.com/site/cs186fall2013/homeworks",
+    "description": "[CS 241](https://courses.engr.illinois.edu/cs241/sp2016/index.html) **Systems Programming (Spring 2016)** *Univ of Illinois, Urbana-Champaign* <img src=\"https://assets-cdn.github.com/images/icons/emoj",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Assignments",
+    "url": "https://courses.engr.illinois.edu/cs241/sp2016/mps.html",
+    "description": "[Labs](https://courses.engr.illinois.edu/cs241/sp2016/labs.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 425",
+    "url": "https://courses.engr.illinois.edu/cs425/fa2016/index.html",
+    "description": "**Distributed Systems** *Univ of Illinois, Urbana-Champaign* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png\" width=\"20\" height=\"20\" alt=\"Assignments\" title=\"Assignments\" ",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lectures",
+    "url": "https://courses.engr.illinois.edu/cs425/fa2016/lectures.html",
+    "description": "[Assignments](https://courses.engr.illinois.edu/cs425/fa2016/assignments.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 2043",
+    "url": "http://www.cs.cornell.edu/courses/CS2043/2014sp/",
+    "description": "**Unix Tools & Scripting** *Cornell University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png\" width=\"20\" height=\"20\" alt=\"Assignments\" title=\"Assignments\" /> <img src=\"",
+    "source": "awesome_courses, awesome_courses, awesome_courses"
+  },
+  {
+    "name": "Lectures",
+    "url": "http://www.cs.cornell.edu/courses/CS3410/2014sp/schedule.html",
+    "description": "[Assignments](http://www.cs.cornell.edu/courses/CS3410/2014sp/schedule.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 4410",
+    "url": "http://www.cs.cornell.edu/courses/CS4410/2014fa/",
+    "description": "**Operating Systems** *Cornell University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4dd.png\" width=\"20\" height=\"20\" alt=\"Lecture Notes\" title=\"Lecture Notes\" /> <img src=\"h",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Syllabus",
+    "url": "http://www.cs.cornell.edu/courses/CS4410/2014fa/slides/01-intro.pptx",
+    "description": "[Lectures](http://www.cs.cornell.edu/courses/CS4410/2014fa/lectures.php)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 4414",
+    "url": "http://rust-class.org/index.html",
+    "description": "**Operating Systems** *University of Virginia* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"Lecture Videos\" /> <img ",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 5412",
+    "url": "http://www.cs.cornell.edu/Courses/CS5412/2014sp/",
+    "description": "**Cloud Computing** *Cornell University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4dd.png\" width=\"20\" height=\"20\" alt=\"Lecture Notes\" title=\"Lecture Notes\" /> <img src=\"htt",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Slides",
+    "url": "http://www.cs.cornell.edu/Courses/CS5412/2014sp/Syllabus.htm",
+    "description": "[CSCE 3613](http://comp.uark.edu/~wingning/csce3613/csce3613.html) **Operating Systems** *University of Arkansas (Fayetteville)* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4b",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Notes",
+    "url": "http://comp.uark.edu/~wingning/csce3613/CourseNote3613.html",
+    "description": "[Readings](http://comp.uark.edu/~wingning/csce3613/Link3613.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Old Exams",
+    "url": "http://www.cs.nyu.edu/~mwalfish/classes/15sp/exams.html",
+    "description": "[CSCI 360](http://compsci.hunter.cuny.edu/~sweiss/course_materials/csci360/csci360_f14.php) **Computer Architecture 3** *CUNY Hunter College* <img src=\"https://assets-cdn.github.com/images/icons/emoji",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CSCI 493.66",
+    "url": "http://compsci.hunter.cuny.edu/~sweiss/course_materials/csci493.66/csci493.66_spr12.php",
+    "description": "**UNIX System Programming (formerly UNIX Tools)** *CUNY Hunter College* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png\" width=\"20\" height=\"20\" alt=\"Assignments\" title=\"As",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CSCI 493.75",
+    "url": "http://compsci.hunter.cuny.edu/~sweiss/course_materials/csci493.65/csci493.65_spr14.php",
+    "description": "**Parallel Computing** *CUNY Hunter College* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png\" width=\"20\" height=\"20\" alt=\"Assignments\" title=\"Assignments\" /> <img src=\"htt",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Hack the Kernel",
+    "url": "https://www.ops-class.org/",
+    "description": "**Introduction to Operating Systems** *SUNY University at Buffalo, NY* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Syllabus",
+    "url": "https://www.ops-class.org/courses/buffalo/CSE421_Spring2016/",
+    "description": "[Slides](https://www.ops-class.org/slides/)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Video lectures",
+    "url": "https://www.youtube.com/playlist?list=PLE6LEE8y2Jp-kbEcVR2W3vfx0Pdca0BD3",
+    "description": "[Assignments](https://www.ops-class.org/asst/0/)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://www.youtube.com/playlist?list=PLPIqCiMhcdO5gxLJWt_hY5CPMzqg75IU5",
+    "description": "[Lecture Notes](https://webpages.uncc.edu/~jmconrad/EducationalMaterials/index.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Videos",
+    "url": "http://pdos.csail.mit.edu/6.828/2011/schedule.html",
+    "description": "Note: These are student recorded cam videos of the 2011 course. The videos  explain a lot of concepts required for the labs and assignments.",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CSEP 552",
+    "url": "http://courses.cs.washington.edu/courses/csep552/16wi/",
+    "description": "**Distributed Systems** *University of Washington* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"Lecture Videos\" /> <",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lectures",
+    "url": "http://courses.cs.washington.edu/courses/csep552/13sp/video/",
+    "description": "of a previous session are available to watch.",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "15-213",
+    "url": "http://www.cs.cmu.edu/~213/",
+    "description": "**Introduction to Computer Systems (ICS)** *Carnegie-Mellon University*  <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Notes",
+    "url": "http://www.cs.cmu.edu/~213/schedule.html",
+    "description": "[Videos](https://scs.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22b96d90ae-9871-4fae-91e2-b1627b43e25e%22)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Notes",
+    "url": "http://www.cs.cmu.edu/~msakr/15619-s17/recitations.html",
+    "description": "[Videos](http://www.cs.cmu.edu/~msakr/15619-s17/recitations.html)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "15-418",
+    "url": "http://15418.courses.cs.cmu.edu/spring2015/",
+    "description": "**Parallel Computer Architecture and Programming** *Carnegie-Mellon University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Assignments",
+    "url": "http://15418.courses.cs.cmu.edu/spring2015/exercises",
+    "description": "[Lecture Notes](http://15418.courses.cs.cmu.edu/spring2015/reading)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://scs.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a5862643-2416-49ef-b46b-13465d1b6df0%22",
+    "description": "[Readings](http://15418.courses.cs.cmu.edu/spring2015/reading)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Assignments",
+    "url": "http://www.cs.cmu.edu/~dga/15-440/F12/assignments.html",
+    "description": "[15-721](http://15721.courses.cs.cmu.edu/spring2016/) **Database Systems** *Carnegie-Mellon University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Assignments",
+    "url": "http://15721.courses.cs.cmu.edu/spring2016/syllabus.html",
+    "description": "[Lecture Videos](https://www.youtube.com/playlist?list=PLSE8ODhjZXjbisIGOepfnlbfxeH7TW-8O)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Readings",
+    "url": "http://15721.courses.cs.cmu.edu/spring2016/schedule.html",
+    "description": "[15-445/645](http://15445.courses.cs.cmu.edu/fall2017/) **Database Systems** *Carnegie-Mellon University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" heigh",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Assignments",
+    "url": "http://15445.courses.cs.cmu.edu/fall2017/assignments.html",
+    "description": "[Lecture Videos](https://www.youtube.com/playlist?list=PLSE8ODhjZXjYutVzTeAds8xUt1rcmyT7x)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Readings",
+    "url": "http://15445.courses.cs.cmu.edu/fall2017/schedule.html",
+    "description": "[15-749](http://www.andrew.cmu.edu/course/15-749/) **Engineering Distributed Systems** *Carnegie-Mellon University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4da.png\" width=",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Readings",
+    "url": "http://www.andrew.cmu.edu/course/15-749/READINGS/",
+    "description": "[18-447](http://www.ece.cmu.edu/~ece447/s15/doku.php?id=start) **Introduction to Computer Architecture** *CMU* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" ",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 75",
+    "url": "https://www.cs.swarthmore.edu/~jpolitz/cs75/s16/index.html",
+    "description": "**Principles of Compiler Design** *Swathmore College* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"Lecture Videos\" /",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Course on Github",
+    "url": "https://github.com/compilers-course-materials",
+    "description": "[Notes](https://github.com/compilers-course-materials/cs75-s16-lectures)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "COS 326",
+    "url": "http://www.cs.princeton.edu/~dpw/courses/cos326-12/info.php",
+    "description": "**Functional Programming** *Princeton University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png\" width=\"20\" height=\"20\" alt=\"Assignments\" title=\"Assignments\" /> <img src",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lectures",
+    "url": "http://www.cs.princeton.edu/~dpw/courses/cos326-12/lectures.php",
+    "description": "[Assignments](http://www.cs.princeton.edu/~dpw/courses/cos326-12/assignments.php)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "Lecture Videos",
+    "url": "https://archive.org/details/ucberkeley-webcast-PL3A16CFC42CA6EF4F",
+    "description": "[Code for Assignments](https://bitbucket.org/cs164_overlord/)",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "CS 173",
+    "url": "http://cs.brown.edu/courses/cs173/2014/",
+    "description": "**Programming Languages** *Brown University* <img src=\"https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png\" width=\"20\" height=\"20\" alt=\"Lecture Videos\" title=\"Lecture Videos\" /> <img sr",
+    "source": "awesome_courses"
+  },
+  {
+    "name": "The Future of Incident Response",
+    "url": "https://www.youtube.com/watch?v=bDcx4UNpKNc",
+    "description": "Presented by Bruce Schneier at OWASP AppSecUSA 2015.",
+    "source": "awesome_incident_response"
+  }
+]

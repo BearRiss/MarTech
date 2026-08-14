@@ -1,0 +1,1586 @@
+[
+  {
+    "name": "DorkCraft",
+    "url": "https://github.com/juandresrodca/DorkCraft",
+    "description": "Google dork generator that builds advanced search queries for OSINT and reconnaissance.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Google Hacking Database (GHDB)",
+    "url": "https://www.exploit-db.com/google-hacking-database",
+    "description": "The GHDB is an index of search queries (we call them dorks) used to find publicly available information, intended for pentesters and security researchers.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SearchDorks",
+    "url": "https://kriztalz.sh/search-dorks/",
+    "description": "Generate Search Engine (Google, FOFA, Shodan, Censys, ZoomEye) Dorks using AI.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "CheckLeaked",
+    "url": "https://checkleaked.cc/",
+    "description": "Check if an email, username or phone appears in a data breach, showing the sources; free searches, developer API and chat bots.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "HIB Ransomed",
+    "url": "https://haveibeenransom.com/",
+    "description": "Because people have the right to know if their data has been leaked.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "HEROIC.NOW",
+    "url": "https://heroic.com/",
+    "description": "Has your data been leaked on the dark web? Scan your identities for FREE.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "IKnowYour.Dad",
+    "url": "https://iknowyour.dad/",
+    "description": "Data Breach Search Engine.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Leaker",
+    "url": "https://github.com/vflame6/leaker",
+    "description": "Passive leak enumeration CLI tool that searches across 10 breach databases simultaneously.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "NOX",
+    "url": "https://github.com/nox-project/nox-framework",
+    "description": "Recursive async framework for deep breach analysis and identity pivoting.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "OsintCat",
+    "url": "https://www.osintcat.net/",
+    "description": "Check if an email address has been exposed in known data breaches. Fast lookup across multiple breach databases, with a simple API available.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "StealSeek",
+    "url": "https://stealseek.io/",
+    "description": "Powerful search engine designed to help you find and analyze data breaches.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Venacus",
+    "url": "https://venacus.com/",
+    "description": "Search for your data breaches and get notified when your data is compromised.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "2lingual Search",
+    "url": "https://www.2lingual.com",
+    "description": "* [Abusech](https://hunting.abuse.ch) - Hunt across all abuse.ch platforms with one simple query",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Abuseipdb",
+    "url": "https://www.abuseipdb.com/",
+    "description": "Repository of abuses reported by system administrators for IPs, Domains, and subnets",
+    "source": "awesome_osint, awesome_malware_analysis"
+  },
+  {
+    "name": "Browserleaks",
+    "url": "https://browserleaks.com/",
+    "description": "BrowserLeaks tests your browser for privacy and fingerprinting leaks",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Censys",
+    "url": "https://search.censys.io/",
+    "description": "Searcher that monitors and analyzes devices.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "CRT Certificate Search",
+    "url": "https://crt.sh",
+    "description": "Allows you to search for public SSL/TLS certificates recorded in Certificate Transparency logs",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "FOFA",
+    "url": "https://en.fofa.info/",
+    "description": "Asset search and analysis tool.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Harmari (Unified Listings Search)",
+    "url": "https://www.harmari.com/search/unified",
+    "description": "* [Hunter Search Engine](https://hunter.how/) - Search Exposed Internet assets, open web directories and many more.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Intelligence X",
+    "url": "https://intelx.io/tools",
+    "description": "Paid OSINT Tool Allowing users to search for information across various sources including the dark web and public data leaks.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "MalwareBazaar",
+    "url": "https://bazaar.abuse.ch/browse/",
+    "description": "Search and download confirmed malware samples by hash, family, tag, and other criteria.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Netlas.io",
+    "url": "https://app.netlas.io/",
+    "description": "* [ODIN](https://search.odin.io/) - Used to search for Hosts, CVEs & Exposed Buckets/Files and shows a website is vulnerable or not. 10 Free Searches Per Day.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "packet.guru",
+    "url": "https://packet.guru/",
+    "description": "Browser-fingerprint and connection-trust audit: WebRTC/DNS leak tests, JA4/JA3 TLS and passive TCP/IP fingerprints, ECH state, and IP reputation (VPN, proxy, datacenter, Tor), returning two independen",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Shodan",
+    "url": "https://www.shodan.io/",
+    "description": "Shodan is a search engine for the IOT(Internet of Things) that allows you to search variety of servers that are connected to the internet using various searching filters.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "YARAif",
+    "url": "https://yaraify.abuse.ch/scan/",
+    "description": "Collaborative YARA engine providing open threat intelligence through file pattern matching.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Zanran",
+    "url": "https://zanran.com",
+    "description": "* [ZoomEye](https://www.zoomeye.ai/) - ZoomEye is a cyberspace search engine for IPs, domains, internet asset discovery, and exposure analysis of servers, routers, and webcams.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Ahmia",
+    "url": "https://ahmia.fi",
+    "description": "* [Aleph Open Search](https://open-search.aleph-networks.eu)",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Offshore Leak Database",
+    "url": "https://offshoreleaks.icij.org",
+    "description": "* [RECAP Archive](https://www.courtlistener.com/recap/) - Public archive of PACER court documents.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "APT Groups and Operations",
+    "url": "https://docs.google.com/spreadsheets/u/0/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml?pli=1#",
+    "description": "Know about Threat Actors, sponsored countries, their tools, methods, etc.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "BreachHQ",
+    "url": "https://breach-hq.com/threat-actors",
+    "description": "Provides a list of all known cyber threat actors also referred to as malicious actors, APT groups or hackers.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Dark Web Informer",
+    "url": "https://darkwebinformer.com/threat-actor-database/",
+    "description": "Tracking 854 Threat Actors as of 29th of May 2025.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "ETDA",
+    "url": "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+    "description": "Search for Threat Actor groups and their tools.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "FortiGuard Labs",
+    "url": "https://www.fortiguard.com/threat-actor",
+    "description": "Powered by FortiGuard Labs, our Threat Actor Encyclopedia provides actionable insights, helping security teams prepare and streamline advanced threat hunting and response.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "KNOWLEDGENOW",
+    "url": "https://know.netenrich.com/content/track/threat-actor",
+    "description": "Trending Threats.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "lazarusholic",
+    "url": "https://lazarus.day/actors/",
+    "description": "Total 203 threat actors.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Malpedia",
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/actors",
+    "description": "Get List of threat actor groups.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "MISP Galaxy",
+    "url": "https://www.misp-galaxy.org/360net/",
+    "description": "Known or estimated adversary groups as identified by 360.net.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SOCRadar LABS",
+    "url": "https://socradar.io/labs/threat-actor/",
+    "description": "Know threat actor tactics, techniques, and past activities. Access detailed profiles and track their activities.Keep up with the latest threats and Tactics, Techniques, and Procedures (TTPs).",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Thales",
+    "url": "https://cds.thalesgroup.com/en/cyberthreat/attacks-page",
+    "description": "Find Threat actor groups in a graphical attack explorer.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Threat Actor Usernames Scrape",
+    "url": "https://github.com/spmedia/Threat-Actor-Usernames-Scrape",
+    "description": "A collection of fresh intel and 900k+ threat actor usernames scraped from various cybercrime sources & forums.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "LIONIC Cyber Threat Map",
+    "url": "https://www.lionic.com/monitoring/",
+    "description": "* [NETSCOUT Cyber Threat Map](https://horizon.netscout.com/) - Real-Time DDoS Attack Map",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Secure Gateway Live Cyber Threat Map",
+    "url": "https://securegateway.com/map/v5/",
+    "description": "* [Thale's Cyberthreat Map](https://cds.thalesgroup.com/en/cyberthreat/hitmap) - Discover cybersecurity trends with Thales' Cyberthreat map. Explore targeted areas, frequent attacks, affected sectors,",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "ThreatsEye | Live Cyber Threat Map",
+    "url": "https://threatseye.io/threats-map",
+    "description": "Real-time visualization of global cyber attacks and threats. Monitor live cyber security incidents, attack origins, targets, and threat categories worldwide.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "World Monitor Tech",
+    "url": "https://tech.worldmonitor.app",
+    "description": "Live cyber threat intelligence dashboard combining CISA advisories, active malware campaigns, CVE feeds, and global cyber event heatmaps alongside geopolitical and military context.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "eyedex",
+    "url": "https://www.eyedex.org/",
+    "description": "Open directory search engine.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "NAPALM FTP Indexer",
+    "url": "https://www.searchftps.net/",
+    "description": "* [ODCrawler](https://odcrawler.xyz/) - A search engine for open directories. Find millions of publicly available files!",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "NoPaste",
+    "url": "https://nopaste.boris.sh/",
+    "description": "NoPaste is an open-source website similar to Pastebin where you can store any piece of code, and generate links for easy sharing.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "paaster",
+    "url": "https://paaster.io/",
+    "description": "Paaster is a secure and user-friendly pastebin application that prioritizes privacy and simplicity. With end-to-end encryption and paste history, Paaster ensures that your pasted code remains confiden",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "PasteShr",
+    "url": "https://www.pasteshr.com/",
+    "description": "Store any text online for easy sharing. Search option available!",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TextBin",
+    "url": "https://textbin.net/",
+    "description": "Secure pastebin where you can paste and store any type of text or code snippets online and share it with your friends.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Code Finder",
+    "url": "https://codefinder.dev/",
+    "description": "The ultimate search engine for finding GitHub repositories",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "grep.app",
+    "url": "https://grep.app/",
+    "description": "Searches code from the entire github public repositories for a given specific string or using regular expression.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SourceGraph",
+    "url": "https://sourcegraph.com/search",
+    "description": "Search code from millions of open source repositories.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Buffer",
+    "url": "https://buffer.com",
+    "description": "* [Buzz sumo](https://buzzsumo.com) - \"Use our content insights to generate ideas, create high-performing content, monitor your performance and identify influencers.\"",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "ExportData",
+    "url": "https://www.exportdata.io/",
+    "description": "Data export tool for historical tweets, followers & followings and historical trends.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Xquik",
+    "url": "https://xquik.com",
+    "description": "Real-time X (Twitter) data platform for tweet search, user lookup, follower/following extraction, engagement metrics, account monitoring, reply/retweet/quote extraction, community & Space data, and mu",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Dolphin Radar",
+    "url": "https://www.dolphinradar.com/web-viewer-for-instagram",
+    "description": "An Instagram Post Viewer lets you view posts, stories, and profiles from public accounts with ease. Free viewer limit: 1.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Iconosquare",
+    "url": "https://iconosquare.com",
+    "description": "* [instagram_monitor](https://github.com/misiektoja/instagram_monitor) - Tool for real-time tracking of Instagram users' activities and profile changes with support for email alerts, CSV logging, show",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Pingroupie",
+    "url": "https://pingroupie.com",
+    "description": "* [Pinterest Pin Stats](https://chromewebstore.google.com/detail/pinterest-pin-stats-sort/mcmkeopcpbfgjlakblglpcccpodbjkel) - Display hidden Pinterest stats for each pin.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Imgur",
+    "url": "https://imgur.com/search?q=",
+    "description": "The most popular image hosting website used by redditors.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Pushshift API",
+    "url": "https://pushshift.io/",
+    "description": "A powerful API that provides access to historical Reddit data, including posts, comments, and metadata for analysis and research—more information [here](https://www.reddit.com/r/pushshift/).",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Reddit Archive",
+    "url": "https://www.redditarchive.com",
+    "description": "Historical archives of reddit posts.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Reddit Suite",
+    "url": "https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb",
+    "description": "Enhances your reddit experience.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Reddit Comment Search",
+    "url": "https://redditcommentsearch.com/",
+    "description": "Analyze a reddit users by comment history.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Whatsapp CheckLeaked",
+    "url": "https://whatsapp.checkleaked.cc/",
+    "description": "WhatsApp Number Search & Profile Photo Checker. API Option Available.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "CCTV",
+    "url": "https://github.com/IvanGlinkin/CCTV",
+    "description": "Close-Circuit Telegram Vision revolutionizes location tracking with its open-source design and Telegram API integration. Offering precise tracking within 50-100 meters, users can monitor others in rea",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "GroupDa",
+    "url": "https://groupda.com/telegram/group/search",
+    "description": "Can be used for Searching Telegram Channels. Search by Category, Countries and Language.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Maltego Telegram",
+    "url": "https://github.com/vognik/maltego-telegram",
+    "description": "Rich Set of Entities & Transforms for OSINT on Telegram with Maltego.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telegram Finder",
+    "url": "https://www.telegram-finder.io/",
+    "description": "A tool to find Telegram users by their phone number, linkedin url or email.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telerecon",
+    "url": "https://github.com/sockysec/Telerecon",
+    "description": "A reconnaissance framework for researching and investigating Telegram.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TgramSearch",
+    "url": "https://tgramsearch.com/",
+    "description": "Convenient search for Telegram channels, as well as a structured catalog with over 700000 Telegram channels. Available in 8+ Languages.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "tgworld",
+    "url": "https://tg.world/",
+    "description": "The Global Search System TG.World will help you find Channels, Groups and Bots in Telegram in any language and for any country in the world!",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telegram Channel Joiner",
+    "url": "https://github.com/spmedia/Telegram-Channel-Joiner",
+    "description": "grow your Free and Premium Telegram accounts easily with this channel joiner script.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telepahty",
+    "url": "https://github.com/proseltd/Telepathy-Community",
+    "description": "Telepathy is a tool that archives Telegram chats and analyzes communication patterns within the app. By providing insights into user interactions, message frequency, and content trends, Telepathy help",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Teleteg",
+    "url": "https://teleteg.com/",
+    "description": "The ultimate Telegram search engine. 10 results for free plan.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telegago",
+    "url": "https://cse.google.com/cse?q=+&cx=006368593537057042503:efxu7xprihg#gsc.tab=0&gsc.q=%20&gsc.page=1",
+    "description": "A Google Advanced Search specifically for finding public and private Telegram Channels and Chatrooms.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telegram Nearby Map",
+    "url": "https://github.com/tejado/telegram-nearby-map",
+    "description": "Webapp based on OpenStreetMap and the official Telegram library to find the position of nearby users.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Telegram channels scraper TeleGraphite",
+    "url": "https://github.com/hamodywe/telegram-scraper-TeleGraphite",
+    "description": "Telegram Scraper & JSON Exporter & telegram channels scraper.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TeleSearch",
+    "url": "https://telesearch.me/",
+    "description": "Search and find your desired Telegram channels, groups, bots and games quickly and easily with Telesearch​.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TeleTracker",
+    "url": "https://github.com/tsale/TeleTracker",
+    "description": "TeleTracker is a simple set of Python scripts designed for anyone investigating Telegram channels. It helps you send messages quickly and gather useful channel information easily.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TGStat",
+    "url": "https://tgstat.com/",
+    "description": "OSINT platform analyzing Telegram channels, groups, metrics, and trending activity.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TOsint",
+    "url": "https://github.com/drego85/tosint",
+    "description": "Tosint (Telegram OSINT) is a powerful tool designed to extract valuable information from Telegram bots and channels. It serves as an essential resource for security researchers, investigators, and any",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "AVinfoBot",
+    "url": "https://t.me/AVskp_Bot",
+    "description": "Used-car history via plate/VIN/phone.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "avtogram_bot",
+    "url": "https://telegram.me/ABTOGRAMBOT",
+    "description": "Paid car reports (VIN/plate): accidents, fines, liens.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "bmi_np_bot",
+    "url": "https://t.me/MNProbot",
+    "description": "Identifies phone-number operator and basic info.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "creationdatebot",
+    "url": "https://t.me/creationdatebot",
+    "description": "Approx. Telegram account creation date.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "datXpert",
+    "url": "https://telegram.me/datxpertbot",
+    "description": "Leak search via IntelX.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Discord Sensor",
+    "url": "https://telegram.me/discordsensorbot",
+    "description": "Retrieves Discord account data.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "EasyVIN",
+    "url": "https://t.me/EasyVINbot",
+    "description": "Cheap VIN/plate history check.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "EyeTON",
+    "url": "https://telegram.me/istoneyebot",
+    "description": "TON wallet graph + linked profiles.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "FindStickerCreator",
+    "url": "https://t.me/SPOwnerBot",
+    "description": "Finds creator of any Telegram sticker pack.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Фари",
+    "url": "https://telegram.me/faribybot",
+    "description": "VIN-history lookup from getcar.by.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "getChatList",
+    "url": "https://telegram.me/getchatlistbot",
+    "description": "Shows user’s group list.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Getairplane",
+    "url": "https://telegram.me/getairplane_bot",
+    "description": "Phone → flight history (20 years).",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "GetSendGifts",
+    "url": "https://telegram.me/GetSendGiftsProBot",
+    "description": "Shows who sent Telegram gifts.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "InstaBot",
+    "url": "https://telegram.me/InstaBot",
+    "description": "Downloads Instagram media.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Leak OSINT",
+    "url": "https://telegram.me/Leak_SSINTbot",
+    "description": "Phone-number leakage check.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "mnp_bot",
+    "url": "https://t.me/mnp_bot",
+    "description": "Phone operator + region.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "MotherSearchBot",
+    "url": "https://t.me/MotherSearchBot",
+    "description": "Google-like Telegram search.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "OkSearch",
+    "url": "https://telegram.me/OkSearchBot",
+    "description": "Search channels, bots, groups by keyword.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Osintkit",
+    "url": "https://t.me/osintkit_check_bot",
+    "description": "Ukrainian lookup: passport, tax ID, email, phone, address, vehicles, Telegram.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "PasswordSearch",
+    "url": "https://telegram.me/PasswordSearchBot",
+    "description": "Shows leaked passwords for an email.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "PimEyes",
+    "url": "https://telegram.me/pimeyesbot",
+    "description": "Face-search across social networks.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SangMata (beta)",
+    "url": "https://t.me/SangMata_beta_bot",
+    "description": "Name-change history via /search_id.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SangMataInfo_bot",
+    "url": "https://t.me/SangMataInfo_bot",
+    "description": "Username change history.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Searchforchats",
+    "url": "https://telegram.me/searchforchatsbot",
+    "description": "Searches chats by keywords.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SpyGGbot",
+    "url": "https://telegram.me/SpyGGbot",
+    "description": "TON balances, NFT owners, Fragment usernames.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Surftg_bot",
+    "url": "https://t.me/surftg_bot",
+    "description": "Searches Telegram messages.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "TuriBot",
+    "url": "https://t.me/TuriBot",
+    "description": "Resolves username from Telegram ID.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "Unamer",
+    "url": "https://telegram.me/unamer_bot",
+    "description": "Username ownership history.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "GHNames",
+    "url": "https://ghnames.com/",
+    "description": "GitHub lookup tool to search for username history, associated emails, and deleted repositories.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "github_monitor",
+    "url": "https://github.com/misiektoja/github_monitor",
+    "description": "Tool for real-time tracking of GitHub users' activities including profile and repository changes with support for email alerts, CSV",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "notorch",
+    "url": "https://github.com/ariannamethod/notorch",
+    "description": "Neural networks framework in pure C: training and inference, no dependencies.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "DLib",
+    "url": "http://dlib.net/imaging.html",
+    "description": "DLib has C++ and Python interfaces for face detection and training general object detectors.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "libfm",
+    "url": "https://github.com/srendle/libfm",
+    "description": "A generic approach that allows to mimic most factorization models by feature engineering.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "MCGrad",
+    "url": "https://github.com/facebookincubator/MCGrad/",
+    "description": "A production-ready library for multicalibration, fairness, and bias correction in machine learning models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "MLDB",
+    "url": "https://mldb.ai",
+    "description": "The Machine Learning Database is a database designed for machine learning. Send it commands over a RESTful API to store data, explore it using SQL, then train machine learning models and expose them a",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "MXNet",
+    "url": "https://github.com/apache/incubator-mxnet",
+    "description": "Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, Mutation-aware Dataflow Dep Scheduler; for Python, R, Julia, Go, JavaScript and more.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Opik",
+    "url": "https://www.comet.com/site/products/opik/",
+    "description": "Open source engineering platform to debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashb",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "ROOT",
+    "url": "https://root.cern.ch",
+    "description": "A modular scientific software framework. It provides all the functionalities needed to deal with big data processing, statistical analysis, visualization and storage.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Feast",
+    "url": "https://github.com/gojek/feast",
+    "description": "A feature store for the management, discovery, and access of machine learning features. Feast provides a consistent view of feature data for both model training and model serving.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Hopsworks",
+    "url": "https://github.com/logicalclocks/hopsworks",
+    "description": "A data-intensive platform for AI with the industry's first open-source feature store. The Hopsworks Feature Store provides both a feature warehouse for training and batch based on Apache Hive and a fe",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Phoenix",
+    "url": "https://phoenix.arize.com",
+    "description": "Uncover insights, surface problems, monitor and fine tune your generative LLM, CV and tabular models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "cl-libsvm",
+    "url": "https://github.com/melisgl/cl-libsvm/",
+    "description": "Wrapper for the libsvm support vector machine library. **[Deprecated]**",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Clojush",
+    "url": "https://github.com/lspector/Clojush",
+    "description": "The Push programming language and the PushGP genetic programming system implemented in Clojure.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Flare",
+    "url": "https://github.com/aria42/flare",
+    "description": "Dynamic Tensor Graph library in Clojure (think PyTorch, DynNet, etc.)",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "go-mxnet-predictor",
+    "url": "https://github.com/songtianyi/go-mxnet-predictor",
+    "description": "Go binding for MXNet c_predict_api to do inference with a pre-trained model.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "stable-baselines3",
+    "url": "https://github.com/DLR-RM/stable-baselines3",
+    "description": "PyTorch implementations of Stable Baselines (deep) reinforcement learning algorithms.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "IRIS",
+    "url": "https://github.com/cortical-io/Iris",
+    "description": "[Cortical.io's](https://cortical.io) FREE NLP, Retina API Analysis Tool (written in JavaFX!) - [See the Tutorial Video](https://www.youtube.com/watch?v=CsF4pd7fGF0).",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "RWKV-howto",
+    "url": "https://github.com/Hannibal046/RWKV-howto",
+    "description": "possibly useful materials and tutorial for learning RWKV.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "AlpacaEval",
+    "url": "https://tatsu-lab.github.io/alpaca_eval/",
+    "description": "An Automatic Evaluator for Instruction-following Language Models using Nous benchmark suite.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "FELM",
+    "url": "https://hkust-nlp.github.io/felm",
+    "description": "a meta-benchmark that evaluates how well factuality evaluators assess the outputs of large language models (LLMs).",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "OLMO-eval",
+    "url": "https://github.com/allenai/OLMo-Eval",
+    "description": "a repository for evaluating open language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "instruct-eval",
+    "url": "https://github.com/declare-lab/instruct-eval",
+    "description": "This repository contains code to quantitatively evaluate instruction-tuned models such as Alpaca and Flan-T5 on held-out tasks.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LangSmith",
+    "url": "https://www.langchain.com/langsmith",
+    "description": "a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "torchtitan",
+    "url": "https://github.com/pytorch/torchtitan",
+    "description": "A native PyTorch Library for large model training.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "torchtune",
+    "url": "https://github.com/pytorch/torchtune",
+    "description": "A Native-PyTorch Library for LLM Fine-tuning.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "NeMo Framework",
+    "url": "https://github.com/NVIDIA/NeMo",
+    "description": "Generative AI framework built for researchers and PyTorch developers working on Large Language Models (LLMs), Multimodal Models (MMs), Automatic Speech Recognition (ASR), Text to Speech (TTS), and Com",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "GPT-NeoX",
+    "url": "https://github.com/EleutherAI/gpt-neox",
+    "description": "An implementation of model parallel autoregressive transformers on GPUs, based on the DeepSpeed library.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "OpenLLM",
+    "url": "https://github.com/bentoml/OpenLLM",
+    "description": "Fine-tune, serve, deploy, and monitor any open-source LLMs in production. Used in production at [BentoML](https://bentoml.com/) for LLMs-based applications.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "QA-Pilot",
+    "url": "https://github.com/reid41/QA-Pilot",
+    "description": "An interactive chat project that leverages Ollama/OpenAI/MistralAI LLMs for rapid understanding and navigation of GitHub code repository or compressed file resources.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MindSQL",
+    "url": "https://github.com/Mindinventory/MindSQL",
+    "description": "A python package for Txt-to-SQL with self hosting functionalities and RESTful APIs compatible with proprietary as well as open source LLM.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "CyberBriefing IOC Feeds API",
+    "url": "https://cyberbriefing.info",
+    "description": "REST API with 63K+ active IOCs from 20+ feeds. Useful for cross-referencing honeypot-captured IPs and domains against known malicious indicators. Free tier available.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "ESPot",
+    "url": "https://github.com/mycert/ESPot",
+    "description": "An Elasticsearch honeypot written in NodeJS, to capture every attempts to exploit CVE-2014-3120.",
+    "source": "awesome_honeypots, awesome_honeypots"
+  },
+  {
+    "name": "NoSQLpot",
+    "url": "https://github.com/torque59/nosqlpot",
+    "description": "The NoSQL Honeypot Framework.",
+    "source": "awesome_honeypots, awesome_honeypots"
+  },
+  {
+    "name": "AMTHoneypot",
+    "url": "https://github.com/packetflare/amthoneypot",
+    "description": "Honeypot for Intel's AMT Firmware Vulnerability CVE-2017-5689.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "honeycomb_plugins",
+    "url": "https://github.com/Cymmetria/honeycomb_plugins",
+    "description": "Plugin repository for Honeycomb, the honeypot framework by Cymmetria.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "MICROS honeypot",
+    "url": "https://github.com/Cymmetria/micros_honeypot",
+    "description": "Low interaction honeypot to detect CVE-2018-2636 in the Oracle Hospitality Simphony component of Oracle Hospitality Applications (MICROS).",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "WebLogic honeypot",
+    "url": "https://github.com/Cymmetria/weblogic_honeypot",
+    "description": "Low interaction honeypot to detect CVE-2017-10271 in the Oracle WebLogic Server component of Oracle Fusion Middleware.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "canarytokendetector",
+    "url": "https://github.com/referefref/canarytokendetector",
+    "description": "Tool for detection and nullification of Thinkst CanaryTokens",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "honeydet",
+    "url": "https://github.com/referefref/honeydet",
+    "description": "Signature based honeypot detector tool written in Golang",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "CitrixHoneypot",
+    "url": "https://github.com/MalwareTech/CitrixHoneypot",
+    "description": "Detect and log CVE-2019-19781 scan and exploitation attempts.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Log4Pot",
+    "url": "https://github.com/thomaspatzke/Log4Pot",
+    "description": "A honeypot for the Log4Shell vulnerability (CVE-2021-44228).",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "NOVA",
+    "url": "https://github.com/DataSoft/Nova",
+    "description": "Uses honeypots as detectors, looks like a complete system.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "ciscoasa_honeypot",
+    "url": "https://github.com/cymmetria/ciscoasa_honeypot",
+    "description": "A low interaction honeypot for the Cisco ASA component capable of detecting CVE-2018-0101, a DoS and remote code execution vulnerability.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Hale",
+    "url": "https://github.com/pjlantz/Hale",
+    "description": "Botnet command and control monitor.",
+    "source": "awesome_honeypots, awesome_malware_analysis"
+  },
+  {
+    "name": "ipv6-attack-detector",
+    "url": "https://github.com/mzweilin/ipv6-attack-detector/",
+    "description": "Google Summer of Code 2012 project, supported by The Honeynet Project organization.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Kippo-Malware",
+    "url": "https://bruteforcelab.com/kippo-malware",
+    "description": "Python script that will download all malicious files stored as URLs in a Kippo SSH honeypot database.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Ghost-usb",
+    "url": "https://github.com/honeynet/ghost-usb-honeypot",
+    "description": "Honeypot for malware that propagates via USB storage devices.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "vmitools",
+    "url": "http://libvmi.com/",
+    "description": "C library with Python bindings that makes it easy to monitor the low-level details of a running virtual machine.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "APKinspector",
+    "url": "https://github.com/honeynet/apkinspector/",
+    "description": "Powerful GUI tool for analysts to analyze the Android applications.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "fapro",
+    "url": "https://github.com/fofapro/fapro",
+    "description": "Fake Protocol Server.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "go-emulators",
+    "url": "https://github.com/kingtuna/go-emulators",
+    "description": "Honeypot Golang emulators.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "slipm-honeypot",
+    "url": "https://github.com/rshipp/slipm-honeypot",
+    "description": "Simple low-interaction port monitoring honeypot.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Honeysnap",
+    "url": "https://projects.honeynet.org/honeysnap/",
+    "description": "Network traffic redirector",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "TestDisk & PhotoRec",
+    "url": "https://www.cgsecurity.org/",
+    "description": "Behavioral analysis tool for win32",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "SentryPeer",
+    "url": "https://github.com/SentryPeer/SentryPeer",
+    "description": "Protect your SIP Servers from bad actors.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "CanaryTokens",
+    "url": "https://github.com/thinkst/canarytokens",
+    "description": "Self-hostable honeytoken generator and reporting dashboard; demo version available at [CanaryTokens.org](https://canarytokens.org/generate).",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Honeyλ (HoneyLambda)",
+    "url": "https://github.com/0x4D31/honeylambda",
+    "description": "Simple, serverless application designed to create and monitor URL honeytokens, on top of AWS Lambda and Amazon API Gateway.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "dcept",
+    "url": "https://github.com/secureworks/dcept",
+    "description": "Tool for deploying and detecting use of Active Directory honeytokens.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "honeyku",
+    "url": "https://github.com/0x4D31/honeyku",
+    "description": "Heroku-based web honeypot that can be used to create and monitor fake HTTP endpoints (i.e. honeytokens).",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Honeyview",
+    "url": "http://honeyview.sourceforge.net/",
+    "description": "Honeyd to MySQL connector",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Argos",
+    "url": "http://www.few.vu.nl/argos/",
+    "description": "Emulator for capturing zero-day attacks.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "imalse",
+    "url": "https://github.com/hbhzwj/imalse",
+    "description": "Integrated MALware Simulator and Emulator.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "HoneyMalt",
+    "url": "https://github.com/SneakersInc/HoneyMalt",
+    "description": "Maltego tranforms for mapping Honeypot systems.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "IVRE",
+    "url": "https://github.com/ivre/ivre",
+    "description": "Network recon framework, published by @cea-sec & @ANSSI-FR. Build your own, self-hosted and fully-controlled alternatives to Criminalip / Shodan / ZoomEye / Censys and GreyNoise, run your Passive DNS ",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "SSH-Radar",
+    "url": "https://github.com/antonsatt/ssh-radar",
+    "description": "Real-time monitoring and visualization of failed SSH login attempts with geolocation and Grafana dashboards.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "T-Pot: A Multi-Honeypot Platform",
+    "url": "https://dtag-dev-sec.github.io/mediator/feature/2015/03/17/concept.html",
+    "description": "[Honeypot (Dionaea and kippo) setup script](https://github.com/andrewmichaelsmith/honeypot-setup-script/)",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Dionaea and EC2 in 20 Minutes",
+    "url": "http://andrewmichaelsmith.com/2012/03/dionaea-honeypot-on-ec2-in-20-minutes/",
+    "description": "Tutorial on setting up Dionaea on an EC2 instance.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Tor",
+    "url": "https://www.torproject.org/",
+    "description": "The Onion Router, for browsing the web",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Exploit Database",
+    "url": "https://www.exploit-db.com/",
+    "description": "Exploit and shellcode",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Malshare",
+    "url": "https://malshare.com",
+    "description": "Large repository of malware actively",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Tracker h3x",
+    "url": "http://tracker.h3x.eu/",
+    "description": "Agregator for malware corpus tracker",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "VirusBay",
+    "url": "https://beta.virusbay.io/",
+    "description": "Community-Based malware repository and social network.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "VirusShare",
+    "url": "https://virusshare.com/",
+    "description": "Malware repository, registration",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "AlienVault Open Threat Exchange",
+    "url": "https://otx.alienvault.com/",
+    "description": "Share and",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "IOC Editor",
+    "url": "https://www.fireeye.com/services/freeware/ioc-editor.html",
+    "description": "A free editor for XML IOC files.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "iocextract",
+    "url": "https://github.com/InQuest/python-iocextract",
+    "description": "Advanced Indicator",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "MISP",
+    "url": "https://github.com/MISP/MISP",
+    "description": "Malware Information Sharing",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "PyIOCe",
+    "url": "https://github.com/pidydx/PyIOCe",
+    "description": "A Python OpenIOC editor.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "threataggregator",
+    "url": "https://github.com/jpsenior/threataggregator",
+    "description": "Aggregates security threats from a number of sources, including some of",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "ThreatIngestor",
+    "url": "https://github.com/InQuest/ThreatIngestor/",
+    "description": "Build",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "FireEye IOCs",
+    "url": "https://github.com/fireeye/iocs",
+    "description": "Indicators of Compromise",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Internet Storm Center (DShield)",
+    "url": "https://isc.sans.edu/",
+    "description": "Diary and",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "MAEC - Malware Attribute Enumeration and Characterization",
+    "url": "http://maec.mitre.org/",
+    "description": "[TAXII - Trusted Automated eXchange of Indicator Information](http://taxiiproject.github.io)",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "threatRECON",
+    "url": "https://threatrecon.co/",
+    "description": "Search for indicators, up to 1000",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Yara rules",
+    "url": "https://github.com/Yara-Rules/rules",
+    "description": "Yara rules repository.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "YETI",
+    "url": "https://github.com/yeti-platform/yeti",
+    "description": "Yeti is a platform meant to organize observables, indicators of compromise, TTPs, and knowledge on threats in a single, unified repository.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "ZeuS Tracker",
+    "url": "https://zeustracker.abuse.ch/blocklist.php",
+    "description": "ZeuS",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Exeinfo PE",
+    "url": "http://exeinfo.pe.hu/",
+    "description": "Packer, compressor detector, unpack",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Nauz File Detector(NFD)",
+    "url": "https://github.com/horsicq/Nauz-File-Detector",
+    "description": "Linker/Compiler/Tool detector  for Windows, Linux and MacOS.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Yara rules generator",
+    "url": "https://github.com/Neo23x0/yarGen",
+    "description": "Generate",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Yara Finder",
+    "url": "https://github.com/uppusaikiran/yara-finder",
+    "description": "A simple tool to yara match the file against various yara rules to find the indicators of suspicion.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "MaltegoVT",
+    "url": "https://github.com/michael-yip/MaltegoVT",
+    "description": "Maltego transform",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "SecurityTrails",
+    "url": "https://securitytrails.com/",
+    "description": "Historical and current WHOIS,",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "URLhaus",
+    "url": "https://urlhaus.abuse.ch/",
+    "description": "A project from abuse.ch with the goal",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Krakatau",
+    "url": "https://github.com/Storyyeller/Krakatau",
+    "description": "Java decompiler,",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "SWF Investigator",
+    "url": "https://labs.adobe.com/technologies/swfinvestigator/",
+    "description": "Static and dynamic analysis of SWF applications.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "box-js",
+    "url": "https://github.com/CapacitorSet/box-js",
+    "description": "A tool for studying JavaScript",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "diStorm",
+    "url": "http://www.ragestorm.net/distorm/",
+    "description": "Disassembler for analyzing",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "bulk_extractor",
+    "url": "https://github.com/simsong/bulk_extractor",
+    "description": "Fast file",
+    "source": "awesome_malware_analysis, awesome_incident_response"
+  },
+  {
+    "name": "de4dot",
+    "url": "https://github.com/0xd4d/de4dot",
+    "description": ".NET deobfuscator and",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "PyInstaller Extractor",
+    "url": "https://github.com/extremecoders-re/pyinstxtractor",
+    "description": "A Python script to extract the contents of a PyInstaller generated Windows",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "VirtualDeobfuscator",
+    "url": "https://github.com/jnraber/VirtualDeobfuscator",
+    "description": "Reverse engineering tool for virtualization wrappers.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "dnSpy",
+    "url": "https://github.com/0xd4d/dnSpy",
+    "description": ".NET assembly editor, decompiler",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Ghidra",
+    "url": "https://github.com/NationalSecurityAgency/ghidra",
+    "description": "A software reverse engineering (SRE) framework created and       maintained by the National Security Agency Research Directorate.",
+    "source": "awesome_malware_analysis, awesome_incident_response"
+  },
+  {
+    "name": "IDR",
+    "url": "https://github.com/crypto2011/IDR",
+    "description": "Interactive Delphi Reconstructor",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "pestudio",
+    "url": "https://winitor.com/",
+    "description": "Perform static analysis of Windows",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Process Hacker",
+    "url": "http://processhacker.sourceforge.net/",
+    "description": "Tool that monitors",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Process Monitor",
+    "url": "https://docs.microsoft.com/en-us/sysinternals/downloads/procmon",
+    "description": "Advanced monitoring tool for Windows programs.",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Scylla Imports Reconstructor",
+    "url": "https://github.com/NtQuery/Scylla",
+    "description": "Find and fix",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Malwarehouse",
+    "url": "https://github.com/sroberts/malwarehouse",
+    "description": "Store, tag, and",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "APTSimulator",
+    "url": "https://github.com/NextronSystems/APTSimulator",
+    "description": "Windows Batch script that uses a set of tools and output files to make a system look as if it was compromised.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Network Flight Simulator",
+    "url": "https://github.com/alphasoc/flightsim",
+    "description": "Lightweight utility used to generate malicious network traffic and help security teams to evaluate security controls and network visibility.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Falcon Orchestrator",
+    "url": "https://github.com/CrowdStrike/falcon-orchestrator",
+    "description": "Extendable Windows-based application that provides workflow automation, case management and security response functionality.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Fleetdm",
+    "url": "https://github.com/fleetdm/fleet",
+    "description": "State of the art host monitoring platform tailored for security experts. Leveraging Facebook's battle-tested osquery project, Fleetdm delivers continuous updates, features and fast answers to big ques",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Matano",
+    "url": "https://github.com/matanolabs/matano",
+    "description": ": Open source serverless security lake platform on AWS that lets you ingest, store, and analyze petabytes of security data into an Apache Iceberg data lake and run realtime Python detections as code.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Open Computer Forensics Architecture",
+    "url": "http://sourceforge.net/projects/ocfa/",
+    "description": "Another popular distributed open-source computer forensics framework. This framework was built on Linux platform and uses postgreSQL database for storing data.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "osquery",
+    "url": "https://osquery.io/",
+    "description": "Easily ask questions about your Linux and macOS infrastructure using a SQL-like query language; the provided *incident-response pack* helps you detect and respond to breaches.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Velociraptor",
+    "url": "https://github.com/Velocidex/velociraptor",
+    "description": "Endpoint visibility and collection tool",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Zentral",
+    "url": "https://github.com/zentralopensource/zentral",
+    "description": "Combines osquery's powerful endpoint inventory features with a flexible notification and action framework. This enables one to identify and react to changes on OS X and Linux clients.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Crafting the InfoSec Playbook: Security Monitoring and Incident Response Master Plan",
+    "url": "https://www.amazon.com/Crafting-InfoSec-Playbook-Security-Monitoring/dp/1491949406",
+    "description": "by Jeff Bollinger, Brandon Enright and Matthew Valites.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Operator Handbook: Red Team + OSINT + Blue Team Reference",
+    "url": "https://www.amazon.com/Operator-Handbook-Team-OSINT-Reference/dp/B085RR67H5/",
+    "description": "Great reference for incident responders.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "The Practice of Network Security Monitoring: Understanding Incident Detection and Response",
+    "url": "http://www.amazon.com/gp/product/1593275099",
+    "description": "Richard Bejtlich's book on IR.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Digital Forensics Discord Server",
+    "url": "https://discordapp.com/invite/JUqe9Ek",
+    "description": "Community of 8,000+ working professionals from Law Enforcement, Private Sector, and Forensic Vendors. Additionally, plenty of students and hobbyists! Guide [here](https://aboutdfir.com/a-beginners-gui",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "artifactcollector",
+    "url": "https://github.com/forensicanalysis/artifactcollector",
+    "description": "The artifactcollector project provides a software that collects forensic artifacts on systems.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Forensic Artifacts",
+    "url": "https://github.com/ForensicArtifacts/artifacts",
+    "description": "Digital Forensics Artifact Repository",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "UAC",
+    "url": "https://github.com/tclahr/uac",
+    "description": "UAC (Unix-like Artifacts Collector) is a Live Response collection script for Incident Response that makes use of native binaries and tools to automate the collection of AIX, Android, ESXi, FreeBSD, Li",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "threat_note",
+    "url": "https://github.com/defpoint/threat_note",
+    "description": "Lightweight investigation notebook that allows security researchers the ability to register and retrieve indicators related to their research.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Computer Aided Investigative Environment (CAINE)",
+    "url": "http://www.caine-live.net/index.html",
+    "description": "Contains numerous tools that help investigators during their analysis, including forensic evidence collection.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Security Onion",
+    "url": "https://github.com/Security-Onion-Solutions/security-onion",
+    "description": "Special Linux distro aimed at network security monitoring featuring advanced analysis tools.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "FastIR Collector Linux",
+    "url": "https://github.com/SekoiaLab/Fastir_Collector_Linux",
+    "description": "FastIR for Linux collects different artifacts on live Linux and records the results in CSV files.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Event Log Observer",
+    "url": "https://lizard-labs.com/event_log_observer.aspx",
+    "description": "View, analyze and monitor events recorded in Microsoft Windows event logs with this GUI tool.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Hayabusa",
+    "url": "https://github.com/Yamato-Security/hayabusa",
+    "description": "Hayabusa is a Windows event log fast forensics timeline generator and threat hunting tool created by the Yamato Security group in Japan.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Kaspersky CyberTrace",
+    "url": "https://support.kaspersky.com/13850",
+    "description": "Threat intelligence fusion and analysis tool that integrates threat data feeds with SIEM solutions. Users can immediately leverage threat intelligence for security monitoring and incident report (IR) ",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Log Parser Lizard",
+    "url": "https://lizard-labs.com/log_parser_lizard.aspx",
+    "description": "Execute SQL queries against structured log data: server logs, Windows Events, file system, Active Directory, log4net logs, comma/tab separated text, XML or JSON files. Also provides a GUI to Microsoft",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "VolatilityBot",
+    "url": "https://github.com/mkorman90/VolatilityBot",
+    "description": "Automation tool for researchers cuts all the guesswork and manual tasks out of the binary extraction phase, or to help the investigator in the first steps of performing a memory analysis investigation",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "OSX Auditor",
+    "url": "https://github.com/jipegit/OSXAuditor",
+    "description": "Free Mac OS X computer forensics tool.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "OSX Collector",
+    "url": "https://github.com/yelp/osxcollector",
+    "description": "OSX Auditor offshoot for live response.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Eric Zimmerman Tools",
+    "url": "https://ericzimmerman.github.io/",
+    "description": "An updated list of forensic tools created by Eric Zimmerman, an instructor for SANS institute.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Diffy",
+    "url": "https://github.com/Netflix-Skunkworks/diffy",
+    "description": "DFIR tool developed by Netflix's SIRT that allows an investigator to quickly scope a compromise across cloud instances (Linux instances on AWS, currently) during an incident and efficiently triaging t",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Hindsight",
+    "url": "https://github.com/obsidianforensics/hindsight",
+    "description": "Internet history forensics for Google Chrome/Chromium.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "IPASIS",
+    "url": "https://ipasis.com/",
+    "description": "Real-time IP reputation and email validation API for investigating suspicious interactions. Returns an Interaction Trust Score (0-100) combining VPN/proxy/Tor detection with email risk assessment in a",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "MFT Browser",
+    "url": "https://github.com/kacos2000/MFT_Browser",
+    "description": "MFT directory tree reconstruction & record info.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Scout2",
+    "url": "https://nccgroup.github.io/Scout2/",
+    "description": "Security tool that lets Amazon Web Services administrators assess their environment's security posture.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Stenographer",
+    "url": "https://github.com/google/stenographer",
+    "description": "Packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets of those packets. It stores as much history as it possible, managing disk usage, an",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "sysmon-modular",
+    "url": "https://github.com/olafhartong/sysmon-modular",
+    "description": "A repository of sysmon configuration modules",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "traceroute-circl",
+    "url": "https://github.com/CIRCL/traceroute-circl",
+    "description": "Extended traceroute to support the activities of CSIRT (or CERT) operators. Usually CSIRT team have to handle incidents based on IP addresses received. Created by Computer Emergency Response Center Lu",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "AWS Incident Response Runbook Samples",
+    "url": "https://github.com/aws-samples/aws-incident-response-runbooks/tree/0d9a1c0f7ad68fb2c1b2d86be8914f2069492e21",
+    "description": "AWS IR Runbook Samples meant to be customized per each entity using them. The three samples are: \"DoS or DDoS attack\", \"credential leakage\", and \"unintended access to an Amazon S3 bucket\".",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "Fenrir",
+    "url": "https://github.com/Neo23x0/Fenrir",
+    "description": "Simple IOC scanner. It allows scanning any Linux/Unix/OSX system for IOCs in plain bash. Created by the creators of THOR and LOKI.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "FastIR Collector",
+    "url": "https://github.com/SekoiaLab/Fastir_Collector",
+    "description": "Tool that collects different artifacts on live Windows systems and records the results in csv files. With the analyses of these artifacts, an early compromise can be detected.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "IREC",
+    "url": "https://binalyze.com/products/irec-free/",
+    "description": "All-in-one IR Evidence Collector which captures RAM Image, $MFT, EventLogs, WMI Scripts, Registry Hives, System Restore Points and much more. It is FREE, lightning fast and easy to use.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "IOC Finder",
+    "url": "https://www.fireeye.com/services/freeware/ioc-finder.html",
+    "description": "Free tool from Mandiant for collecting host system data and reporting the presence of Indicators of Compromise (IOCs). Support for Windows only. No longer maintained. Only fully supported up to Window",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "KAPE",
+    "url": "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape",
+    "description": "Kroll Artifact Parser and Extractor (KAPE) by Eric Zimmerman. A triage tool that finds the most prevalent digital artifacts and then parses them quickly. Great and thorough when time is of the essence",
+    "source": "awesome_incident_response"
+  }
+]

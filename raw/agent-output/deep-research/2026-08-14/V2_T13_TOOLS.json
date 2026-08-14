@@ -1,0 +1,914 @@
+[
+  {
+    "name": "GitHub Code Search",
+    "url": "https://github.com/search?type=code",
+    "description": "GitHub's enhanced code search with advanced filtering.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "grep.app",
+    "url": "https://grep.app/",
+    "description": "Searches code from the entire github public repositories for a given specific string or using regular expression.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "SourceGraph",
+    "url": "https://sourcegraph.com/search",
+    "description": "Search code from millions of open source repositories.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "haveibeenzuckered",
+    "url": "https://haveibeenzuckered.com/",
+    "description": "A large dataset containing 533 million Facebook accounts was made available for download. The data was obtained by exploiting a vulnerability that was, according to Facebook, corrected in August 2019.",
+    "source": "awesome_osint"
+  },
+  {
+    "name": "cONNXr",
+    "url": "https://github.com/alrevuelta/cONNXr",
+    "description": "An `ONNX` runtime written in pure C (99) with zero dependencies focused on small embedded devices. Run inference on your machine learning models no matter which framework you train it with. Easy to in",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "onnx-c",
+    "url": "https://github.com/onnx/onnx-c",
+    "description": "A lightweight C library for ONNX model inference, optimized for performance and portability across platforms.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "EBLearn",
+    "url": "http://eblearn.sourceforge.net/",
+    "description": "Eblearn is an object-oriented C++ library that implements various machine learning models **[Deprecated]**",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Distributed Machine learning Tool Kit (DMTK)",
+    "url": "http://www.dmtk.io/",
+    "description": "A distributed machine learning (parameter server) framework by Microsoft. Enables training models on large data sets across multiple machines. Current tools bundled with it include: LightLDA and Distr",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "libfm",
+    "url": "https://github.com/srendle/libfm",
+    "description": "A generic approach that allows to mimic most factorization models by feature engineering.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "MCGrad",
+    "url": "https://github.com/facebookincubator/MCGrad/",
+    "description": "A production-ready library for multicalibration, fairness, and bias correction in machine learning models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "MLDB",
+    "url": "https://mldb.ai",
+    "description": "The Machine Learning Database is a database designed for machine learning. Send it commands over a RESTful API to store data, explore it using SQL, then train machine learning models and expose them a",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Ombre",
+    "url": "https://github.com/pypl0/Ombre",
+    "description": "Open source AI infrastructure layer. Eight agents run automatically: security, caching, memory, hallucination detection, and tamper-proof audit trail. Runs locally.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "ParaMonte",
+    "url": "https://github.com/cdslaborg/paramonte",
+    "description": "A general-purpose library with C/C++ interface for Bayesian data analysis and visualization via serial/parallel Monte Carlo and MCMC simulations. Documentation can be found [here](https://www.cdslab.o",
+    "source": "awesome_ml, awesome_ml"
+  },
+  {
+    "name": "Timbl",
+    "url": "https://languagemachines.github.io/timbl/",
+    "description": "A software package/C++ library implementing several memory-based learning algorithms, among which IB1-IG, an implementation of k-nearest neighbor classification, and IGTree, a decision-tree approximat",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "xLearn",
+    "url": "https://github.com/aksnzhy/xlearn",
+    "description": "A high performance, easy-to-use, and scalable machine learning package, which can be used to solve large-scale machine learning problems. xLearn is especially useful for solving machine learning probl",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Featuretools",
+    "url": "https://github.com/featuretools/featuretools",
+    "description": "A library for automated feature engineering. It excels at transforming transactional and relational datasets into feature matrices for machine learning using reusable feature engineering \"primitives\".",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Feast",
+    "url": "https://github.com/gojek/feast",
+    "description": "A feature store for the management, discovery, and access of machine learning features. Feast provides a consistent view of feature data for both model training and model serving.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Polyaxon",
+    "url": "https://github.com/polyaxon/polyaxon",
+    "description": "A platform for reproducible and scalable machine learning and deep learning.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Phoenix",
+    "url": "https://phoenix.arize.com",
+    "description": "Uncover insights, surface problems, monitor and fine tune your generative LLM, CV and tabular models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Truss",
+    "url": "https://truss.baseten.co",
+    "description": "An open source framework for packaging and serving ML models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "SentencePiece",
+    "url": "https://github.com/google/sentencepiece",
+    "description": "A C++ library for unsupervised text tokenization and detokenization, widely used in modern NLP models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "ToPS",
+    "url": "https://github.com/ayoshiaki/tops",
+    "description": "This is an object-oriented framework that facilitates the integration of probabilistic models for sequences over a user defined alphabet. **[Deprecated]**",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "scicloj.ml",
+    "url": "https://github.com/scicloj/scicloj.ml",
+    "description": "A idiomatic Clojure machine learning library based on tech.ml.dataset with a unique approach for immutable data processing pipelines.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "tech.ml.dataset",
+    "url": "https://github.com/techascent/tech.ml.dataset",
+    "description": "Clojure dataframe library and pipeline for data processing and machine learning",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Tablecloth",
+    "url": "https://github.com/scicloj/tablecloth",
+    "description": "A dataframe grammar wrapping tech.ml.dataset, inspired by several R libraries",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "kixistats",
+    "url": "https://github.com/MastodonC/kixi.stats",
+    "description": "A library of statistical distribution sampling and transducing functions",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "go-mxnet-predictor",
+    "url": "https://github.com/songtianyi/go-mxnet-predictor",
+    "description": "Go binding for MXNet c_predict_api to do inference with a pre-trained model.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "go-ml-transpiler",
+    "url": "https://github.com/znly/go-ml-transpiler",
+    "description": "An open source Go transpiler for machine learning models.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "go-pr",
+    "url": "https://github.com/daviddengcn/go-pr",
+    "description": "Pattern recognition package in Go lang. **[Deprecated]**",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "gonum/mat",
+    "url": "https://godoc.org/gonum.org/v1/gonum/mat",
+    "description": "A linear algebra package for Go.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "GoCV",
+    "url": "https://github.com/hybridgroup/gocv",
+    "description": "Package for computer vision using OpenCV 4 and beyond.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "HLearn",
+    "url": "https://github.com/mikeizbicki/HLearn",
+    "description": "a suite of libraries for interpreting machine learning models according to their algebraic structure. **[Deprecated]**",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "MALLET",
+    "url": "http://mallet.cs.umass.edu/",
+    "description": "A Java-based package for statistical natural language processing, document classification, clustering, topic modelling, information extraction, and other machine learning applications to text.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "Hydrosphere Mist",
+    "url": "https://github.com/Hydrospheredata/mist",
+    "description": "a service for deployment Apache Spark MLLib machine learning models as realtime, batch or reactive web services.",
+    "source": "awesome_ml"
+  },
+  {
+    "name": "open-r1",
+    "url": "https://github.com/huggingface/open-r1",
+    "description": "Fully open reproduction of DeepSeek-R1",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "DeepSeek-R1",
+    "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "description": "First-generation reasoning models from DeepSeek.",
+    "source": "awesome_llm, awesome_llm"
+  },
+  {
+    "name": "Qwen2.5-Max",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-max/",
+    "description": "Exploring the Intelligence of Large-scale MoE Model.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "DeepSeek-V3",
+    "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+    "description": "First open-sourced GPT-4o level model.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Kimi-K2",
+    "url": "https://github.com/MoonshotAI/Kimi-K2",
+    "description": "MoE language model with 32B active and 1T total parameters.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Awesome-LLM-hallucination",
+    "url": "https://github.com/LuckyyySTA/Awesome-LLM-hallucination",
+    "description": "LLM hallucination paper list.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "awesome-hallucination-detection",
+    "url": "https://github.com/EdinburghNLP/awesome-hallucination-detection",
+    "description": "List of papers on hallucination detection in LLMs.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Awesome ChatGPT Prompts",
+    "url": "https://github.com/f/awesome-chatgpt-prompts",
+    "description": "A collection of prompt examples to be used with the ChatGPT model.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "awesome-chatgpt-prompts-zh",
+    "url": "https://github.com/PlexPt/awesome-chatgpt-prompts-zh",
+    "description": "A Chinese collection of prompt examples to be used with the ChatGPT model.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Chain-of-Thoughts Papers",
+    "url": "https://github.com/Timothyxxx/Chain-of-ThoughtsPapers",
+    "description": "A trend starts from \"Chain of Thought Prompting Elicits Reasoning in Large Language Models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LLM Reading List",
+    "url": "https://github.com/crazyofapple/Reading_groups/",
+    "description": "A paper & resource list of large language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Reasoning using Language Models",
+    "url": "https://github.com/atfortes/LM-Reasoning-Papers",
+    "description": "Collection of papers and resources on Reasoning using Language Models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Awesome LLM Human Preference Datasets",
+    "url": "https://github.com/PolisAI/awesome-llm-human-preference-datasets",
+    "description": "a collection of human preference datasets for LLM instruction tuning, RLHF and evaluation.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "ModelEditingPapers",
+    "url": "https://github.com/zjunlp/ModelEditingPapers",
+    "description": "A paper & resource list on model editing for large language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Awesome-Align-LLM-Human",
+    "url": "https://github.com/GaryYufei/AlignLLMHumanSurvey",
+    "description": "A collection of papers and resources about aligning large language models (LLMs) with human.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Awesome-LLM-3D",
+    "url": "https://github.com/ActiveVisionLab/Awesome-LLM-3D",
+    "description": "A curated list of Multi-modal Large Language Model in 3D world, including 3D understanding, reasoning, generation, and embodied agents.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LLMDatahub",
+    "url": "https://github.com/Zjh-819/LLMDataHub",
+    "description": "a curated collection of datasets specifically designed for chatbot training, including links, size, language, usage, and a brief description of each dataset",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LLM4Opt",
+    "url": "https://github.com/FeiLiu36/LLM4Opt",
+    "description": "Applying Large language models (LLMs) for diverse optimization tasks (Opt) is an emerging research area. This is a collection of references and papers of LLM4Opt.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "awesome-language-model-analysis",
+    "url": "https://github.com/Furyton/awesome-language-model-analysis",
+    "description": "This paper list focuses on the theoretical or empirical analysis of language models, e.g., the learning dynamics, expressive capacity, interpretability, generalization, and other interesting topics.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Chatbot Arena Leaderboard",
+    "url": "https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard",
+    "description": "a benchmark platform for large language models (LLMs) that features anonymous, randomized battles in a crowdsourced manner.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Open LLM Leaderboard",
+    "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "description": "aims to track, rank, and evaluate LLMs and chatbots as they are released.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "AlpacaEval",
+    "url": "https://tatsu-lab.github.io/alpaca_eval/",
+    "description": "An Automatic Evaluator for Instruction-following Language Models using Nous benchmark suite.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Chinese Large Model Leaderboard",
+    "url": "https://github.com/jeinlee1991/chinese-llm-benchmark",
+    "description": "an expert-driven benchmark for Chineses LLMs.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "CompassRank",
+    "url": "https://rank.opencompass.org.cn",
+    "description": "CompassRank is dedicated to exploring the most advanced language and visual models, offering a comprehensive, objective, and neutral evaluation reference for the industry and research.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "DreamBench++",
+    "url": "https://dreambenchplus.github.io/#leaderboard",
+    "description": "a benchmark for evaluating the performance of large language models (LLMs) in various tasks related to both textual and visual imagination.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "FELM",
+    "url": "https://hkust-nlp.github.io/felm",
+    "description": "a meta-benchmark that evaluates how well factuality evaluators assess the outputs of large language models (LLMs).",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "InfiBench",
+    "url": "https://infi-coder.github.io/infibench",
+    "description": "a benchmark designed to evaluate large language models (LLMs) specifically in their ability to answer real-world coding-related questions.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LawBench",
+    "url": "https://lawbench.opencompass.org.cn/leaderboard",
+    "description": "a benchmark designed to evaluate large language models in the legal domain.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LLMEval",
+    "url": "http://llmeval.com",
+    "description": "focuses on understanding how these models perform in various scenarios and analyzing results from an interpretability perspective.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "M3CoT",
+    "url": "https://lightchen233.github.io/m3cot.github.io/leaderboard.html",
+    "description": "a benchmark that evaluates large language models on a variety of multimodal reasoning tasks, including language, natural and social sciences, physical and social commonsense, temporal reasoning, algeb",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MathEval",
+    "url": "https://matheval.ai",
+    "description": "a comprehensive benchmarking platform designed to evaluate large models' mathematical abilities across 20 fields and nearly 30,000 math problems.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MixEval",
+    "url": "https://mixeval.github.io/#leaderboard",
+    "description": "a ground-truth-based dynamic benchmark derived from off-the-shelf benchmark mixtures, which evaluates LLMs with a highly capable model ranking (i.e., 0.96 correlation with Chatbot Arena) while running",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MMedBench",
+    "url": "https://henrychur.github.io/MultilingualMedQA",
+    "description": "a benchmark that evaluates large language models' ability to answer medical questions across multiple languages.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MMToM-QA",
+    "url": "https://chuanyangjin.com/mmtom-qa-leaderboard",
+    "description": "a multimodal question-answering benchmark designed to evaluate AI models' cognitive ability to understand human beliefs and goals.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "OlympicArena",
+    "url": "https://gair-nlp.github.io/OlympicArena/#leaderboard",
+    "description": "a benchmark for evaluating AI models across multiple academic disciplines like math, physics, chemistry, biology, and more.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "SciBench",
+    "url": "https://scibench-ucla.github.io/#leaderboard",
+    "description": "benchmark designed to evaluate large language models (LLMs) on solving complex, college-level scientific problems from domains like chemistry, physics, and mathematics.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "SuperBench",
+    "url": "https://fm.ai.tsinghua.edu.cn/superbench/#/leaderboard",
+    "description": "a benchmark platform designed for evaluating large language models (LLMs) on a range of tasks, particularly focusing on their performance in different aspects such as natural language understanding, r",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "SuperLim",
+    "url": "https://lab.kb.se/leaderboard/results",
+    "description": "a Swedish language understanding benchmark that evaluates natural language processing (NLP) models on various tasks such as argumentation analysis, semantic similarity, and textual entailment.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "TAT-DQA",
+    "url": "https://nextplusplus.github.io/TAT-DQA",
+    "description": "a large-scale Document Visual Question Answering (VQA) dataset designed for complex document understanding, particularly in financial reports.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "We-Math",
+    "url": "https://we-math.github.io/#leaderboard",
+    "description": "a benchmark that evaluates large multimodal models (LMMs) on their ability to perform human-like mathematical reasoning.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "WHOOPS!",
+    "url": "https://whoops-benchmark.github.io",
+    "description": "a benchmark dataset testing AI's ability to reason about visual commonsense through images that defy normal expectations.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "DeepSeek-Math-7B",
+    "url": "https://huggingface.co/collections/deepseek-ai/deepseek-math-65f2962739da11599e441681",
+    "description": "[DeepSeek-Coder-1.3|6.7|7|33B](https://huggingface.co/collections/deepseek-ai/deepseek-coder-65f295d7d8a0a29fe39b4ec4)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "DeepSeek-VL-1.3|7B",
+    "url": "https://huggingface.co/collections/deepseek-ai/deepseek-vl-65f295948133d9cf92b706d3",
+    "description": "[DeepSeek-MoE-16B](https://huggingface.co/collections/deepseek-ai/deepseek-moe-65f29679f5cf26fe063686bf)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "DeepSeek-V2.5",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V2.5",
+    "description": "[DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Qwen-1.8B|7B|14B|72B",
+    "url": "https://huggingface.co/collections/Qwen/qwen-65c0e50c3f1ab89cb8704144",
+    "description": "[Qwen1.5-0.5B|1.8B|4B|7B|14B|32B|72B|110B|MoE-A2.7B](https://qwenlm.github.io/blog/qwen1.5/)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Qwen-VL-7B",
+    "url": "https://huggingface.co/Qwen/Qwen-VL",
+    "description": "[Qwen2-VL-2B|7B|72B](https://qwenlm.github.io/blog/qwen2-vl/)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Llama 1-7|13|33|65B",
+    "url": "https://ai.facebook.com/blog/large-language-model-llama-meta-ai/",
+    "description": "[OPT-1.3|6.7|13|30|66B](https://arxiv.org/abs/2205.01068)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Gemma2-9|27B",
+    "url": "https://blog.google/technology/developers/google-gemma-2/",
+    "description": "[Gemma-2|7B](https://blog.google/technology/developers/gemma-open-models/)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "OpenELM-1.1|3B",
+    "url": "https://huggingface.co/apple/OpenELM",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Phi1-1.3B",
+    "url": "https://huggingface.co/microsoft/phi-1",
+    "description": "[Phi2-2.7B](https://huggingface.co/microsoft/phi-2)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Phi3-3.8|7|14B",
+    "url": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "OLMo-7B",
+    "url": "https://huggingface.co/collections/allenai/olmo-suite-65aeaae8fe5b6b2122b46778",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Command R-35B",
+    "url": "https://huggingface.co/CohereForAI/c4ai-command-r-v01",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Yi-34B",
+    "url": "https://huggingface.co/collections/01-ai/yi-2023-11-663f3f19119ff712e176720f",
+    "description": "[Yi1.5-6|9|34B](https://huggingface.co/collections/01-ai/yi-15-2024-05-663f3ecab5f815a3eaca7ca8)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Yi-VL-6B|34B",
+    "url": "https://huggingface.co/collections/01-ai/yi-vl-663f557228538eae745769f3",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Baichuan-7|13B",
+    "url": "https://huggingface.co/baichuan-inc",
+    "description": "[Baichuan2-7|13B](https://huggingface.co/baichuan-inc)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Nemotron-4-340B",
+    "url": "https://huggingface.co/nvidia/Nemotron-4-340B-Instruct",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "BLOOMZ&mT0",
+    "url": "https://huggingface.co/bigscience/bloomz",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "GLM-2|6|10|13|70B",
+    "url": "https://huggingface.co/THUDM",
+    "description": "[CogVLM2-19B](https://huggingface.co/collections/THUDM/cogvlm2-6645f36a29948b67dc4eef75)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MiniCPM-2B",
+    "url": "https://huggingface.co/collections/openbmb/minicpm-2b-65d48bf958302b9fd25b698f",
+    "description": "[OmniLLM-12B](https://huggingface.co/openbmb/OmniLMM-12B)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "VisCPM-10B",
+    "url": "https://huggingface.co/openbmb/VisCPM-Chat",
+    "description": "[CPM-Bee-1|2|5|10B](https://huggingface.co/collections/openbmb/cpm-bee-65d491cc84fc93350d789361)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "RWKV-v4|5|6",
+    "url": "https://huggingface.co/RWKV",
+    "description": "minicpm-2b-65d48bf958302b9fd25b698f)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "StableLM-3B",
+    "url": "https://huggingface.co/stabilityai/stablelm-3b-4e1t",
+    "description": "[StableLM-v2-1.6B](https://huggingface.co/stabilityai/stablelm-2-1_6b)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "StableLM-v2-12B",
+    "url": "https://huggingface.co/stabilityai/stablelm-2-12b",
+    "description": "[StableCode-3B](https://huggingface.co/collections/stabilityai/stable-code-64f9dfb4ebc8a1be0a3f7650)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "StarCoder-1|3|7B",
+    "url": "https://huggingface.co/collections/bigcode/%E2%AD%90-starcoder-64f9bd5740eb5daaeb81dbec",
+    "description": "[StarCoder2-3|7|15B](https://huggingface.co/collections/bigcode/starcoder2-65de6da6e87db3383572be1a)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MPT-7B",
+    "url": "https://www.databricks.com/blog/mpt-7b",
+    "description": "[DBRX-132B-MoE](https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "InternLM2-1.8|7|20B",
+    "url": "https://huggingface.co/collections/internlm/internlm2-65b0ce04970888799707893c",
+    "description": "[InternLM-Math-7B|20B](https://huggingface.co/collections/internlm/internlm2-math-65b0ce88bf7d3327d0a5ad9f)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "InternLM-XComposer2-1.8|7B",
+    "url": "https://huggingface.co/collections/internlm/internlm-xcomposer2-65b3706bf5d76208998e7477",
+    "description": "[InternVL-2|6|14|26](https://huggingface.co/collections/OpenGVLab/internvl-65b92d6be81c86166ca0dde4)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Moonlight-A3B",
+    "url": "https://huggingface.co/collections/moonshotai/moonlight-a3b-67f67b029cecfdce34f4dc23",
+    "description": "[Kimi-VL-A3B](https://huggingface.co/collections/moonshotai/kimi-vl-a3b-67f67b6ac91d3b03d382dd85)",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Kimi-K2",
+    "url": "https://huggingface.co/collections/moonshotai/kimi-k2-6871243b990f2af5ba60617d",
+    "description": "</details>",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Datatrove",
+    "url": "https://github.com/huggingface/datatrove",
+    "description": "Freeing data processing from scripting madness by providing a set of platform-agnostic customizable pipeline processing blocks.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "FastDatasets",
+    "url": "https://github.com/ZhuLinsen/FastDatasets",
+    "description": "A powerful tool for creating high-quality training datasets for Large Language Models",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "lm-evaluation-harness",
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "description": "A framework for few-shot evaluation of language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "lighteval",
+    "url": "https://github.com/huggingface/lighteval",
+    "description": "a lightweight LLM evaluation suite that Hugging Face has been using internally.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "OLMO-eval",
+    "url": "https://github.com/allenai/OLMo-Eval",
+    "description": "a repository for evaluating open language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MixEval",
+    "url": "https://github.com/Psycoy/MixEval",
+    "description": "A reliable click-and-go evaluation suite compatible with both open-source and proprietary models, supporting MixEval and other benchmarks.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "HELM",
+    "url": "https://github.com/stanford-crfm/helm",
+    "description": "Holistic Evaluation of Language Models (HELM), a framework to increase the transparency of language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "instruct-eval",
+    "url": "https://github.com/declare-lab/instruct-eval",
+    "description": "This repository contains code to quantitatively evaluate instruction-tuned models such as Alpaca and Flan-T5 on held-out tasks.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "nanotron",
+    "url": "https://github.com/huggingface/nanotron",
+    "description": "Minimalistic large language model 3D-parallelism training.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Megatron-LM",
+    "url": "https://github.com/NVIDIA/Megatron-LM",
+    "description": "Ongoing research training transformer models at scale.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "torchtitan",
+    "url": "https://github.com/pytorch/torchtitan",
+    "description": "A native PyTorch Library for large model training.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Megatron-DeepSpeed",
+    "url": "https://github.com/microsoft/Megatron-DeepSpeed",
+    "description": "DeepSpeed version of NVIDIA's Megatron-LM that adds additional support for several features such as MoE model training, Curriculum Learning, 3D Parallelism, and others.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "ROLL",
+    "url": "https://github.com/alibaba/ROLL",
+    "description": "An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "NeMo Framework",
+    "url": "https://github.com/NVIDIA/NeMo",
+    "description": "Generative AI framework built for researchers and PyTorch developers working on Large Language Models (LLMs), Multimodal Models (MMs), Automatic Speech Recognition (ASR), Text to Speech (TTS), and Com",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Colossal-AI",
+    "url": "https://github.com/hpcaitech/ColossalAI",
+    "description": "Making large AI models cheaper, faster, and more accessible.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "BMTrain",
+    "url": "https://github.com/OpenBMB/BMTrain",
+    "description": "Efficient Training for Big Models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Mesh Tensorflow",
+    "url": "https://github.com/tensorflow/mesh",
+    "description": "Mesh TensorFlow: Model Parallelism Made Easier.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "GPT-NeoX",
+    "url": "https://github.com/EleutherAI/gpt-neox",
+    "description": "An implementation of model parallel autoregressive transformers on GPUs, based on the DeepSpeed library.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Transformer Engine",
+    "url": "https://github.com/NVIDIA/TransformerEngine",
+    "description": "A library for accelerating Transformer model training on NVIDIA GPUs.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "TRL",
+    "url": "https://huggingface.co/docs/trl/en/index",
+    "description": "TRL is a full stack library where we provide a set of tools to train transformer language models with Reinforcement Learning, from the Supervised Fine-tuning step (SFT), Reward Modeling step (RM) to t",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "SGLang",
+    "url": "https://github.com/sgl-project/sglang",
+    "description": "SGLang is a fast serving framework for large language models and vision language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "ollama",
+    "url": "https://github.com/ollama/ollama",
+    "description": "Get up and running with Llama 3, Mistral, Gemma, and other large language models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "TGI",
+    "url": "https://huggingface.co/docs/text-generation-inference/en/index",
+    "description": "a toolkit for deploying and serving Large Language Models (LLMs).",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "FastChat",
+    "url": "https://github.com/lm-sys/FastChat",
+    "description": "A distributed multi-model LLM serving system with web UI and OpenAI-compatible RESTful APIs.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Haystack",
+    "url": "https://haystack.deepset.ai/",
+    "description": "an open-source NLP framework that allows you to use LLMs and transformer-based models from Hugging Face, OpenAI and Cohere to interact with your own data.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Text-Embeddings-Inference",
+    "url": "https://github.com/huggingface/text-embeddings-inference",
+    "description": "Inference for text-embeddings in Rust, HFOIL Licence.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "dspy",
+    "url": "https://github.com/stanfordnlp/dspy",
+    "description": "DSPy: The framework for programming—not prompting—foundation models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "LangChain",
+    "url": "https://github.com/hwchase17/langchain",
+    "description": "A popular Python/JavaScript library for chaining sequences of language model prompts.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MLflow",
+    "url": "https://mlflow.org/",
+    "description": "MLflow: An open-source framework for the end-to-end machine learning lifecycle, helping developers track experiments, evaluate models/prompts, deploy models, and add observability with tracing.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Serge",
+    "url": "https://github.com/serge-chat/serge",
+    "description": "a chat interface crafted with llama.cpp for running Alpaca models. No API keys, entirely self-hosted!",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Embedchain",
+    "url": "https://github.com/embedchain/embedchain",
+    "description": "Framework to create ChatGPT like bots over your dataset.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Opik",
+    "url": "https://github.com/comet-ml/opik",
+    "description": "Confidently evaluate, test, and ship LLM applications with a suite of observability tools to calibrate language model outputs across your dev and production lifecycle.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "IntelliServer",
+    "url": "https://github.com/intelligentnode/IntelliServer",
+    "description": "simplifies the evaluation of LLMs by providing a unified microservice to access and test multiple AI models.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "AI Gateway",
+    "url": "https://github.com/Portkey-AI/gateway",
+    "description": "Gateway streamlines requests to 100+ open & closed source models with a unified API. It is also production-ready with support for caching, fallbacks, retries, timeouts, loadbalancing, and can be edge-",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Shell-Pilot",
+    "url": "https://github.com/reid41/shell-pilot",
+    "description": "Interact with LLM using Ollama models(or openAI, mistralAI)via pure shell scripts on your Linux(or MacOS) system, enhancing intelligent system management without any dependencies.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "MindSQL",
+    "url": "https://github.com/Mindinventory/MindSQL",
+    "description": "A python package for Txt-to-SQL with self hosting functionalities and RESTful APIs compatible with proprietary as well as open source LLM.",
+    "source": "awesome_llm"
+  },
+  {
+    "name": "Laravel Application Honeypot",
+    "url": "https://github.com/msurguy/Honeypot",
+    "description": "Simple spam prevention package for Laravel applications.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "honeypots",
+    "url": "https://github.com/qeeqbox/honeypots",
+    "description": "25 different honeypots in a single pypi package! (dns, ftp, httpproxy, http, https, imap, mysql, pop3, postgres, redis, smb, smtp, socks5, ssh, telnet, vnc, mssql, elastic, ldap, ntp, memcache, snmp, ",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Community Honey Network",
+    "url": "https://communityhoneynetwork.readthedocs.io/en/stable/",
+    "description": "CHN aims to make deployments honeypots and honeypot management tools easy and flexible. The default deployment method uses Docker Compose and Docker to deploy with a few simple commands.",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "Thug Distributed Task Queuing",
+    "url": "https://thug-distributed.readthedocs.io/en/latest/index.html",
+    "description": "[Trigona](https://www.honeynet.org/project/Trigona)",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "RFISandbox",
+    "url": "https://monkey.org/~jose/software/rfi-sandbox/",
+    "description": "PHP 5.x script sandbox built on top of [funcall](https://pecl.php.net/package/funcall).",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "The Security Canary Maturity Model",
+    "url": "https://tracebit.com/blog/the-security-canary-maturity-model",
+    "description": "Deployment",
+    "source": "awesome_honeypots"
+  },
+  {
+    "name": "hackers-grep",
+    "url": "https://github.com/codypierce/hackers-grep",
+    "description": "A utility to",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "ngrep",
+    "url": "https://github.com/jpr5/ngrep",
+    "description": "Search through network traffic",
+    "source": "awesome_malware_analysis"
+  },
+  {
+    "name": "Red Team Automation (RTA)",
+    "url": "https://github.com/endgameinc/RTA",
+    "description": "RTA provides a framework of scripts designed to allow blue teams to test their detection capabilities against malicious tradecraft, modeled after MITRE ATT&CK.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "AppCompatProcessor",
+    "url": "https://github.com/mbevilacqua/appcompatprocessor",
+    "description": "AppCompatProcessor has been designed to extract additional value from enterprise-wide AppCompat / AmCache data beyond the classic stacking and grepping techniques.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "imagemounter",
+    "url": "https://github.com/ralphje/imagemounter",
+    "description": "Command line utility and Python package to ease the (un)mounting of forensic disk images.",
+    "source": "awesome_incident_response"
+  },
+  {
+    "name": "PagerDuty Incident Response Documentation",
+    "url": "https://response.pagerduty.com/",
+    "description": "Documents that describe parts of the PagerDuty Incident Response process. It provides information not only on preparing for an incident, but also what to do during and after. Source is available on [G",
+    "source": "awesome_incident_response"
+  }
+]
