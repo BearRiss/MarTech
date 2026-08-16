@@ -82,3 +82,17 @@
   `Clippings/` tự mọc lại thì đó là dấu hiệu **cấu hình clipper vẫn trỏ sai chỗ**
   — sửa cấu hình clipper chứ đừng gộp thư mục thủ công lần nữa.
 - **Sau khi xoá:** `doctor` SẠCH · `--check-all` 14/14 (100%) · 63/63 test OK.
+
+## DEC-0008 — Audit G3: 5 file verified/ KHÔNG đủ điều kiện G3 chuẩn
+
+- **Ngày:** 2026-08-16 · **Bởi:** Ana (chạy `audit_graph.py`), BOSS review
+- **Bằng chứng:** chạy `python audit_graph.py` → 5/5 file trong `knowledge/verified/` thiếu field bắt buộc G3:
+  - Thiếu `promoted` (ngày BOSS duyệt), `verified` (ngày verified), `approved_by` (phải là BOSS), `promoted_from` (CLM-xxxx nguồn), `recheck_after` (+90 ngày)
+  - `independent_sources` = 1 (CLM-0001,0003,0004,0006) hoặc 0 (CLM-0007) — **thiếu ≥2 nguồn độc lập** theo luật G3 §20
+  - Tags vẫn là `claim/proposed` chứ không có `claim/verified`
+- **Quyết định:** 5 claim này **KHÔNG đủ điều kiện G3** (chỉ có status: verified trong frontmatter nhưng thiếu bằng chứng quy trình). Cần:
+  1. BOSS xác nhận từng claim có thực sự đã được duyệt không
+  2. Nếu đã duyệt → bổ sung field `promoted`, `verified`, `approved_by: BOSS`, `promoted_from`, `recheck_after`, tag `claim/verified`
+  3. Nếu chưa duyệt → hạ status về `supported`/`proposed`, chuyển về `queue/verification-review.md`
+  4. Tìm nguồn độc lập thứ 2 cho từng claim (hiện chỉ 1 nguồn Donnie Chu)
+- **Hệ quả:** Vault hiện có 5 "verified" giả — audit_graph.py sẽ báo đỏ cho đến khi sửa.
